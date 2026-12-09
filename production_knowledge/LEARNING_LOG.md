@@ -45,3 +45,18 @@
 - Finding: Part 04 cadet refs are turnaround sheets (front/side/back) — better back-view lock than Part 03 single poses; same identities.
 - Finding: voiceover_part_04 = 86.28s < 90s gate. Per master instructions: STOP before final production, report, await waiver/re-record.
 - Lesson: ffprobe EVERY voiceover on arrival, even trusted user files; duration decides gates before any build.
+
+## 2026-12-09 · Part 04 · Assets/duration
+- Voiceover 86.28s <90s: stopped, reported, user approved documented waiver (Part 01 precedent). Gate passed with waiver, no padding.
+- Cadet refs in Part 04 are turnaround sheets (front/side/back) — same identities as Part 03 looks; back-view continuity now evidenced by source.
+- Lesson: ffprobe voiceover FIRST on every part; duration decision before any build.
+
+## 2026-12-09 · Part 04 · Camera/staging
+- Problem: watchers west of the balance pole blocked Eren on west-azimuth cameras (FGBLOCK/OCCL attempts).
+- Correction: park both watchers on far (east) side; rotate base camera to match (az-18).
+- Lesson: choose camera azimuth first, then place non-subjects on far side. Token trap repeat: T() needs exact script token incl. prefix (فالمعدات).
+
+## 2026-12-09 · Part 04 · Git/publish
+- Problem: bot auto-commits node_modules (20k files) -> push HTTP 413.
+- Correction (verified Parts 03+04): backup ref, reset --hard to last clean commit, re-add only artifacts, fast-forward push.
+- Lesson: check `git log` for bot commits before every push; never `git add -A` in this repo.

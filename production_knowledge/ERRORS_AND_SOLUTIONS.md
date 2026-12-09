@@ -19,3 +19,6 @@
 | Dust reads as glowing eggs | solid translucent spheres | radial-gradient sprite planes, opacity ≤0.15 |
 | Arabic sign cropped | sign placed >5m from subject centre | position signs near framed subject (verify in still) |
 | Caption font tofu | Archivo Black has no Arabic | add Cairo/Noto Naskh fallback in Video.tsx + system font |
+| T() word not in shot (فالمعدات) | script token carries prefix ف | use exact WORDS token byte-for-byte |
+| Watcher blocks subject on west-az cameras | non-subject west of subject, camera west | park non-subjects on far side of subject from camera |
+| Push HTTP 413 | bot committed node_modules (20k files) | reset to last clean commit, re-add only artifacts, fast-forward push |
