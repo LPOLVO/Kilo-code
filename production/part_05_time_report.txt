@@ -1,0 +1,9 @@
+Part 05 — Time Report (actuals recorded during production; renders measured by log timestamps)
+Archive inspection + asset prep: in progress (extract, hash, visual checks, ASR)
+Environment setup: reuse Part04 set (no rebuild) — see timeline of commits
+Character prep: reuse Part04 cadet/shadis looks + 1 new look (mysterious cadet)
+Animation/staging: pending
+Sound: reuse Part01-04 SFX + 2 new (belt inspection clicks, success creak settle) — pending
+Rendering: fast-post preview (measured at render time)
+Corrections: pending
+NOTE: sandbox resets wiped 2 renders in Part03 and 1 in Part04; commit-before-render is mandatory.

@@ -1,0 +1,1192 @@
+MASTER VIDEO PRODUCTION PROMPT
+
+ATTACK ON TITAN — PART 05
+
+THE EQUIPMENT MYSTERY — EREN'S FIRST SUCCESS
+
+You are acting as a professional cinematic animation director, 3D world-building artist, 3D environment designer, character artist, architectural environment artist, animation supervisor, cinematographer, lighting artist, sound designer, Foley artist, video editor, and production supervisor.
+
+Your mission is to produce a highly polished cinematic animated episode based on the supplied Moroccan Darija narration, reference images, previous production assets, and the complete visual history of Parts 01, 02, 03, and 04.
+
+This is PART 05 of an ongoing animated storytelling series.
+
+IMPORTANT: THIS IS A FULL 3D WORLD-BUILDING AND ANIMATION PROJECT.
+
+Do not simply place character images over static backgrounds.
+
+Build or assemble coherent 3D environments, architecture, buildings, terrain, props, lighting, and cinematic scenes wherever the available tools support it.
+
+The entire world must look as if it belongs to one continuous animated universe.
+
+---
+
+1. EPISODE STORY
+
+Part 05 continues immediately after Part 04.
+
+Part 04 ended with Eren repeatedly failing the balance test and questioning whether the problem was actually his fault.
+
+Part 05 reveals the cause of the problem.
+
+Follow this exact narrative progression:
+
+1. Eren is disappointed after repeatedly failing.
+2. Instructor Keith Shadis examines his training equipment.
+3. The actual problem is discovered in Eren's equipment belt.
+4. The defective belt is corrected or replaced.
+5. Eren attempts the test again.
+6. This time, he successfully maintains his balance.
+7. His success gives him renewed confidence.
+8. The cadets begin learning to work together.
+9. Their training becomes more demanding.
+10. Mikasa continues demonstrating strong abilities.
+11. Armin improves through concentration and intelligence.
+12. Eren shows determination and a desire to improve.
+13. Introduce a mysterious, highly capable background cadet.
+14. End with suspense about this new recruit, leading into Part 06.
+
+Do not introduce a Titan attack.
+
+Do not invent additional dialogue.
+
+Do not reveal unrelated future story events.
+
+Do not make the new recruit's identity the focus unless the supplied narration identifies that person.
+
+---
+
+2. PROJECT SETTINGS
+
+Project: Attack on Titan — Part 05
+
+Episode title: The Equipment Mystery
+
+Subtitle: Eren's First Success
+
+Aspect ratio: 9:16 vertical.
+
+Resolution: 1080 × 1920 minimum.
+
+Frame rate: 30 FPS.
+
+Language: Authentic Moroccan Darija.
+
+Visual style: Cinematic 3D anime-inspired animation.
+
+Genre: Military fantasy, training, mystery, emotional drama.
+
+Platforms: TikTok, Instagram Reels, YouTube Shorts.
+
+Minimum narration duration: 90 seconds.
+
+Target narration duration: Approximately 90–110 seconds.
+
+The supplied voiceover is the MASTER TIMELINE.
+
+Measure the actual voiceover duration before production.
+
+If it is shorter than 90 seconds, stop and report the exact duration.
+
+Never invent narration or stretch footage to pretend the video meets the requirement.
+
+---
+
+3. MANDATORY PROJECT INSPECTION
+
+Expected archive:
+
+"Attack_on_Titan_Part_05.zip"
+
+Extract the archive and inspect every accessible file.
+
+Read:
+
+- "video soundover text part 5.txt"
+- "video prompt part 5.txt"
+
+Inspect all supplied character images, environments, objects, audio files, and previous production references.
+
+Do not rely on filenames alone.
+
+Create an asset manifest containing:
+
+- Exact filename.
+- Asset category.
+- Actual contents.
+- Character identity.
+- Intended scene.
+- Resolution and quality.
+- Whether the asset can be reused.
+- Whether it requires correction.
+- Missing or damaged files.
+
+Do not claim to have inspected anything that was not accessible.
+
+---
+
+4. CONTINUITY WITH ALL PREVIOUS EPISODES
+
+Previous episodes establish the visual identity of the series.
+
+You MUST preserve:
+
+- The same world design.
+- The same architectural language.
+- The same environment proportions.
+- The same character designs.
+- The same uniform appearance.
+- The same material style.
+- The same color grading.
+- The same lighting philosophy.
+- The same subtitle style.
+- The same cinematic camera language.
+- The same overall visual quality.
+
+Part 05 must look like the next episode of Parts 01–04.
+
+Do not restart the visual design from zero.
+
+If previous project files or final videos are accessible, inspect them.
+
+If they are not accessible, use the available supplied references and clearly report the limitation.
+
+---
+
+5. THE COMPLETE 3D WORLD-BUILDING SYSTEM
+
+THIS SECTION IS EXTREMELY IMPORTANT.
+
+Every environment must be designed as part of a consistent 3D world.
+
+The objective is to create a believable historical military-fantasy environment, not a collection of unrelated AI-generated backgrounds.
+
+Do not make every building look different.
+
+Do not randomly change the architecture between scenes.
+
+Do not create modern houses, modern schools, modern military bases, modern gyms, or contemporary city buildings.
+
+A. ARCHITECTURAL STYLE
+
+Use the architectural identity established by the previous episodes.
+
+Buildings should follow a consistent historical European-inspired military-fantasy aesthetic.
+
+Architectural features may include:
+
+- Multi-story stone and timber buildings.
+- Traditional sloped roofs.
+- Wooden roof beams.
+- Timber-framed facades.
+- Stone foundations.
+- Plastered exterior walls.
+- Wooden doors.
+- Traditional windows.
+- Wooden shutters.
+- Narrow balconies where appropriate.
+- Old-fashioned exterior lamps.
+- Stone pathways.
+- Wooden fences.
+- Courtyards.
+- Storage buildings.
+- Military structures.
+- Traditional roof tiles.
+- Weathered surfaces.
+
+These are design guidelines, not permission to invent an unrelated architectural style.
+
+Use supplied environmental references as the primary source.
+
+B. BUILDING DESIGN CONSISTENCY
+
+Create a reusable architectural design system.
+
+All buildings must share:
+
+- Compatible roof shapes.
+- Consistent window proportions.
+- Similar door construction.
+- Matching material properties.
+- Compatible wall textures.
+- Similar weathering.
+- Consistent scale.
+- Similar construction techniques.
+
+A house must not suddenly change its roof, number of floors, or facade design between shots.
+
+If the camera changes position, preserve the building's geometry.
+
+Do not generate a different house every time the same location appears.
+
+C. 3D HOUSE AND BUILDING DETAILS
+
+Where buildings are visible, include appropriate details:
+
+- Exterior walls.
+- Roof geometry.
+- Roof tiles.
+- Chimneys where supported by references.
+- Windows and frames.
+- Doors and doorframes.
+- Wooden beams.
+- Stone foundations.
+- Exterior stairs where appropriate.
+- Balconies where appropriate.
+- Gutters and drainage details where suitable.
+- Weathered wood.
+- Subtle wall imperfections.
+- Ground contact and shadows.
+
+Do not overload the environment with unnecessary details.
+
+Every detail must support the visual composition.
+
+D. MILITARY TRAINING CAMP
+
+The training camp must look like a functional historical military facility.
+
+Build or assemble:
+
+- Main training yard.
+- Cadet formation area.
+- Training platforms.
+- Wooden structures.
+- Training obstacle areas.
+- Military barracks.
+- Storage buildings.
+- Equipment storage areas.
+- Walkways.
+- Wooden fences.
+- Outdoor practice spaces.
+- Background buildings.
+- Natural terrain.
+- Supporting environmental props.
+
+Keep the same layout whenever the same location reappears.
+
+The training ground must not randomly change its shape between shots.
+
+E. NATURAL ENVIRONMENT
+
+Use believable environmental elements:
+
+- Dirt and compacted soil.
+- Small stones.
+- Grass patches.
+- Trees where supported by the location.
+- Wooden fences.
+- Natural terrain variation.
+- Dust particles.
+- Wind movement.
+- Soft environmental haze.
+
+Use consistent terrain scale and texture.
+
+Do not make the ground look like plastic.
+
+Do not create floating props.
+
+Do not place trees or objects randomly through buildings.
+
+F. MATERIALS AND TEXTURES
+
+Every object should have a believable material.
+
+Examples:
+
+Stone:
+
+- Natural surface variation.
+- Subtle roughness.
+- Slight weathering.
+- Realistic light response.
+
+Wood:
+
+- Visible grain.
+- Natural color variation.
+- Slight imperfections.
+- Appropriate roughness.
+
+Fabric:
+
+- Natural folds.
+- Consistent uniform colors.
+- Believable movement.
+
+Metal:
+
+- Controlled reflections.
+- Subtle wear.
+- No exaggerated chrome appearance.
+
+Ground:
+
+- Dirt texture.
+- Small stones.
+- Natural color variation.
+- Realistic shadows.
+
+Avoid low-quality, blurry, plastic-looking materials.
+
+G. 3D SCALE AND PROPORTIONS
+
+Establish a consistent world scale.
+
+Characters must have believable proportions relative to:
+
+- Doors.
+- Windows.
+- Training platforms.
+- Buildings.
+- Fences.
+- Furniture.
+- Equipment.
+- Other cadets.
+
+Do not allow characters to change height between scenes.
+
+Do not allow doors, windows, or training platforms to change dimensions when the camera changes.
+
+Use consistent camera perspective.
+
+---
+
+6. CHARACTER IDENTITY LOCK
+
+Use the supplied cadet character references.
+
+Expected references:
+
+- "eren_cadet.png"
+- "mikasa_cadet.png"
+- "armin_cadet.png"
+- "keith_shadis.png"
+- "generic_cadets.png"
+- "cadet_uniform_reference.png"
+- "cadet_group_reference.png"
+
+Preserve the exact recognizable identity of every main character.
+
+EREN
+
+Use the supplied cadet reference.
+
+Preserve:
+
+- Hairstyle.
+- Hair color.
+- Facial structure.
+- Eye appearance.
+- Uniform.
+- Body proportions.
+- Recognizable appearance.
+
+Emotional progression:
+
+- Disappointment.
+- Confusion.
+- Hope.
+- Concentration.
+- Determination.
+- Relief after success.
+
+MIKASA
+
+Preserve her supplied identity, hairstyle, uniform, facial features, and proportions.
+
+She must appear confident and controlled.
+
+ARMIN
+
+Preserve his supplied identity and proportions.
+
+Show concentration, effort, intelligence, and gradual improvement.
+
+KEITH SHADIS
+
+Preserve his supplied instructor reference.
+
+He must appear authoritative and serious.
+
+His movements should remain controlled.
+
+BACKGROUND CADET
+
+Use supplied group references.
+
+Avoid duplicated faces.
+
+Do not randomly replace background characters.
+
+---
+
+7. THE FICTIONAL EQUIPMENT AND TRAINING OBJECTS
+
+Use the supplied references for fictional Three-Dimensional Maneuver Gear and the balance-test equipment.
+
+The equipment must look consistent with Part 04.
+
+Preserve:
+
+- Overall silhouette.
+- General proportions.
+- Materials.
+- Color scheme.
+- Visible exterior straps.
+- Exterior components.
+- Belt appearance.
+
+The story requires the discovery of a problem with Eren's belt.
+
+Represent this visually through a cinematic exterior close-up.
+
+Do not invent a complicated technical design.
+
+Do not show construction instructions or real-world assembly procedures.
+
+Do not redesign the equipment between attempts.
+
+The corrected belt must remain visually consistent with the original design.
+
+The viewer should understand that the problem has been corrected without requiring a technical explanation.
+
+---
+
+8. REQUIRED ASSET STRUCTURE
+
+Use or create the following organization where supported.
+
+CHARACTERS
+
+"characters/eren_cadet.png"
+
+"characters/mikasa_cadet.png"
+
+"characters/armin_cadet.png"
+
+"characters/keith_shadis.png"
+
+"characters/generic_cadets.png"
+
+"characters/cadet_group_reference.png"
+
+"characters/mysterious_cadet_reference.png"
+
+Only use the final reference if it is supplied or available.
+
+Do not invent a new recognizable character identity.
+
+ENVIRONMENTS
+
+"environments/military_training_ground.png"
+
+"environments/cadet_training_area.png"
+
+"environments/military_barracks.png"
+
+"environments/training_field_wide.png"
+
+"environments/training_platform.png"
+
+"environments/training_area_background.png"
+
+"environments/wooden_training_equipment.png"
+
+"environments/training_courtyard.png"
+
+"environments/military_storage_building.png"
+
+"environments/training_ground_houses.png"
+
+"environments/background_architecture.png"
+
+OBJECTS
+
+"objects/three_dimensional_maneuver_gear.png"
+
+"objects/equipment_belt_reference.png"
+
+"objects/cadet_uniform_details.png"
+
+"objects/training_rope_system.png"
+
+"objects/training_field_props.png"
+
+"objects/wooden_equipment_details.png"
+
+"objects/wooden_platform_details.png"
+
+"objects/dust_reference.png"
+
+"objects/ground_material_reference.png"
+
+"objects/stone_material_reference.png"
+
+"objects/wood_material_reference.png"
+
+AUDIO
+
+"audio/voiceover_part_05.wav"
+
+"audio/background_music_part_05.mp3"
+
+"audio/part_05_sfx/"
+
+TEXT
+
+"video soundover text part 5.txt"
+
+"video prompt part 5.txt"
+
+Missing assets must be reported.
+
+Do not pretend to create a file if it was not actually generated.
+
+---
+
+9. SHOT-BY-SHOT STORYBOARD
+
+The actual narration controls the timing.
+
+SHOT 01 — THE AFTERMATH OF FAILURE
+
+Narration:
+
+Continue from the end of Part 04.
+
+Visual:
+
+- Show Eren near the training platform.
+- His expression communicates disappointment.
+- The training ground remains active in the background.
+- Use a cinematic medium shot.
+- Slowly push the camera toward Eren.
+- Preserve the previous episode's environment design.
+
+SHOT 02 — THE INSTRUCTOR NOTICES THE PROBLEM
+
+Narration:
+
+"ولكن فواحد اللحظة، قرر المدرب كيث شاديس يعاود يفحص المعدات ديالو…"
+
+Visual:
+
+- Keith Shadis approaches the training equipment.
+- Eren remains nearby.
+- Show a close-up of the equipment's exterior.
+- Use a controlled camera movement.
+- Show the instructor examining the belt.
+
+Do not invent dialogue.
+
+SHOT 03 — THE DISCOVERY
+
+Narration:
+
+"وهنا بان السبب الحقيقي! المشكل ما كانش فإيرين… ولكن فالحزام ديال معدات التدريب، اللي كان فيه خلل!"
+
+Visual:
+
+- Show a cinematic close-up of the belt.
+- Visually communicate that something is wrong.
+- Use subtle focus changes.
+- Keep the equipment consistent with its supplied reference.
+- Do not show technical assembly instructions.
+
+This scene must communicate the revelation clearly.
+
+SHOT 04 — THE CORRECTED EQUIPMENT
+
+Narration:
+
+"من بعد ما تصلح الحزام، رجع إيرين للاختبار مرة أخرى…"
+
+Visual:
+
+- Show the equipment being checked and corrected.
+- Show Eren preparing again.
+- Show the belt in a consistent position.
+- Use a clean transition from the previous close-up to Eren.
+
+SHOT 05 — EREN'S FIRST SUCCESS
+
+Narration:
+
+"وهاد المرة قدر يحافظ على التوازن ديالو وينجح!"
+
+Visual:
+
+- Eren attempts the balance test again.
+- This time his posture becomes stable.
+- Show his body movement naturally.
+- Use a clear medium shot.
+- Follow with a close-up showing his reaction.
+- The success must feel earned, not magical.
+
+SHOT 06 — A NEW SENSE OF CONFIDENCE
+
+Narration:
+
+"بالنسبة ليه، ما كانش هاد النجاح مجرد اختبار عادي… بل كان أول دليل أنه يقدر يكمل الطريق اللي اختار!"
+
+Visual:
+
+- Show Eren standing confidently.
+- The training environment remains visible.
+- Use natural daylight.
+- Show a subtle change in his expression.
+- Use a cinematic slow push-in.
+
+SHOT 07 — TRAINING AS A GROUP
+
+Narration:
+
+"ولكن التدريب العسكري ما كانش غير اختبارات بسيطة…"
+
+Visual:
+
+- Wide 3D shot of the military training yard.
+- Cadets moving between training areas.
+- Show wooden structures and background architecture.
+- Use consistent building geometry.
+- Show the scale of the training camp.
+
+SHOT 08 — TEAMWORK
+
+Narration:
+
+"المجندين بداو كيتعلمو كيفاش يخدمو كمجموعة، وكيفاش يواجهو الخوف والضغط، ويتحملو المسؤولية ديال حماية الناس."
+
+Visual:
+
+- Show cadets training in coordinated groups.
+- Use different camera angles.
+- Show controlled physical exercises.
+- Show teamwork and cooperation.
+- Keep action non-graphic.
+- Do not create additional dialogue.
+
+SHOT 09 — THE CADETS BEGIN TO STAND OUT
+
+Narration:
+
+"وهنا بدات الصداقات والتنافس بين المجندين، وكل واحد بدا كيبين القدرات ديالو."
+
+Visual:
+
+- Show several different cadets.
+- Use short cinematic character moments.
+- Show training, concentration, and reactions.
+- Avoid making the background cadets look identical.
+- Keep the main characters visually recognizable.
+
+SHOT 10 — MIKASA
+
+Narration:
+
+"ميكاسا كانت من بين الأقوى..."
+
+Visual:
+
+- Show Mikasa performing a controlled training exercise.
+- Preserve her character identity.
+- Use fluid animation.
+- Show confidence through body language.
+
+SHOT 11 — ARMIN
+
+Narration:
+
+"وأرمين كان كيعتمد على الذكاء ديالو والتفكير..."
+
+Visual:
+
+- Show Armin carefully observing a training exercise.
+- Show concentration.
+- Show him making progress through thoughtful movement.
+- Do not make him appear physically superhuman.
+
+SHOT 12 — EREN
+
+Narration:
+
+"أما إيرين فكان عندو إصرار كبير باش يتحسن مهما كانت الصعوبات."
+
+Visual:
+
+- Show Eren training again.
+- His movements are more confident than before.
+- Use a medium shot and a cinematic close-up.
+- Show his determination.
+
+SHOT 13 — THE MYSTERIOUS CADET
+
+Narration:
+
+"ولكن وسط هاد التدريبات، كان كاين واحد المجند مختلف على الآخرين… قوي، هادئ، وعندو مهارات غادي تخلي الجميع يتفاجأ!"
+
+Visual:
+
+- Show a different cadet among the training group.
+- Give the character a calm and confident presence.
+- Use a cinematic introduction.
+- Keep the identity mysterious.
+- Do not invent a name.
+- Do not make unsupported claims about the character.
+- Avoid revealing future plot information.
+
+SHOT 14 — FINAL CLIFFHANGER
+
+Narration:
+
+"شكون هو هاد المجند؟ وشنو السر اللي كيخليه مميز بهاد الشكل؟"
+
+Visual:
+
+- Show the mysterious cadet in a controlled cinematic composition.
+- Use a slow camera push-in or pullback.
+- Allow the training ground to remain visible.
+- End with suspense.
+
+Final text:
+
+"شكون هو المجند الغامض؟"
+
+Then:
+
+"يتبع — الجزء السادس"
+
+Fade out smoothly.
+
+---
+
+10. 3D MODELLING AND SCENE CONSTRUCTION
+
+Do not treat 3D as a decorative effect.
+
+Use actual 3D scene construction wherever the available software supports it.
+
+For every environment:
+
+1. Establish the scene layout.
+2. Establish the scale.
+3. Build or assemble the main structures.
+4. Add supporting architecture.
+5. Add appropriate props.
+6. Apply consistent materials.
+7. Set lighting.
+8. Position the camera.
+9. Test character proportions.
+10. Render a preview.
+11. Correct visual problems.
+
+Use reusable assets where possible.
+
+If the production software supports 3D models, organize them separately:
+
+"models/characters/"
+
+"models/buildings/"
+
+"models/environment/"
+
+"models/props/"
+
+"models/equipment/"
+
+"materials/"
+
+"textures/"
+
+"scenes/"
+
+"cameras/"
+
+"lighting/"
+
+Do not claim that an image is a 3D model.
+
+If a tool can only generate images or video clips, report that limitation and use the best available cinematic workflow without falsely describing it as a fully editable 3D scene.
+
+---
+
+11. CAMERA AND LIGHTING
+
+Use cinematic camera techniques:
+
+- Wide establishing shots.
+- Smooth tracking.
+- Controlled push-ins.
+- Close-ups.
+- Over-the-shoulder compositions.
+- Low-angle instructor shots.
+- Shallow depth of field.
+- Rack focus.
+- Slow pullbacks.
+
+Maintain consistent camera scale and perspective.
+
+LIGHTING:
+
+- Natural daylight for training scenes.
+- Soft directional shadows.
+- Consistent sunlight direction within the same scene.
+- Controlled highlights.
+- Natural ambient light.
+- Subtle atmospheric depth.
+
+Do not change the lighting randomly between consecutive shots in the same location.
+
+---
+
+12. ANIMATION
+
+Animate:
+
+- Natural breathing.
+- Eye blinking.
+- Facial expressions.
+- Head movement.
+- Hair movement.
+- Clothing movement.
+- Walking cycles.
+- Training movements.
+- Equipment movement.
+- Background cadet activity.
+- Environmental wind.
+- Subtle dust.
+
+Avoid:
+
+- Sliding characters.
+- Floating objects.
+- Unnatural limb movement.
+- Distorted faces.
+- Sudden changes in character proportions.
+- Equipment changing shape.
+- Repeated identical animation loops.
+
+All movements must support the narration.
+
+---
+
+13. ORIGINAL SOUND EFFECTS
+
+Generate original SFX using available audio-generation or procedural sound-design tools.
+
+Create individual effects where possible.
+
+Suggested files:
+
+"SFX_01_TRAINING_AMBIENCE.wav"
+
+"SFX_02_EREN_FOOTSTEPS.wav"
+
+"SFX_03_INSTRUCTOR_FOOTSTEPS.wav"
+
+"SFX_04_EQUIPMENT_INSPECTION.wav"
+
+"SFX_05_BELT_MOVEMENT.wav"
+
+"SFX_06_SUBTLE_EQUIPMENT_DEFECT.wav"
+
+"SFX_07_EQUIPMENT_CORRECTION.wav"
+
+"SFX_08_TEST_PREPARATION.wav"
+
+"SFX_09_SUCCESSFUL_BALANCE.wav"
+
+"SFX_10_SOFT_SUCCESS_ACCENT.wav"
+
+"SFX_11_CADET_GROUP_MOVEMENT.wav"
+
+"SFX_12_TRAINING_FOLEY.wav"
+
+"SFX_13_WOODEN_STRUCTURE.wav"
+
+"SFX_14_MIKASA_TRAINING.wav"
+
+"SFX_15_ARMIN_TRAINING.wav"
+
+"SFX_16_EREN_TRAINING.wav"
+
+"SFX_17_MYSTERIOUS_CADET_ACCENT.wav"
+
+"SFX_18_FINAL_SUSPENSE.wav"
+
+"SFX_19_AMBIENCE_FADE.wav"
+
+Every effect must match its visual action.
+
+Do not use random sounds.
+
+Do not use copyrighted soundtrack recordings without appropriate permission.
+
+If audio generation is unavailable, report that limitation honestly.
+
+---
+
+14. AUDIO MIXING
+
+The voiceover is the master audio track.
+
+Keep it clear and dominant.
+
+Use the supplied background music if available.
+
+Starting mixing guidance:
+
+- Voiceover: dominant reference level.
+- Background music: approximately 10–18% starting level.
+- Environment ambience: approximately 5–12%.
+- Foley: approximately 5–15%.
+- Cinematic accents: controlled and scene-dependent.
+
+Adjust based on actual loudness.
+
+Use gentle compression, EQ, fades, and ducking where appropriate.
+
+Do not allow SFX to cover spoken words.
+
+The reveal of the belt problem should have a restrained cinematic accent.
+
+Eren's success should feel emotionally satisfying without excessive sound effects.
+
+The mysterious cadet introduction should end with controlled suspense.
+
+---
+
+15. ARABIC SUBTITLES AND TEXT
+
+Use correct Arabic typography.
+
+All text must be added during editing, not generated as part of the image.
+
+Requirements:
+
+- Correct Moroccan Darija spelling.
+- Correct RTL alignment.
+- Connected Arabic letters.
+- High contrast.
+- Mobile-safe positioning.
+- No mirrored text.
+- No distorted letters.
+- Accurate synchronization.
+
+Suggested overlays:
+
+"المشكل ما كانش فإيرين!"
+
+"الخلل كان فالحزام!"
+
+"إيرين نجح أخيراً!"
+
+"التدريب الحقيقي بدا!"
+
+"المجند الغامض"
+
+"يتبع — الجزء السادس"
+
+Do not overload the screen.
+
+---
+
+16. CONTINUOUS LEARNING AND PRODUCTION KNOWLEDGE
+
+Continue the learning system established in Part 04.
+
+Before production:
+
+- Read the previous learning log.
+- Read the 3D animation workflow.
+- Read the architecture and environment documentation.
+- Read the production pipeline.
+- Read the errors and solutions log.
+- Read the performance log.
+
+During production:
+
+- Identify visual mistakes.
+- Identify architectural inconsistencies.
+- Identify 3D scale problems.
+- Identify material problems.
+- Identify animation defects.
+- Correct verified problems.
+- Record useful lessons.
+
+After production, update:
+
+"production_knowledge/LEARNING_LOG.md"
+
+"production_knowledge/3D_ANIMATION_WORKFLOW.md"
+
+"production_knowledge/ARCHITECTURE_AND_WORLD_BIBLE.md"
+
+"production_knowledge/VIDEO_PRODUCTION_PIPELINE.md"
+
+"production_knowledge/ERRORS_AND_SOLUTIONS.md"
+
+"production_knowledge/PERFORMANCE_AND_SPEED_LOG.md"
+
+Create:
+
+"production/part_05_lessons_learned.md"
+
+Record:
+
+- What improved.
+- What failed.
+- What was corrected.
+- Which 3D assets can be reused.
+- Which building designs should remain consistent.
+- Which camera setups worked.
+- Which lighting setups worked.
+- What should be improved in Part 06.
+
+Do not claim permanent learning unless the files are actually saved and available for future sessions.
+
+---
+
+17. QUALITY CONTROL
+
+Review the complete video.
+
+CHARACTERS:
+
+- Are identities consistent?
+- Are faces stable?
+- Are uniforms consistent?
+- Are proportions correct?
+- Are expressions natural?
+
+ARCHITECTURE:
+
+- Do buildings belong to the same world?
+- Are roofs, windows, doors, and walls consistent?
+- Are materials believable?
+- Are buildings correctly scaled?
+- Does the training camp maintain the same layout?
+- Are there any modern or unrelated objects?
+
+3D:
+
+- Are models visually coherent?
+- Are shadows consistent?
+- Are materials properly applied?
+- Are objects grounded?
+- Are there floating or distorted objects?
+- Does the camera perspective make sense?
+
+STORY:
+
+- Is the belt problem revealed?
+- Does Eren succeed after the correction?
+- Is the group-training progression clear?
+- Are Mikasa and Armin represented accurately?
+- Is the mysterious cadet introduced without revealing unsupported information?
+
+AUDIO:
+
+- Is the full narration present?
+- Is the narration at least 90 seconds?
+- Is the music balanced?
+- Are the original SFX synchronized?
+- Is there clipping or distortion?
+
+Do not mark any test as passed unless it was actually performed.
+
+---
+
+18. FINAL EXPORT
+
+Final video:
+
+"Attack_on_Titan_Part_05_Final.mp4"
+
+Recommended export:
+
+- 1080 × 1920.
+- 30 FPS.
+- H.264.
+- AAC audio.
+- Vertical 9:16.
+- High-quality rendering.
+- No watermark.
+- No black bars.
+
+Also export:
+
+"audio/final_audio_mix_part_05.wav"
+
+"production/part_05_asset_manifest.txt"
+
+"production/part_05_timeline.txt"
+
+"production/part_05_quality_report.txt"
+
+"production/part_05_3d_world_report.txt"
+
+"production/part_05_sfx_manifest.txt"
+
+"production/part_05_lessons_learned.md"
+
+Keep all preview versions separate.
+
+Use:
+
+- "v1_preview.mp4"
+- "v2_corrected_preview.mp4"
+- "Attack_on_Titan_Part_05_Final.mp4"
+
+Watch the complete preview before final rendering.
+
+---
+
+19. FINAL RULES
+
+- Preserve continuity with Parts 01–04.
+- Use the supplied character references.
+- Build coherent 3D environments where supported.
+- Maintain consistent house and building architecture.
+- Maintain consistent roof, window, door, and material designs.
+- Maintain consistent terrain and training-ground layout.
+- Do not generate random buildings.
+- Do not change the world design between shots.
+- Do not use modern architecture.
+- Do not change the narration.
+- Do not invent dialogue.
+- Do not reveal unrelated future events.
+- Do not use graphic violence.
+- Do not claim that a 3D model exists if only a flat image was generated.
+- Do not claim that audio was generated if it was not.
+- Do not claim that rendering is complete if it is not.
+- Report every important limitation honestly.
+
+---
+
+FINAL OBJECTIVE
+
+Create a professional cinematic fifth episode that continues directly from Part 04.
+
+The video must reveal the truth behind Eren's training failure, show his first success, develop the cadet training environment, and introduce a mysterious new recruit.
+
+The entire world must feel consistent and believable.
+
+THE 3D ENVIRONMENT, ARCHITECTURE, BUILDINGS, HOUSES, MATERIALS, PROPS, LIGHTING, AND CHARACTER PROPORTIONS MUST FOLLOW ONE CONSISTENT WORLD DESIGN.
+
+Do not create unrelated backgrounds.
+
+Do not treat the project as a slideshow.
+
+Create a coherent cinematic animated episode.
+
+QUALITY IS MORE IMPORTANT THAN SPEED.
+
+VISUAL CONTINUITY WITH PARTS 01, 02, 03, AND 04 IS MANDATORY.
+
+MINIMUM NARRATION DURATION: 90 SECONDS.
+
+ORIGINAL SFX GENERATION IS REQUIRED WHEN SUPPORTED.
+
+THE WORLD MUST FEEL LIKE ONE CONSISTENT 3D UNIVERSE.

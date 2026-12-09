@@ -1,0 +1,48 @@
+Attack on Titan Part 05 — Asset Manifest (verified by extraction + visual inspection + md5)
+Audio: voiceover_part_05.wav.mp3-in-wav-name 79.96s mono (BELOW 90s gate, waiver pending user decision)
+       background_music_part_05.mp3 380.06s stereo (same duration/track family as Parts01-04, hash differs)
+Texts: voiceover_5.txt (36 lines Darija script) | video_prompt_5.txt (1191 lines, 14 shots)
+       NOTE actual filenames differ from prompt references ("video soundover text part 5.txt" etc.)
+
+CHARACTERS (all visually inspected; all carry a navy filename banner strip at bottom)
+eren_cadet.png      | Eren Yeager cadet headshot (anime still) | Mission-critical | SAME identity as Part04 eren2 look | APPROVED
+mikasa_cadet.png    | Mikasa Ackerman cadet | Mission-critical | SAME identity as mikasa2 (red scarf) | APPROVED
+armin_cadet.png     | Armin Arlert cadet | Mission-critical | SAME identity as armin2 | APPROVED
+keith_shadis.png    | Keith Shadis instructor (bald, goatee, long olive coat, game art) | Shots 02-04 | SAME as Part04 shadis look | APPROVED
+annie_cadet.png     | Annie Leonhart cadet headshot, blond bob, calm | Shot 13-14 mysterious cadet (unnamed in narration) | NEW this part | APPROVED as mysterious-cadet basis
+reiner_cadet.png    | Reiner Braun cadet headshot, blond, stern | Background/group only if needed | NEW | APPROVED (bg)
+bertholdt_cadet.png | Bertholdt Hoover cadet headshot, dark hair | Background only | NEW | APPROVED (bg)
+jean_cadet.png      | Jean Kirstein cadet headshot | Background only | NEW | APPROVED (bg)
+connie_cadet.png    | Connie Springer cadet headshot, buzz cut | Background only | NEW | APPROVED (bg)
+sasha_cadet.png     | Sasha Blouse cadet headshot, brown ponytail | Background only | NEW | APPROVED (bg)
+historia_cadet.png  | Historia Reiss cadet headshot, long blond | Background only | NEW | APPROVED (bg)
+ymir_cadet.png      | Ymir cadet headshot, dark hair | Background only | NEW | APPROVED (bg)
+generic_cadets.png  | 12-cadet uniform lineup | Formation/group ref | SAME activity as Part04 | APPROVED
+cadet_uniform_reference.png | Faceless full uniform mannequin | Uniform lock | SAME | APPROVED
+cadet_group_reference.png   | Group poster + Scout flag | Composition ref only (flag NOT copied) | SAME as Part04 | APPROVED (ref)
+NOTE: Part05 character files are headshots with banner strips (different files from Part04
+turnaround sheets, md5 differs) — identities verified identical; engine looks from Part04 reused.
+
+ENVIRONMENTS
+training_platform.png        | ODM A-frame suspended-cadet rigs, rocky field | Shot 07 gear/balance | APPROVED (lock)
+training_area_background.png | Rocky valley, watchtower, lake | Distant bg | APPROVED
+outdoor_training_area.png    | Row of wooden A-frame rigs (game render) | Training ground layout | APPROVED
+training_ground_atmosphere.png| Sunset training ground silhouettes | Mood/cliffhanger | APPROVED
+military_training_ground.png | 3D valley: watchtower, fence, barracks, rock walls | Establishing | APPROVED (unique in P05)
+training_field_wide.png      | Wall + distant rigs + field | Wide shots | APPROVED
+barracks_interior.png        | Large wooden hall, tables/benches (thumbnail+banner) | Only if narration needs interior (it does not) | REF ONLY
+cadet_dormitory.png          | Stone dormitory building exterior (thumbnail+banner) | Bg architecture ref | REF ONLY
+military_barracks.png        | = wooden_training_equipment/object dup (camp aerial) | — | DUP
+cadet_training_area.png      | = P03 cadet drill still (dup a0da group) | — | DUP
+training_obstacle_course.png | = dup of cadet_training_area (md5) | — | DUP
+refugee_camp/crowd/shelters, evacuation_route, trost_district, wall_maria/rose | carried refs, md5 groups as Parts01-04 | Context only | APPROVED (ref)
+
+OBJECTS
+equipment_belt_reference.png    | Brown leather belt + harness straps on white | Shot 02-03 discovery | APPROVED (lock)
+equipment_detail_reference.png  | ODM metal boxes + brown belt close | Gear close-ups | APPROVED
+training_balance_equipment.png  | Wooden balance beam trestle | platform ref | APPROVED
+wooden_platform.png             | Wooden platform table | prop ref | APPROVED
+training_props.png              | Wooden crates stack | prop ref | APPROVED
+three_dimensional_maneuver_gear.png | ODM design sheet (JP text) | gear lock | SAME as P03/P04 APPROVED
+cadet_uniform_details.png       | Cadet on harness pole, cadets watching | Shot 05 success staging | SAME as P03/P04 APPROVED
+dust_reference/temporary_shelters/wooden_carts = camp aerial dup; refugee_bags = refugee_camp dup; stone_debris = refugee_crowd dup; training_rope_system/training_field_props dups as P04.

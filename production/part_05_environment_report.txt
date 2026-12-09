@@ -1,0 +1,12 @@
+Part 05 — Environment Report (one coherent training ground, reused from Parts 03-04 set)
+Layout (single engine set, metres): harness pole (-12.5, z0.55) centre; wooden rig tower (-16,-2.5);
+A-frame balance rigs (added P04 at (-19.5,-6.5),(-9.5,-6.5)); barracks (-17,-10.5); houses flanking;
+Wall Maria z=-14 with signs; camp tents off-camera north rows. No layout changes in Part 05.
+Architecture: timber-framed houses (plaster/brick texture, sloped tile cone roofs, wood doors/windows),
+wooden barracks/rig (drawWood), stone wall (drawBrick). Palette muted browns/tans/red roofs.
+Materials library (procedural, engine/look/draw.ts): drawBrick wall/house, drawWood, drawSidewalk ground.
+Lighting: day TOD; MOOD ramps only at frustration/mystery/cliff (look.ts).
+Refs used: training_platform (A-frames), military_training_ground (valley/barracks), cadet_uniform_details
+(harness pole staging), outdoor_training_area (rig rows), atmosphere (cliffhanger mood).
+Rejected: modern obstacle-course poster (P04 file training_obstacle_course is dup of drill still — not used).
+See production_knowledge/ENVIRONMENT_BIBLE.md for the master location list.

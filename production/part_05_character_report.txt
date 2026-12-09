@@ -1,0 +1,8 @@
+Part 05 — Character Report (identity lock; engine looks reused from Part04 unless noted)
+eren2   (Eren cadet)   : dark hair, teal eyes, tan jacket, cream shirt, white trousers — ref eren_cadet turnaround (P04) + headshot (P05) verified same identity. Shots: 01,04,05,06,12,13,14.
+mikasa2 (Mikasa cadet): black bob, RED SCARF (front/side refs P04 verified; P05 headshot pending banner crop), tan jacket/white trousers. Shots: 09-10 standouts, bg watches.
+armin2  (Armin cadet) : blond bob, blue eyes, tan jacket/white shirt. Shots: 09,11 standouts.
+shadis  (Keith Shadis): bald, goatee, olive long coat, grey shirt, white trousers, stern. Shots: 02,03,04 inspection.
+annieX  (NEW mysterious cadet): blond bob, calm — from annie_cadet.png. Shots 13-14 ONLY, unnamed in narration (do not name her on screen/text).
+cadet   (generic)     : background trainees (formation/teamwork/group shots 07-09). Named new cadets (Reiner/Bertholdt/Jean/Connie/Sasha/Historia/Ymir headshots verified) are NOT given separate looks: narration names none of them; generic cadet look avoids random main-character duplication per master S3.
+Continuity rules: cadet looks only (no child refs in P05); no face/hair/uniform changes between shots; back views = same models rotated (turnaround refs P04).

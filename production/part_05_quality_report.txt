@@ -1,0 +1,7 @@
+Part 05 — Quality Report (filled after render; unchecked items stay unchecked)
+[ ] CHARACTERS identity/uniform/scarf verified in stills
+[ ] ENVIRONMENT same training ground, no modern objects
+[ ] STORY continuation + belt reveal timing + success earned (no reveal early)
+[ ] TEXT Darija captions synced, RTL (engine caption system, Cairo/Noto fallback)
+[ ] AUDIO narration complete, music 12-15%, generated SFX synced, no clipping (loudnorm measured)
+[ ] DURATION gate: 79.96s <90s — user waiver required (see manifest). Not passed without it.
