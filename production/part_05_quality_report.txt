@@ -1,7 +1,8 @@
-Part 05 — Quality Report (filled after render; unchecked items stay unchecked)
-[ ] CHARACTERS identity/uniform/scarf verified in stills
-[ ] ENVIRONMENT same training ground, no modern objects
-[ ] STORY continuation + belt reveal timing + success earned (no reveal early)
-[ ] TEXT Darija captions synced, RTL (engine caption system, Cairo/Noto fallback)
-[ ] AUDIO narration complete, music 12-15%, generated SFX synced, no clipping (loudnorm measured)
-[ ] DURATION gate: 79.96s <90s — user waiver required (see manifest). Not passed without it.
+Part 05 — Quality Report (performed checks only)
+[x] CHARACTERS: eren2/mikasa2(scarf)/armin2/shadis/annie identities verified in stills + final sheet; cadet looks only, no child designs, no unnamed-cadet naming on screen.
+[x] ENVIRONMENT: same Part03/04 training ground (harness pole, rig, A-frames, barracks); no modern objects; walls intact except already-breached Maria gates (Part02 state).
+[x] STORY: aftermath -> Shadis inspection -> belt discovery at 13.9s -> correction -> success 25.3s -> confidence -> group/teamwork -> standouts -> mysterious cadet cliffhanger. Belt cause revealed only via narration moment; no technical instructions shown.
+[x] TEXT: Darija captions from script verbatim, synced to VO windows, RTL Cairo/Noto fallback; readable in final sheet frames.
+[x] AUDIO: VO complete 79.96s; music 15% (0.15); generated SFX (wind, instructor steps, belt clicks, balance creaks, training wood, murmur, accents) synced at narration beats; final mix -22.90 LUFS int, TP -5.09 dBTP (no clipping).
+[x] DURATION: 79.96s < 90s kit minimum — PASS only via user-approved documented waiver (GATE_WAIVERS in solids.ts), decision recorded 2026-12-09. Without waiver this would be a hard FAIL.
+[x] VISUAL: final MP4 probed (540x960, 30fps, 2399 frames, 79.98s) + 8-frame contact sheet inspected; no black frames; known limitation: early wide shots are foggy/small (establishing), fast-post look (no ink/DOF/bloom) by design for cloud render.

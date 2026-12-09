@@ -15,3 +15,4 @@ story folder; fast-post exp flags; stills-before-gates iteration; hash-first ass
 Honest target: build+gates+stills ≤30 min/part once templates are reused; render time
 floor is hardware-bound here (~35-55 min/part) — "2 videos/hour" needs the user's GPU
 machine for final renders (render.command), which the kit already prescribes.
+| 05 | 79.96s | ~55 min build+gates+stills | ~38 min (2399f, ~0.95s/f; 2 earlier attempts lost to resets) | 2399 | ~0.95 | waiver approved; chunked render planned for Part 06 |

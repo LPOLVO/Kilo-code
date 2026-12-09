@@ -1,9 +1,14 @@
-Part 05 — Time Report (actuals recorded during production; renders measured by log timestamps)
-Archive inspection + asset prep: in progress (extract, hash, visual checks, ASR)
-Environment setup: reuse Part04 set (no rebuild) — see timeline of commits
-Character prep: reuse Part04 cadet/shadis looks + 1 new look (mysterious cadet)
-Animation/staging: pending
-Sound: reuse Part01-04 SFX + 2 new (belt inspection clicks, success creak settle) — pending
-Rendering: fast-post preview (measured at render time)
-Corrections: pending
-NOTE: sandbox resets wiped 2 renders in Part03 and 1 in Part04; commit-before-render is mandatory.
+Part 05 — Time Report (actual elapsed, incl. sandbox-reset losses; ranges honest)
+Archive inspection (extract, hash, 20+ images via sheets, both txts): ~20 min
+Audio analysis + ASR: ~10 min
+Reports + ENVIRONMENT_BIBLE + templates seed: ~10 min
+Story build (copy Part04, annie look, timeline, stage/takes/set/solids): ~25 min
+Gates fix rounds (3 rounds: tokens, sightlines x2): ~25 min
+Stills QC (8 frames + sheet + 1 camera fix): ~15 min
+Sound design (belt clicks new; rest reused): ~5 min
+Rendering: fast-post preview 2399 frames. 2 attempts killed by sandbox resets (lost ~25 min total);
+  successful attempt ~38 min wall (0.95 s/frame). Total render wall-clock incl. losses ~65 min.
+Publishing (probe, QC sheet, artifacts, lessons, push): ~15 min
+Total session effort across turns: ~3.5 h calendar (resets idle time excluded from work above).
+Speed note: build+gates+stills (the reusable part) ≈ 55 min; render floor is hardware (2-core
+software WebGL). Part 06 improvement: chunked renders + commit per chunk to survive resets.

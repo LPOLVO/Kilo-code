@@ -60,3 +60,16 @@
 - Problem: bot auto-commits node_modules (20k files) -> push HTTP 413.
 - Correction (verified Parts 03+04): backup ref, reset --hard to last clean commit, re-add only artifacts, fast-forward push.
 - Lesson: check `git log` for bot commits before every push; never `git add -A` in this repo.
+
+## 2026-12-09 · Part 05 · Intake/duration
+- VO 79.96s <90s again: ffprobe first, reported with inspection, user approved waiver (3rd precedent). Gate passed with waiver; no padding/cuts/invented narration ever.
+- Lesson: ask the duration question in the SAME turn as inspection completes; never build a >90s-gated story on an unmeasured VO.
+
+## 2026-12-09 · Part 05 · Camera/staging
+- Problem: FGBLOCK clustered in first ~15 frames of takes (camera travel arc crosses south-side watchers).
+- Correction: watchers NORTH of pole subjects (far side from all south cameras) eliminated the class; az continuity between adjacent takes avoids big arcs.
+- Lesson: T() tokens must be grep-checked against generated WORDS (prefix traps: وينجح / والتنافس / فالمعدات — 3 hits this part).
+
+## 2026-12-09 · Part 05 · Assets
+- 53-file ZIP with 8 new cadet headshots: verified via one ffmpeg tile sheet (all identities match supplied roles); only Annie needed a look (mysterious cadet), rest stayed generic `cadet` per narration-names rule.
+- Lesson: montage-inspect groups of small refs in one read; hash first, open unique/new only.
