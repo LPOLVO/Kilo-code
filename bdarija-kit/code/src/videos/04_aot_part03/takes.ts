@@ -13,7 +13,7 @@ export const PROPS: Props = {
 };
 export const TAKES: Take[] = [
   {name: 'aftermath', why: 'wide on the breached inner gate aftermath, backs of onlookers below', keys: [
-    K(R.aftermath, 'prop:gateInner', 'WS', 12, 15, 42, {push: 1.1, sy: 0.3}),
+    K(R.aftermath, 'prop:gateInner', 'EWS', 12, 20, 42, {push: 1.08, sy: 0.3}),
     K(T('aftermath', 'كيتلاشى'), ['cop', 'man'], 'MS', 16, 10, 40, {move: 'arc', lead: 0.3, dur: 0.9, push: 1.05})]},
   {name: 'loss', why: 'aerial-feel wide across Wall Maria as the territory is lost', keys: [
     K(R.loss, 'prop:wallMaria', 'WS', -14, 20, 44, {push: 1.14, sy: 0.3})]},
@@ -40,16 +40,16 @@ export const TAKES: Take[] = [
     K(T('decision', 'مقتانع'), ['eren2', 'mikasa2', 'armin2'], 'MS', -10, 10, 42, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.05})]},
   {name: 'join', why: 'trio walks to the training grounds, tracking', keys: [
     K(R.join, ['eren2', 'mikasa2', 'armin2'], 'FS', 16, 44, 42, {push: 1.06}),
-    K(T('join', 'يلتحقو'), 'prop:training', 'WS', 10, 18, 44, {move: 'arc', lead: 0.4, dur: 1.2, push: 1.06, sy: 0.25})]},
+    K(T('join', 'يلتحقو'), 'prop:training', 'MS', 10, 14, 42, {move: 'arc', lead: 0.4, dur: 1.2, push: 1.06, sy: 0.25})]},
   {name: 'odm', why: 'harness training: Eren2 on the ropes, trio and cadets watching', keys: [
     K(R.odm, ['eren2', 'mikasa2', 'armin2'], 'MS', -8, 10, 42, {push: 1.05}),
     K(T('odm', 'الثلاثية'), 'eren2', 'MCU', 10, 7, 40, {move: 'dolly', lead: 0.3, dur: 1.0, push: 1.07})]},
   {name: 'newgen', why: 'new generation wide with cadet rows, slow push-in', keys: [
     K(R.newgen, ['eren2', 'mikasa2', 'armin2'], 'MS', 0, 11, 42, {push: 1.1}),
-    K(T('newgen', 'التدريب'), 'prop:rig', 'WS', 8, 14, 44, {move: 'pullpush', lead: 0.4, dur: 1.2, push: 1.05, sy: 0.25})]},
+    K(T('newgen', 'التدريب'), ['eren2', 'mikasa2', 'armin2'], 'MS', -14, 12, 42, {move: 'pullpush', lead: 0.4, dur: 1.2, push: 1.05})]},
   {name: 'cliff', why: 'trio backs at the training ground, pullback for the promise question', keys: [
     K(R.cliff, ['eren2', 'mikasa2', 'armin2'], 'MS', 0, 12, 42, {push: 1.05}),
-    K(T('cliff', 'الوعد'), 'prop:rig', 'WS', 6, 18, 44, {move: 'pullpush', lead: 0.4, dur: 1.3, push: 1.05, sy: 0.25})]},
+    K(T('cliff', 'الوعد'), ['eren2', 'mikasa2', 'armin2'], 'MS', 14, 14, 42, {move: 'pullpush', lead: 0.4, dur: 1.3, push: 1.05})]},
 ];
 export const KICKS: Kick[] = [];
 export const WHIPS: Whip[] = [];
