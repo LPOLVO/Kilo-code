@@ -89,3 +89,10 @@ Read this before building the next part. Every rule below cost a failed gate or 
 - [ ] Reuse SFX wavs from `aot-part01/work/sfx/`; synth only what's new (footsteps, 2nd impact).
 - [ ] Gates early (skeleton stage/takes), then stills sheet, fix top-3 visual defects only.
 - [ ] Launch Preview render in background while writing the manifest; commit+push before delivering.
+
+## Delivery to the repository (user rule, from Part 02 on)
+24. Every time a video finishes: copy the final MP4 + QC sheet into the repo-root `artifacts/`
+    folder (clear names: `AoT_PartNN_FINAL.mp4`), copy them to cloud `/artifacts/` too,
+    commit + push to the session branch (`kilo/bold-hash-ohp`), and give the user the
+    GitHub blob path. The cloud `/artifacts` alone is wiped by sandbox resets — the git
+    copy is the durable one. Keep `artifacts/README.md` updated with the new entry.

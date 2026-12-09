@@ -1,0 +1,22 @@
+# Finished videos — artifacts
+
+Every completed render is copied here (in the repository) as soon as it finishes,
+in addition to the cloud `/artifacts` download copy. Branch: `kilo/bold-hash-ohp`.
+Repository: https://github.com/LPOLVO/Kilo-code
+
+| File | Part | Format | Duration |
+|---|---|---|---|
+| `AoT_Part01_FINAL.mp4` | Attack on Titan — Part 01 (engine preview) | 540×960, 30fps, h264+aac | 72.32s |
+| `AoT_Part02_FINAL.mp4` | Attack on Titan — Part 02 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 95.51s |
+| `AoT_Part01_QC_sheet.jpg` | Part 01 contact sheet | — | — |
+| `AoT_Part02_QC_sheet.jpg` | Part 02 contact sheet | — | — |
+
+Direct links (branch `kilo/bold-hash-ohp`):
+- Part 01: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part01_FINAL.mp4
+- Part 02: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part02_FINAL.mp4
+
+Download on GitHub: open the file → **Download raw** button (top-right of the file view).
+
+Delivery rule (per user request): when a video finishes rendering, its MP4 + QC sheet are
+copied to this `artifacts/` folder, committed and pushed to `kilo/bold-hash-ohp`, and also
+copied to the cloud `/artifacts/` folder for in-chat download.
