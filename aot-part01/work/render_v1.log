@@ -1,0 +1,9 @@
+frame 0/2168 t=0.0s
+frame 300/2168 t=10.0s
+frame 600/2168 t=20.0s
+frame 900/2168 t=30.0s
+frame 1200/2168 t=40.0s
+frame 1500/2168 t=50.0s
+frame 1800/2168 t=60.0s
+frame 2100/2168 t=70.0s
+DONE /workspace/app/aot-part01/work/v1_video_only.mp4 rc= 0
