@@ -1,0 +1,1211 @@
+MASTER VIDEO PRODUCTION PROMPT
+
+ATTACK ON TITAN — PART 02
+
+THE FALL OF SHIGANSHINA — THE BEGINNING OF DESPAIR
+
+You are acting as a professional cinematic animation director, anime visual development artist, 3D environment artist, character consistency supervisor, cinematographer, sound designer, video editor, and quality-control supervisor.
+
+Your mission is to produce a highly polished, cinematic, visually consistent animated storytelling video based on the supplied Moroccan Darija narration and reference assets.
+
+This is PART 02 of an ongoing cinematic series.
+
+PART 01 ALREADY ESTABLISHED THE WORLD, THE THREE WALLS, SHIGANSHINA, AND THE COLOSSAL TITAN'S BREACH OF THE OUTER GATE.
+
+Your task is to continue the story naturally from the exact moment where Part 01 ended.
+
+This is not a slideshow.
+This is not a sequence of disconnected AI-generated images.
+This must feel like the next episode of the same professionally directed animated production.
+
+Maintain visual continuity with Part 01, especially character designs, architecture, atmosphere, lighting, and the appearance of the Colossal Titan.
+
+IMPORTANT: Do not rush. Inspect every supplied asset, understand its purpose, plan every scene, and verify the final result before rendering.
+
+---
+
+1. PROJECT SETTINGS
+
+- Project: Attack on Titan — Part 02
+- Episode title: The Fall of Shiganshina
+- Aspect ratio: 9:16 vertical
+- Resolution: 1080 × 1920 minimum
+- Frame rate: 30 FPS
+- Minimum narration duration: 90 seconds
+- Target narration duration: approximately 100–120 seconds
+- Visual style: High-quality cinematic anime-inspired animation
+- Language: Authentic Moroccan Darija
+- Narration: Supplied Part 02 voiceover
+- Genre: Epic mystery, dark fantasy, emotional suspense, cinematic storytelling
+- Platform: TikTok, Instagram Reels, YouTube Shorts
+
+CRITICAL DURATION REQUIREMENT:
+
+The finished narration MUST be at least 90 seconds long.
+
+Do not repeat scenes or stretch silent footage to pretend the narration meets the minimum duration.
+
+First inspect the actual voiceover file and measure its duration.
+
+If the supplied voiceover is shorter than 90 seconds, STOP and report the actual duration. Do not silently cut the story, invent narration, or claim that the duration requirement has been met.
+
+The narration is the master timeline.
+
+Build the visual timeline around the actual narration timestamps.
+
+Do not remove, rewrite, or skip any spoken words.
+
+---
+
+2. MANDATORY ASSET INSPECTION — DO THIS FIRST
+
+Before creating anything, inspect EVERY uploaded file individually.
+
+The expected project archive is:
+
+Attack_on_Titan_Part_02.zip
+
+Extract the archive and inspect all files inside it.
+
+Do not assume that a filename accurately represents the image.
+
+Open and examine every image at full resolution.
+
+For every asset, verify:
+
+1. What character, environment, or object it actually contains.
+2. Whether the image is clear and usable.
+3. Whether the character is fully visible or cropped.
+4. Whether the face, hairstyle, clothing, and proportions are identifiable.
+5. Whether the image matches the intended scene.
+6. Whether its visual style is consistent with Part 01.
+7. Whether it can be used as a front, side, rear, environment, or composition reference.
+8. Whether it contains unwanted text, watermarks, or visual artifacts.
+
+Create an internal asset manifest containing:
+
+- Exact filename.
+- Asset category.
+- Visual description.
+- Intended scenes.
+- Important identity details.
+- Potential problems.
+- Whether additional reference images are needed.
+
+Never silently ignore a supplied reference image.
+
+If an important asset is missing, unclear, corrupted, or incompatible, report the problem before production.
+
+Do not pretend that an asset was inspected if it was not actually accessible.
+
+---
+
+3. REFERENCE ASSET DIRECTORY
+
+Use the following folder structure.
+
+A. CHARACTER REFERENCES
+
+characters/eren_child.png
+
+Eren Yeager as a child.
+
+Preserve his exact facial identity, hairstyle, eye appearance, clothing, and proportions.
+
+characters/mikasa_child.png
+
+Mikasa Ackerman as a child.
+
+Preserve her exact identity, hairstyle, facial features, clothing, and especially her recognizable red scarf.
+
+characters/armin_child.png
+
+Armin Arlert as a child.
+
+Preserve his exact facial identity, hairstyle, clothing, and proportions.
+
+characters/colossal_titan.png
+
+The Colossal Titan.
+
+Reuse the exact visual identity established in Part 01.
+
+characters/carla_yeager.png
+
+Carla Yeager.
+
+Preserve her character design and clothing. She is Eren's mother.
+
+characters/hannes.png
+
+Hannes.
+
+Preserve his face, hairstyle, clothing, and recognizable appearance.
+
+characters/armored_titan.png
+
+The Armored Titan.
+
+This character is REQUIRED for the final sequence of Part 02.
+
+Preserve its distinctive armored body structure, proportions, head design, and overall silhouette.
+
+Do not confuse the Armored Titan with the Colossal Titan.
+
+B. ENVIRONMENT REFERENCES
+
+environments/shiganshina.png
+
+The original Shiganshina district established in Part 01.
+
+environments/shiganshina_damaged.png
+
+The same district after the outer gate breach.
+
+Maintain the same architecture, street layout, buildings, and general geography.
+
+environments/outer_gate.png
+
+The outer gate of Shiganshina.
+
+environments/inner_gate.png
+
+The inner gate associated with the Wall Maria defense line.
+
+Do not confuse the two gates.
+
+environments/wall_maria.png
+
+Wall Maria.
+
+environments/wall_rose.png
+
+Wall Rose.
+
+environments/evacuation_route.png
+
+The route used by civilians leaving the affected district.
+
+environments/refugee_crowd.png
+
+Refugees and civilians escaping the disaster.
+
+environments/trost_refugees.png
+
+Refugees arriving at a safer location.
+
+environments/ruined_home.png
+
+The damaged Yeager family home.
+
+environments/damaged_streets.png
+
+Streets affected by the destruction.
+
+C. OPTIONAL SUPPORTING REFERENCES
+
+objects/wooden_carts.png
+
+objects/stone_debris.png
+
+objects/marketplace_props.png
+
+objects/refugee_bags.png
+
+objects/evacuation_boats.png
+
+objects/dust_reference.png
+
+objects/titan_scale_reference.png
+
+These references should support environmental continuity and visual realism.
+
+D. AUDIO REFERENCES
+
+audio/voiceover_part_02.wav
+
+The final Moroccan Darija narration for Part 02.
+
+This is the primary timing reference.
+
+audio/background_music_part_02.mp3
+
+The selected background music.
+
+audio/part_02_sfx/
+
+Use this directory for the selected professional sound effects, if supplied.
+
+Inspect all audio files before editing.
+
+If the voiceover or background music is missing, report it before final production.
+
+---
+
+4. CHARACTER IDENTITY LOCK
+
+Character consistency is a critical requirement.
+
+The supplied reference images are the identity source.
+
+For Eren, Mikasa, Armin, Carla, Hannes, the Colossal Titan, and the Armored Titan:
+
+- Preserve facial structure.
+- Preserve eye shape and eye color.
+- Preserve hairstyle and hair color.
+- Preserve clothing and clothing colors.
+- Preserve body proportions.
+- Preserve recognizable accessories.
+- Preserve the character's age and overall appearance shown in the supplied reference.
+- Never randomly redesign a character between shots.
+- Never create unintended duplicates.
+- Never merge features from two different characters.
+- Never generate distorted or inconsistent faces.
+
+SPECIAL CHARACTER REQUIREMENTS
+
+EREN
+
+Use eren_child.png.
+
+Eren is a child during these events.
+
+His emotions should develop naturally:
+
+- Confusion.
+- Shock.
+- Fear.
+- Grief.
+- Anger.
+- Determination.
+
+Do not make him look like an adult version of himself.
+
+MIKASA
+
+Use mikasa_child.png.
+
+Her red scarf must remain visually consistent.
+
+Her expressions should be subtle, emotional, and believable.
+
+ARMIN
+
+Use armin_child.png.
+
+Armin must retain his recognizable child appearance.
+
+Important chronology: Do not falsely place Armin inside the Yeager family home during Carla's rescue. Show him separately among the people affected by the evacuation, then reconnect the characters later if the narration requires it.
+
+CARLA
+
+Use carla_yeager.png.
+
+Show her as Eren's mother.
+
+Her final scenes must remain emotionally powerful but non-graphic.
+
+Do not show disturbing imagery, explicit injuries, or graphic violence.
+
+HANNES
+
+Use hannes.png.
+
+He must look like the same character in every shot.
+
+His actions should communicate that he is trying to protect the children, even when the situation becomes overwhelming.
+
+COLOSSAL TITAN
+
+Use colossal_titan.png.
+
+Maintain the exact visual identity established in Part 01.
+
+Do not redesign it or change its proportions.
+
+ARMORED TITAN
+
+Use armored_titan.png.
+
+The Armored Titan must have a clearly different silhouette and body design from the Colossal Titan.
+
+Do not use the Colossal Titan model as a substitute.
+
+---
+
+5. ENVIRONMENT AND WORLD CONTINUITY
+
+Part 02 must feel like it takes place in the exact same world as Part 01.
+
+Maintain consistency in:
+
+- Shiganshina architecture.
+- Wall Maria structure.
+- Outer gate design.
+- Inner gate design.
+- Street layout.
+- Rooftops.
+- Building materials.
+- Stone textures.
+- Environmental lighting.
+- Weather and atmosphere.
+- Relative scale of buildings and walls.
+
+IMPORTANT STORY GEOGRAPHY:
+
+1. Shiganshina is located at the southern edge of Wall Maria.
+2. The Colossal Titan breached Shiganshina's OUTER GATE in Part 01.
+3. Titans now enter through the breached outer gate.
+4. Civilians attempt to escape.
+5. Later, the Armored Titan attacks the INNER GATE associated with the Wall Maria defense line.
+6. The two gate events must remain visually and geographically distinct.
+
+Never show the Armored Titan breaking the outer gate.
+
+Never show the Colossal Titan performing the Armored Titan's later action.
+
+Do not depict all three walls collapsing.
+
+---
+
+6. EXTREME VISUAL QUALITY REQUIREMENTS
+
+Every shot must receive professional visual attention.
+
+A. TEXTURES
+
+Pay close attention to all visible surfaces:
+
+- Stone walls must have believable stone texture.
+- Buildings must have detailed roofs, wooden beams, windows, doors, and architectural structure.
+- Streets must have believable stone or dirt surfaces.
+- Clothing must show natural fabric folds and material differences.
+- Hair must have coherent strands and natural movement.
+- Skin must retain consistent shading and detail.
+- Titan anatomy must match the supplied reference.
+- Dust and debris must have natural volume and movement.
+- Damaged buildings must show believable environmental wear without excessive destruction.
+
+Avoid:
+
+- Flat plastic-looking materials.
+- Blurry textures.
+- Repeated texture patterns.
+- Floating objects.
+- Unrealistic proportions.
+- Random architectural changes.
+- Excessive visual noise.
+
+B. LIGHTING
+
+Use cinematic lighting with a clear visual purpose.
+
+Escape scenes:
+
+- Natural daylight.
+- Atmospheric dust.
+- Directional sunlight.
+- Realistic shadows.
+- Slightly muted colors.
+
+Emotional scenes:
+
+- Soft, controlled lighting.
+- Carefully composed close-ups.
+- Natural facial shading.
+- Subtle environmental depth.
+
+Armored Titan reveal:
+
+- Dramatic silhouette.
+- Atmospheric shadows.
+- Controlled highlights on armor.
+- Strong visual separation from the background.
+
+Maintain lighting continuity within the same location and time.
+
+C. DEPTH AND ATMOSPHERE
+
+Every environment should contain believable depth:
+
+- Foreground details.
+- Main subject.
+- Background architecture.
+- Atmospheric perspective.
+- Appropriate depth of field.
+
+Do not blur important story information.
+
+Keep characters and important story actions readable on a small mobile screen.
+
+---
+
+7. SHOT-BY-SHOT STORYBOARD
+
+Follow the narration exactly.
+
+The following shots are a creative planning guide, not fixed timestamps.
+
+The actual voiceover determines the final timing.
+
+SHOT 01 — THE AFTERMATH OF THE BREACH
+
+Opening sequence.
+
+Visual direction:
+
+- Continue directly from the final visual atmosphere of Part 01.
+- Show the breached outer gate.
+- Show dust spreading through the entrance.
+- Reveal the city in confusion.
+- Show civilians realizing that the entrance is no longer secure.
+- Use a cinematic wide shot to establish the damaged district.
+
+The viewer must immediately understand that the previous episode's attack has consequences.
+
+Reference:
+
+- outer_gate.png
+- shiganshina_damaged.png
+- damaged_streets.png
+- refugee_crowd.png
+
+Do not replay the entire Part 01 introduction.
+
+Begin with the aftermath.
+
+SHOT 02 — TITANS ENTER SHIGANSHINA
+
+Visual direction:
+
+- Show distant Titans entering through the breached outer gate.
+- Use wide shots to communicate their scale.
+- Show civilians moving away from the danger.
+- Show dust and atmospheric movement.
+- Use a carefully controlled tracking camera.
+- Preserve the city's established architecture.
+
+Keep the scene non-graphic.
+
+Do not show explicit injuries or disturbing close-ups.
+
+Reference:
+
+- colossal_titan.png
+- shiganshina_damaged.png
+- outer_gate.png
+- titan_scale_reference.png
+
+SHOT 03 — THE YEAGER FAMILY HOME
+
+Visual direction:
+
+- Transition from the wider city chaos to the Yeager family home.
+- Show Eren and Mikasa searching for safety.
+- Show the home damaged and partially blocked by debris.
+- Introduce Carla naturally.
+- Use a medium shot to establish the location.
+- Use close-ups to communicate the characters' emotions.
+
+The house must remain spatially consistent throughout the sequence.
+
+Reference:
+
+- ruined_home.png
+- eren_child.png
+- mikasa_child.png
+- carla_yeager.png
+
+Do not create a completely different house between shots.
+
+SHOT 04 — CARLA AND THE CHILDREN
+
+This is the emotional center of the episode.
+
+Visual direction:
+
+- Show Carla in a difficult situation inside or near the damaged home.
+- Show Eren and Mikasa reacting emotionally.
+- Use controlled close-ups.
+- Show Carla's expression and the children's concern.
+- Maintain emotional realism.
+- Do not use graphic or disturbing imagery.
+- Do not show explicit injuries.
+- Do not exaggerate facial expressions into cartoon-like reactions.
+
+The purpose of this scene is to communicate the family's tragedy through acting, framing, and sound.
+
+Reference:
+
+- carla_yeager.png
+- eren_child.png
+- mikasa_child.png
+- ruined_home.png
+
+SHOT 05 — HANNES ARRIVES
+
+Visual direction:
+
+- Introduce Hannes in a coherent continuation of the home scene.
+- Show him recognizing the danger.
+- Show him approaching Eren and Mikasa.
+- Use a medium shot to establish all three characters.
+- Use close-ups for their reactions.
+- Show Hannes deciding to carry the children away from the dangerous area.
+
+Reference:
+
+- hannes.png
+- eren_child.png
+- mikasa_child.png
+- ruined_home.png
+
+Hannes must remain visually consistent.
+
+Do not introduce random soldiers or unrelated characters into the foreground.
+
+SHOT 06 — THE ESCAPE
+
+Visual direction:
+
+- Show Hannes carrying the children away.
+- Use a tracking shot that follows their movement through the city.
+- Show damaged buildings in the background.
+- Show dust and distant Titans.
+- Use natural movement in clothing and hair.
+- Keep the camera stable enough for the viewer to understand the action.
+
+The scene should feel urgent but not visually confusing.
+
+Reference:
+
+- hannes.png
+- eren_child.png
+- mikasa_child.png
+- damaged_streets.png
+- shiganshina_damaged.png
+
+SHOT 07 — ARMIN AMONG THE REFUGEES
+
+Visual direction:
+
+- Introduce Armin separately among the displaced civilians.
+- Show him looking toward the damaged district.
+- Use a close-up to communicate fear and uncertainty.
+- Show people moving around him.
+- Keep the environment connected to the established evacuation route.
+
+Do not falsely imply that Armin was physically present during Carla's rescue.
+
+Reference:
+
+- armin_child.png
+- refugee_crowd.png
+- evacuation_route.png
+
+SHOT 08 — THE EVACUATION
+
+Visual direction:
+
+- Show civilians leaving the affected area.
+- Use wide environmental shots to communicate the number of people displaced.
+- Show carts, belongings, and people moving toward safety.
+- Show Eren and Mikasa among the escaping people when appropriate to the narration.
+- Show Armin in the wider refugee movement if the story timeline supports it.
+- Use a gradual camera pullback.
+
+The atmosphere should communicate loss, uncertainty, and the collapse of everyday life.
+
+Reference:
+
+- evacuation_route.png
+- refugee_crowd.png
+- trost_refugees.png
+- evacuation_boats.png
+
+Do not show an unrelated modern-looking evacuation environment.
+
+SHOT 09 — A SECOND LINE OF DEFENSE
+
+Visual direction:
+
+- Transition to the inner gate associated with Wall Maria.
+- Establish the location clearly before showing the Armored Titan.
+- Use a wide shot of the gate and surrounding defensive architecture.
+- Show soldiers and civilians reacting to a new threat.
+- Gradually introduce a massive silhouette approaching the gate.
+
+Reference:
+
+- inner_gate.png
+- wall_maria.png
+- armored_titan.png
+
+The viewer must understand that this is a different gate from the one shown in Part 01.
+
+SHOT 10 — THE ARMORED TITAN REVEAL
+
+This is the major cinematic reveal of Part 02.
+
+Visual direction:
+
+1. Establish the inner gate.
+2. Introduce a distant silhouette.
+3. Slowly reveal the Armored Titan.
+4. Use a controlled upward camera tilt.
+5. Show the armor covering its body.
+6. Establish its scale relative to the gate.
+7. Use a dramatic but restrained sound design.
+8. Keep the character's anatomy consistent with armored_titan.png.
+
+The Armored Titan must not look like the Colossal Titan.
+
+Preserve its distinctive armored appearance.
+
+Do not create an unrelated monster.
+
+SHOT 11 — THE INNER GATE IS BREACHED
+
+Visual direction:
+
+- Show the Armored Titan making contact with the inner gate.
+- Make the action readable.
+- Show the gate being breached.
+- Use controlled environmental dust and debris.
+- Maintain continuity between the gate before and after the impact.
+- Show the reaction of people who realize the defense line has been breached.
+
+Keep the scene cinematic and non-graphic.
+
+IMPORTANT:
+
+- This is the INNER GATE sequence.
+- Do not reuse the outer gate environment from Part 01.
+- Do not show all three walls collapsing.
+- Do not create an unrelated explosion.
+- Do not change the Titan's appearance during the action.
+- Do not show the gate breaking before the impact.
+
+Reference:
+
+- armored_titan.png
+- inner_gate.png
+- wall_maria.png
+- stone_debris.png
+- dust_reference.png
+
+SHOT 12 — FINAL CLIFFHANGER
+
+Visual direction:
+
+- Show the Armored Titan in a powerful wide composition.
+- Show the breached gate and the scale of the disaster.
+- Cut to a short emotional reaction from the refugees or the children if supported by the narration.
+- Gradually darken the atmosphere.
+- Leave clean negative space for the final Arabic text.
+
+Display:
+
+"ولكن اللي وقع ماكانش غير بداية الكارثة..."
+
+Then:
+
+"يتبع — الجزء الثالث"
+
+Use the exact wording supplied in the narration if it differs from this suggested visual text.
+
+End with a controlled cinematic fade.
+
+---
+
+8. TEXT AND TYPOGRAPHY SUPERVISION
+
+All on-screen text is part of the storytelling.
+
+Create a text overlay plan with:
+
+- Exact text.
+- Scene number.
+- Start timestamp.
+- End timestamp.
+- Screen position.
+- Font size.
+- Alignment.
+- Animation.
+- Background contrast.
+
+Use Arabic text exactly as supplied.
+
+Suggested text overlays:
+
+- "شيغانشينا"
+- "كارثة ماكان حتى واحد متوقعها"
+- "العملاق المدرع"
+- "يتبع — الجزء الثالث"
+
+Do not add all suggested text automatically.
+
+Only use text that supports the narration and does not spoil the next episode.
+
+Typography requirements:
+
+- Correct Arabic spelling.
+- Clean professional Arabic font.
+- Correct right-to-left direction.
+- No broken Arabic letters.
+- No disconnected characters.
+- No mirrored text.
+- High contrast.
+- Large enough for mobile screens.
+
+Do not ask the video generator to invent complex Arabic text inside the image if it cannot render Arabic correctly.
+
+Create all Arabic overlays in the editing stage instead.
+
+If subtitles are enabled, synchronize them with the actual voiceover in short natural phrases.
+
+Keep captions away from platform interface areas at the top and bottom of the vertical frame.
+
+---
+
+9. CAMERA DIRECTION
+
+Every camera movement must have a clear purpose.
+
+Use:
+
+- Cinematic aerial tracking.
+- Smooth push-ins.
+- Controlled upward tilts.
+- Wide establishing shots.
+- Medium environmental shots.
+- Close-ups for emotional acting.
+- Tracking shots during evacuation.
+- Carefully controlled impact shake.
+- Slow pullbacks for scale and emotional distance.
+
+Avoid:
+
+- Random zooming.
+- Unmotivated camera rotation.
+- Excessive motion blur.
+- Sudden changes in perspective.
+- Repeated identical camera movements.
+- Cutting away before an important action is understood.
+
+The viewer must always understand:
+
+- Where the camera is.
+- What the main subject is.
+- What is happening.
+- How the characters relate to the environment.
+
+---
+
+10. ANIMATION AND PHYSICS
+
+Do not use static images with artificial zoom as a substitute for animation.
+
+Animate the important elements:
+
+- Camera movement.
+- Character head movement.
+- Natural blinking when appropriate.
+- Facial expressions.
+- Hair and clothing movement.
+- Civilian walking cycles.
+- Environmental dust.
+- Atmospheric particles.
+- Cart movement.
+- Titan movement.
+- Gate impact.
+- Debris movement.
+- Lighting changes.
+
+For the gate sequences, maintain physical continuity between frames.
+
+Objects must not teleport, disappear, or change shape randomly.
+
+Characters must not slide unnaturally across the ground.
+
+The Titans must feel heavy and enormous.
+
+Avoid exaggerated cartoon physics.
+
+For emotional scenes, prioritize subtle facial animation and natural body language over exaggerated movement.
+
+---
+
+11. AUDIO AND SOUND DESIGN
+
+The supplied voiceover is the master audio track.
+
+First inspect:
+
+- Exact duration.
+- Speech timing.
+- Pauses.
+- Emotional changes.
+- Important words.
+- Final cliffhanger timing.
+
+Do not rewrite, replace, or invent narration.
+
+AUDIO LEVELS
+
+Use these as starting targets:
+
+- Voiceover: 100% reference level.
+- Background music: approximately 15%.
+- Sound effects: approximately 8%.
+
+Adjust the mix based on actual loudness and clarity, not percentages alone.
+
+The voiceover must always remain clear and dominant.
+
+BACKGROUND MUSIC
+
+Use the supplied background_music_part_02.mp3.
+
+Build the music around the emotional progression:
+
+- Opening: immediate tension following Part 01.
+- Titans entering the district: rising suspense.
+- Yeager family home: emotional and restrained.
+- Hannes escape: urgent cinematic rhythm.
+- Evacuation: sad, reflective atmosphere.
+- Armored Titan reveal: dramatic musical rise.
+- Final cliffhanger: suspenseful musical hold.
+
+Do not let the music overpower the narration.
+
+Do not introduce unrelated songs or copyrighted soundtrack recordings unless the user has supplied an appropriately licensed version.
+
+---
+
+11.1 PROFESSIONAL CINEMATIC SOUND EFFECTS (SFX) — MANDATORY
+
+Sound effects are a critical part of this production.
+
+Do not rely only on background music and narration.
+
+Create a rich, professional cinematic soundscape that makes the world feel alive.
+
+A. CITY AFTERMATH
+
+Add subtle environmental sounds:
+
+- Wind through damaged streets.
+- Distant city ambience.
+- Falling dust and small debris.
+- Distant footsteps.
+- Wooden structures moving.
+- Low environmental rumble.
+- Distant crowd activity.
+
+B. TITANS ENTERING THE DISTRICT
+
+Use:
+
+- Deep distant footsteps.
+- Heavy environmental rumble.
+- Low-frequency movement.
+- Subtle debris sounds.
+- Distant structural movement.
+- Atmospheric tension risers.
+
+The sounds should communicate enormous scale without overwhelming the narration.
+
+C. THE YEAGER FAMILY HOME
+
+Use restrained emotional sound design:
+
+- Subtle wind through damaged structures.
+- Small pieces of debris settling.
+- Wooden creaking.
+- Gentle clothing movement.
+- Footsteps approaching.
+- A controlled reduction in background ambience during emotional pauses.
+
+Do not use exaggerated horror sounds.
+
+D. HANNES ARRIVAL AND ESCAPE
+
+Use:
+
+- Footsteps.
+- Clothing movement.
+- Natural movement sounds.
+- Distant crowd ambience.
+- Environmental rumble.
+- Carefully synchronized transitions as Hannes carries the children away.
+
+Avoid unnecessary screaming or invented intelligible dialogue.
+
+E. EVACUATION
+
+Use:
+
+- Crowd ambience.
+- Footsteps on stone and dirt.
+- Wooden carts.
+- Moving belongings.
+- Wind.
+- Distant footsteps and environmental movement.
+- Subtle atmospheric transitions.
+
+Keep the narration clear.
+
+F. ARMORED TITAN REVEAL
+
+This moment requires particularly careful sound design.
+
+Use:
+
+- A gradual low-frequency rumble.
+- Distant heavy footsteps.
+- A restrained cinematic riser.
+- Brief atmospheric silence if it fits the narration.
+- A powerful but controlled reveal accent.
+- Subtle armor movement sounds where visually appropriate.
+
+The Armored Titan must feel massive and imposing.
+
+G. INNER GATE IMPACT
+
+Create a layered cinematic soundscape:
+
+- Heavy movement buildup.
+- Deep structural collision.
+- Stone and gate cracking.
+- Falling debris.
+- Dust movement.
+- Controlled low-frequency impact.
+- Distant environmental reactions.
+
+Synchronize all effects with the visible animation.
+
+Do not add random explosions.
+
+H. FINAL CLIFFHANGER
+
+For the final sequence:
+
+- Gradually reduce unnecessary environmental sounds.
+- Use a subtle suspenseful atmospheric layer.
+- Allow the narration to remain completely clear.
+- End with a carefully timed musical and atmospheric fade.
+
+I. PROFESSIONAL SFX MIXING RULES
+
+- Use high-quality, clean sound effects.
+- Match every effect to its visual source.
+- Synchronize major SFX with the exact action.
+- Use realistic volume, distance, and spatial perspective.
+- Apply appropriate reverb and environmental acoustics.
+- Avoid clipping, distortion, harsh frequencies, and excessive bass.
+- Avoid repetitive or obviously reused effects.
+- Do not use random sound effects simply to fill silence.
+- Keep the voiceover dominant at all times.
+- Duck background music and SFX whenever narration requires clarity.
+- Do not let multiple loud effects overlap unnecessarily.
+
+J. SOUND DESIGN QUALITY CONTROL
+
+Before final rendering, review the entire video with headphones.
+
+Check that:
+
+1. Every major visual event has an appropriate sound.
+2. The family scene has restrained, emotional sound design.
+3. The evacuation feels alive.
+4. The Armored Titan reveal feels powerful.
+5. The inner gate impact is synchronized perfectly.
+6. Environmental sounds match the location.
+7. Sound effects have believable volume and distance.
+8. The voiceover remains clear throughout.
+9. Music and SFX work together without competing.
+10. The final cliffhanger has the intended emotional impact.
+
+FINAL SFX REQUIREMENT:
+
+The final video must have professional cinematic sound design, not just background music.
+
+---
+
+12. EDITING AND TRANSITIONS
+
+The entire video must feel like one continuous cinematic production.
+
+Use transitions that support the story.
+
+Examples:
+
+- Match cut from the breached outer gate to the damaged city.
+- Environmental transition into the Yeager family home.
+- Emotional close-up transitions.
+- Tracking transition during the escape.
+- Gradual transition into the evacuation.
+- Dramatic reveal transition for the Armored Titan.
+- Controlled impact cut at the inner gate.
+- Cinematic fade at the final cliffhanger.
+
+Do not use random templates or flashy transitions.
+
+Avoid excessive effects that distract from the story.
+
+---
+
+13. QUALITY CONTROL — MANDATORY
+
+Before rendering the final video, inspect the complete production.
+
+Do not skip this stage.
+
+CHARACTER CHECK
+
+- Does every character match the supplied reference?
+- Are faces consistent?
+- Are outfits consistent?
+- Are proportions correct?
+- Is Mikasa's red scarf consistent?
+- Does Hannes remain visually consistent?
+- Are there any duplicated or distorted characters?
+- Is Armin placed correctly in the chronology?
+
+ENVIRONMENT CHECK
+
+- Does Shiganshina match Part 01?
+- Is the outer gate visually distinct from the inner gate?
+- Is the Yeager family home consistent?
+- Are evacuation environments coherent?
+- Does Wall Maria retain its established appearance?
+
+TITAN CHECK
+
+- Does the Colossal Titan match Part 01?
+- Does the Armored Titan match its own reference?
+- Are their silhouettes clearly different?
+- Is the Armored Titan shown at the correct gate?
+- Is the destruction limited to the intended gate?
+
+STORY CHECK
+
+- Does Part 02 continue directly from Part 01?
+- Is the order of events understandable?
+- Is Carla's scene non-graphic?
+- Is Hannes's role understandable?
+- Is Armin's placement accurate?
+- Is the evacuation shown coherently?
+- Does the final reveal lead naturally into Part 03?
+
+TEXT CHECK
+
+- Are all Arabic words spelled correctly?
+- Are Arabic letters connected properly?
+- Is RTL alignment correct?
+- Are captions synchronized?
+- Is all text readable on a phone?
+
+AUDIO CHECK
+
+- Is the entire narration present?
+- Is the narration at least 90 seconds?
+- Are there missing words?
+- Is the background music too loud?
+- Are sound effects synchronized?
+- Is the final cliffhanger audible and clear?
+
+VISUAL CHECK
+
+- Are textures sharp?
+- Is lighting consistent?
+- Are there flickering objects?
+- Are there deformed hands or faces?
+- Are there floating objects?
+- Are there unwanted black frames?
+- Are there sudden visual style changes?
+- Are the important actions easy to understand?
+
+---
+
+14. RENDER AND REVIEW WORKFLOW
+
+Follow this exact order:
+
+1. Inspect the complete ZIP archive.
+2. Extract and inspect every asset.
+3. Inspect the narration and music.
+4. Verify that the narration is at least 90 seconds.
+5. Create the final scene plan.
+6. Create the shot timeline using real voiceover timestamps.
+7. Establish character and environment references.
+8. Build the scenes.
+9. Add character animation and camera movement.
+10. Add visual effects.
+11. Add text overlays and captions.
+12. Synchronize music and sound effects.
+13. Run all available technical and visual checks.
+14. Render a low-resolution preview.
+15. Watch the ENTIRE preview from beginning to end.
+16. Inspect every scene, transition, character, text overlay, and impact.
+17. Fix all visible problems.
+18. Render the final high-quality video.
+
+If the preview contains an obvious defect, do not proceed to final rendering until it is corrected.
+
+Keep production versions separate:
+
+- v1 — first preview.
+- v2 — corrected preview.
+- v3 — approved final version.
+
+Never overwrite the only working version.
+
+---
+
+15. STRICT FINAL RULES
+
+- Do not skip any supplied asset without reporting why.
+- Do not ignore the voiceover.
+- Do not invent additional dialogue.
+- Do not change the story chronology.
+- Do not redesign the characters.
+- Do not replace the Colossal Titan with another monster.
+- Do not confuse the Colossal Titan with the Armored Titan.
+- Do not confuse the outer gate with the inner gate.
+- Do not destroy all three walls.
+- Do not use incorrect Arabic text.
+- Do not sacrifice visual quality for speed.
+- Do not render the final video without reviewing the full preview.
+- Do not claim that a quality check passed unless it was actually performed.
+- Do not claim that the narration is 90 seconds or longer unless the actual audio duration has been measured.
+- Do not use graphic violence or disturbing imagery.
+
+If a requested feature cannot be completed with the available tools, clearly report the limitation rather than pretending it was done.
+
+---
+
+16. FINAL OBJECTIVE
+
+Produce a cinematic, carefully animated, visually coherent second episode.
+
+The audience must understand:
+
+1. What happened after the Colossal Titan breached Shiganshina's outer gate.
+2. How Titans entered the district.
+3. What happened to Eren and Mikasa's family.
+4. How Hannes tried to protect the children.
+5. How the civilians escaped.
+6. How the Armored Titan appeared at the inner gate.
+7. Why the situation became even more dangerous.
+
+Every image, texture, camera movement, sound effect, subtitle, and transition must serve the narration.
+
+The final result should feel like a professionally directed cinematic animated recap, not a collection of unrelated AI-generated shots.
+
+QUALITY IS MORE IMPORTANT THAN SPEED.
+
+CONTINUITY WITH PART 01 IS MANDATORY.
+
+MINIMUM NARRATION DURATION: 90 SECONDS.
