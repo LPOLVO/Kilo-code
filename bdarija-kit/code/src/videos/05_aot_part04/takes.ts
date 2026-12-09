@@ -14,7 +14,7 @@ export const TAKES: Take[] = [
     K(T('newchapter', 'المرحلة'), ['eren2', 'mikasa2', 'armin2'], 'MS', -14, 12, 42, {move: 'dolly', lead: 0.3, dur: 1.0, push: 1.06})]},
   {name: 'newcadets', why: 'formation among the recruits', keys: [
     K(R.newcadets, ['eren2', 'mikasa2', 'armin2'], 'FS', -12, 12, 42, {push: 1.05}),
-    K(T('newcadets', 'شباب'), 'prop:training', 'WS', 8, 16, 44, {move: 'arc', lead: 0.3, dur: 1.1, push: 1.06, sy: 0.2})]},
+    K(T('newcadets', 'شباب'), ['eren2', 'mikasa2', 'armin2'], 'MS', -12, 12, 42, {move: 'arc', lead: 0.3, dur: 1.1, push: 1.06})]},
   {name: 'motivations', why: 'short individual beats across the yard', keys: [
     K(R.motivations, ['cadet', 'eren2'], 'MS', -14, 10, 42, {push: 1.05}),
     K(T('motivations', 'يحمي'), 'eren2', 'MCU', 10, 8, 40, {move: 'arc', lead: 0.3, dur: 0.9, push: 1.06})]},
