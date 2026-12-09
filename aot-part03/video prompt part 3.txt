@@ -1,0 +1,1215 @@
+MASTER VIDEO PRODUCTION PROMPT
+
+ATTACK ON TITAN — PART 03
+
+THE FALL OF WALL MARIA — THE BEGINNING OF A NEW GENERATION
+
+You are acting as a professional cinematic animation director, anime visual development artist, 3D environment artist, character consistency supervisor, cinematographer, sound designer, video editor, and quality-control supervisor.
+
+Your mission is to produce a highly polished, cinematic, visually consistent animated storytelling video based on the supplied Moroccan Darija narration and reference assets.
+
+This is PART 03 of an ongoing cinematic series.
+
+PART 01 ESTABLISHED THE THREE WALLS, SHIGANSHINA, AND THE COLOSSAL TITAN'S BREACH OF THE OUTER GATE.
+
+PART 02 SHOWED THE FALL OF SHIGANSHINA, CARLA'S TRAGEDY, HANNES ESCAPING WITH EREN AND MIKASA, THE CIVILIAN EVACUATION, AND THE ARMORED TITAN'S BREACH OF THE INNER GATE.
+
+PART 03 MUST CONTINUE NATURALLY FROM THE EXACT ENDING OF PART 02.
+
+This episode transitions from the immediate disaster to its aftermath, the displacement of humanity, the childhood experiences of Eren, Mikasa, and Armin, and the beginning of their military training.
+
+This is not a slideshow.
+
+This is not a sequence of disconnected AI-generated images.
+
+This must feel like the next episode of the same professionally directed animated production.
+
+Maintain visual continuity with Parts 01 and 02, especially character identities, architecture, atmosphere, lighting, and the established world.
+
+IMPORTANT: Do not rush. Inspect every supplied asset, understand its purpose, plan every scene, and verify the final result before rendering.
+
+---
+
+1. PROJECT SETTINGS
+
+- Project: Attack on Titan — Part 03
+- Episode title: The Fall of Wall Maria
+- Subtitle: The Beginning of a New Generation
+- Aspect ratio: 9:16 vertical
+- Resolution: 1080 × 1920 minimum
+- Frame rate: 30 FPS
+- Minimum narration duration: 90 seconds
+- Target narration duration: approximately 100–120 seconds
+- Visual style: High-quality cinematic anime-inspired animation
+- Language: Authentic Moroccan Darija
+- Narration: Supplied Part 03 voiceover
+- Genre: Epic mystery, dark fantasy, emotional storytelling, cinematic drama
+- Platform: TikTok, Instagram Reels, YouTube Shorts
+
+CRITICAL DURATION REQUIREMENT
+
+The finished narration MUST be at least 90 seconds long.
+
+Do not repeat scenes or stretch silent footage to pretend the narration meets the minimum duration.
+
+First inspect the actual voiceover file and measure its duration.
+
+If the supplied voiceover is shorter than 90 seconds, STOP and report the actual duration.
+
+Do not silently cut the story, invent narration, or claim that the duration requirement has been met.
+
+The narration is the master timeline.
+
+Build the visual timeline around the actual narration timestamps.
+
+Do not remove, rewrite, or skip any spoken words.
+
+---
+
+2. MANDATORY ASSET INSPECTION — DO THIS FIRST
+
+The expected project archive is:
+
+Attack_on_Titan_Part_03.zip
+
+Extract the archive and inspect EVERY file individually.
+
+Do not assume that a filename accurately represents the image.
+
+Open and examine every image at full resolution.
+
+For every asset, verify:
+
+1. What character, environment, or object it actually contains.
+2. Whether the image is clear and usable.
+3. Whether the character is fully visible or cropped.
+4. Whether the face, hairstyle, clothing, and proportions are identifiable.
+5. Whether the image matches the intended scene.
+6. Whether its visual style is consistent with Parts 01 and 02.
+7. Whether it can be used as a front, side, rear, environment, or composition reference.
+8. Whether it contains unwanted text, watermarks, or visual artifacts.
+
+Create an internal asset manifest containing:
+
+- Exact filename.
+- Asset category.
+- Visual description.
+- Intended scenes.
+- Important identity details.
+- Potential problems.
+- Whether additional reference images are needed.
+
+Never silently ignore a supplied reference image.
+
+If an important asset is missing, unclear, corrupted, or incompatible, report the problem before production.
+
+Do not pretend that an asset was inspected if it was not actually accessible.
+
+---
+
+3. REFERENCE ASSET DIRECTORY
+
+Use the following folder structure.
+
+A. CHARACTER REFERENCES
+
+characters/eren_child.png
+
+Eren Yeager as a child.
+
+Preserve his exact facial identity, hairstyle, eye appearance, clothing, and proportions.
+
+characters/mikasa_child.png
+
+Mikasa Ackerman as a child.
+
+Preserve her exact identity, hairstyle, facial features, clothing, and especially her recognizable red scarf.
+
+characters/armin_child.png
+
+Armin Arlert as a child.
+
+Preserve his exact facial identity, hairstyle, clothing, and proportions.
+
+characters/eren_cadet.png
+
+Eren Yeager during military training.
+
+Use the supplied reference as the identity source. This is an older version of Eren than the child shown in the first two episodes.
+
+characters/mikasa_cadet.png
+
+Mikasa Ackerman during military training.
+
+Preserve her recognizable facial identity, hairstyle, and appearance.
+
+characters/armin_cadet.png
+
+Armin Arlert during military training.
+
+Preserve his identity and age-appropriate appearance.
+
+characters/cadet_uniform_reference.png
+
+Military cadet uniform reference.
+
+Use this to maintain consistent uniform design.
+
+characters/hannes.png
+
+Hannes.
+
+Use only if needed for a brief continuity shot or flashback.
+
+B. ENVIRONMENT REFERENCES
+
+environments/shiganshina.png
+
+The original Shiganshina district established in Part 01.
+
+environments/shiganshina_damaged.png
+
+The damaged Shiganshina district established in Part 02.
+
+environments/wall_maria.png
+
+Wall Maria.
+
+environments/wall_rose.png
+
+Wall Rose.
+
+environments/refugee_camp.png
+
+The refugee settlement or temporary living area after the fall of Wall Maria.
+
+environments/refugee_shelters.png
+
+Temporary shelters for displaced civilians.
+
+environments/refugee_crowd.png
+
+Refugees and civilians gathered after evacuation.
+
+environments/evacuation_route.png
+
+The route used by civilians leaving the affected district.
+
+environments/trost_district.png
+
+Trost district environment, if required by the narration.
+
+environments/military_training_ground.png
+
+Military training grounds.
+
+environments/cadet_training_area.png
+
+Outdoor training area for military cadets.
+
+environments/training_obstacle_course.png
+
+Training obstacle course.
+
+environments/wooden_training_equipment.png
+
+Wooden structures and training equipment.
+
+environments/military_barracks.png
+
+Military barracks and cadet living environment.
+
+environments/training_field_wide.png
+
+Wide view of the training field.
+
+C. OBJECT REFERENCES
+
+objects/refugee_bags.png
+
+objects/wooden_carts.png
+
+objects/temporary_shelters.png
+
+objects/wooden_training_equipment.png
+
+objects/training_rope_system.png
+
+objects/three_dimensional_maneuver_gear.png
+
+objects/cadet_uniform_details.png
+
+objects/training_field_props.png
+
+objects/dust_reference.png
+
+objects/stone_debris.png
+
+Objects must match the established anime-inspired world.
+
+Do not introduce modern equipment, modern vehicles, or unrelated technology.
+
+D. AUDIO REFERENCES
+
+audio/voiceover_part_03.wav
+
+The final Moroccan Darija narration for Part 03.
+
+This is the primary timing reference.
+
+audio/background_music_part_03.mp3
+
+The selected background music.
+
+audio/part_03_sfx/
+
+Use this directory for professional sound effects, if supplied.
+
+Inspect all audio files before editing.
+
+If the voiceover or background music is missing, report it before final production.
+
+E. TEXT FILES
+
+video soundover text part 3.txt
+
+The exact narration script.
+
+video prompt part 3.txt
+
+The complete production instructions.
+
+Read both files before production.
+
+The actual supplied voiceover remains the master timeline.
+
+---
+
+4. CHARACTER IDENTITY LOCK
+
+Character consistency is a critical requirement.
+
+The supplied reference images are the identity source.
+
+For Eren, Mikasa, Armin, and any returning characters:
+
+- Preserve facial structure.
+- Preserve eye shape and eye color.
+- Preserve hairstyle and hair color.
+- Preserve clothing and clothing colors.
+- Preserve body proportions.
+- Preserve recognizable accessories.
+- Preserve the correct age and appearance for each timeline.
+- Never randomly redesign a character between shots.
+- Never create unintended duplicates.
+- Never merge features from two different characters.
+- Never generate distorted or inconsistent faces.
+
+SPECIAL CHARACTER REQUIREMENTS
+
+EREN
+
+Use:
+
+- eren_child.png for childhood and aftermath scenes.
+- eren_cadet.png for military training scenes.
+
+Eren must visibly transition from his childhood appearance to his older cadet appearance.
+
+Do not mix the two versions in the same timeline.
+
+His emotions should develop naturally:
+
+- Shock.
+- Grief.
+- Anger.
+- Determination.
+- Motivation to fight the Titans.
+
+Do not make his cadet version look like a fully grown adult.
+
+MIKASA
+
+Use:
+
+- mikasa_child.png for childhood scenes.
+- mikasa_cadet.png for training scenes.
+
+Preserve her recognizable identity.
+
+Her red scarf must remain visually consistent in the childhood scenes and wherever the supplied design includes it.
+
+ARMIN
+
+Use:
+
+- armin_child.png for childhood scenes.
+- armin_cadet.png for training scenes.
+
+Preserve his recognizable appearance.
+
+His personality should communicate thoughtfulness, fear, curiosity, and determination.
+
+HANNES
+
+Use hannes.png only if a short continuity shot is necessary.
+
+Do not invent new events involving him.
+
+---
+
+5. TIMELINE AND STORY CONTINUITY
+
+This episode covers the aftermath of the fall of Shiganshina and the beginning of the main characters' training period.
+
+The story must follow this order:
+
+1. Begin with the consequences of the Armored Titan breaching the inner gate.
+2. Establish the fall of Wall Maria and the loss of the territory.
+3. Show civilians fleeing toward safer territory.
+4. Show the refugees reaching safer areas.
+5. Show the emotional consequences for Eren, Mikasa, and Armin.
+6. Establish the passage of time.
+7. Show the characters preparing to enter military training.
+8. Introduce the training environment.
+9. Show the three characters learning the basics of military preparation and maneuver equipment.
+10. End by introducing the next stage of their lives and the challenges ahead.
+
+IMPORTANT:
+
+Do not invent a detailed battle or additional Titan attack that is not present in the narration.
+
+Do not show the three walls collapsing.
+
+Do not confuse Wall Maria with Wall Rose.
+
+Do not show Eren, Mikasa, and Armin as adults.
+
+The training scenes must show the correct older cadet versions.
+
+---
+
+6. EXTREME VISUAL QUALITY REQUIREMENTS
+
+Every shot must receive professional visual attention.
+
+A. TEXTURES
+
+Pay close attention to all visible surfaces:
+
+- Stone walls must have believable stone texture.
+- Buildings must have detailed roofs, wooden beams, windows, and architectural structure.
+- Refugee shelters must look consistent with the established historical fantasy setting.
+- Streets must have believable stone or dirt surfaces.
+- Clothing must show natural fabric folds.
+- Hair must have coherent strands and natural movement.
+- Skin must retain consistent shading and detail.
+- Training equipment must look physically believable.
+- Wooden structures must show natural material texture.
+
+Avoid:
+
+- Flat plastic-looking materials.
+- Blurry textures.
+- Repeated texture patterns.
+- Floating objects.
+- Unrealistic proportions.
+- Random architectural changes.
+- Excessive visual noise.
+
+B. LIGHTING
+
+Use cinematic lighting with a clear visual purpose.
+
+Aftermath scenes:
+
+- Muted natural daylight.
+- Soft atmospheric dust.
+- Realistic shadows.
+- Desaturated environmental colors.
+
+Refugee scenes:
+
+- Natural daylight.
+- Slightly subdued color palette.
+- Atmospheric depth.
+- Emotionally restrained lighting.
+
+Training scenes:
+
+- Clear outdoor daylight.
+- Natural shadows.
+- Controlled highlights.
+- Visually readable equipment and characters.
+
+Maintain lighting continuity within the same location and time.
+
+C. DEPTH AND ATMOSPHERE
+
+Every environment should contain believable depth:
+
+- Foreground details.
+- Main subject.
+- Background architecture.
+- Atmospheric perspective.
+- Appropriate depth of field.
+
+Do not blur important story information.
+
+Keep characters and important story actions readable on a small mobile screen.
+
+---
+
+7. SHOT-BY-SHOT STORYBOARD
+
+Follow the narration exactly.
+
+The following shots are a creative planning guide, not fixed timestamps.
+
+The actual voiceover determines the final timing.
+
+SHOT 01 — THE AFTERMATH OF THE INNER GATE BREACH
+
+Opening sequence.
+
+Visual direction:
+
+- Continue from the final visual atmosphere of Part 02.
+- Show the damaged inner gate.
+- Show the aftermath of the breach.
+- Establish the scale of the disaster.
+- Show the ruined defensive area.
+- Use a cinematic wide shot.
+- Gradually reveal the consequences of the attack.
+
+The viewer must immediately recognize that this is the same world and location as the previous episode.
+
+Reference:
+
+- wall_maria.png
+- shiganshina_damaged.png
+- wall_rose.png
+- stone_debris.png
+
+Do not replay the complete Armored Titan reveal.
+
+Begin with the aftermath.
+
+SHOT 02 — THE LOSS OF WALL MARIA
+
+Visual direction:
+
+- Show a wide cinematic view of the affected territory.
+- Establish Wall Maria as the outermost wall.
+- Show the damaged defensive line.
+- Use an aerial camera movement to communicate the scale of the lost territory.
+- Show distant abandoned buildings and roads.
+- Preserve the world geography established in earlier episodes.
+
+Reference:
+
+- wall_maria.png
+- wall_rose.png
+- shiganshina_damaged.png
+
+Do not imply that Wall Rose or Wall Sina has also fallen.
+
+SHOT 03 — THE REFUGEES
+
+Visual direction:
+
+- Show large groups of civilians moving away from the affected territory.
+- Show families carrying personal belongings.
+- Show wooden carts and temporary belongings.
+- Use wide shots to establish the scale of the displacement.
+- Use medium shots to show individual emotional reactions.
+- Maintain a coherent direction of movement.
+
+Reference:
+
+- refugee_crowd.png
+- evacuation_route.png
+- refugee_bags.png
+- wooden_carts.png
+
+Keep the scene emotionally powerful without graphic imagery.
+
+SHOT 04 — ARRIVING AT A SAFER AREA
+
+Visual direction:
+
+- Show refugees reaching a safer settlement.
+- Introduce temporary shelters and crowded living conditions.
+- Show civilians gathering and trying to understand what happened.
+- Use a slow cinematic tracking shot.
+- Show the contrast between the former life inside Shiganshina and the difficult new situation.
+
+Reference:
+
+- refugee_camp.png
+- refugee_shelters.png
+- refugee_crowd.png
+
+Do not introduce modern-looking refugee facilities.
+
+SHOT 05 — EREN AFTER THE DISASTER
+
+Visual direction:
+
+- Show young Eren among the refugees.
+- Use a controlled close-up.
+- His expression should communicate grief and anger.
+- Show him looking toward the distant direction of Wall Maria.
+- Use restrained animation and natural facial expressions.
+- Do not exaggerate his emotions.
+
+Reference:
+
+- eren_child.png
+- refugee_camp.png
+
+Do not show adult Eren in this scene.
+
+SHOT 06 — MIKASA AND ARMIN
+
+Visual direction:
+
+- Show Mikasa and Armin separately or together according to the narration.
+- Maintain their childhood appearances.
+- Use medium and close-up shots.
+- Show the emotional impact of losing their former home.
+- Keep their expressions natural and believable.
+
+Reference:
+
+- mikasa_child.png
+- armin_child.png
+- refugee_camp.png
+- refugee_crowd.png
+
+Do not invent dialogue.
+
+SHOT 07 — THE PASSAGE OF TIME
+
+This is an important transition.
+
+Visual direction:
+
+- Use a cinematic time transition.
+- Show the environment changing from the immediate refugee aftermath to a later period.
+- Use a gradual lighting transition.
+- Introduce older versions of Eren, Mikasa, and Armin.
+- Ensure their appearance changes naturally to match their cadet references.
+
+Reference:
+
+- eren_child.png
+- mikasa_child.png
+- armin_child.png
+- eren_cadet.png
+- mikasa_cadet.png
+- armin_cadet.png
+
+The transition must be visually understandable.
+
+Do not morph faces unnaturally.
+
+Use a controlled cinematic transition between the two timelines.
+
+SHOT 08 — THE DECISION TO JOIN MILITARY TRAINING
+
+Visual direction:
+
+- Show the older Eren, Mikasa, and Armin preparing for military training.
+- Introduce their cadet clothing.
+- Show them approaching the training grounds.
+- Use a wide establishing shot.
+- Show the scale of the training environment.
+- Communicate that their lives are entering a new phase.
+
+Reference:
+
+- eren_cadet.png
+- mikasa_cadet.png
+- armin_cadet.png
+- military_training_ground.png
+- cadet_uniform_reference.png
+
+Preserve each character's individual identity.
+
+SHOT 09 — THE TRAINING GROUNDS
+
+Visual direction:
+
+- Establish the outdoor training area.
+- Show rows of training equipment.
+- Show other cadets in the background where appropriate.
+- Use a cinematic tracking shot across the environment.
+- Introduce the military atmosphere.
+- Keep the three main characters visually recognizable.
+
+Reference:
+
+- military_training_ground.png
+- cadet_training_area.png
+- training_field_wide.png
+- wooden_training_equipment.png
+
+Avoid modern gym equipment or modern military architecture.
+
+SHOT 10 — LEARNING TO USE MANEUVER EQUIPMENT
+
+Visual direction:
+
+- Show the cadets preparing for training with maneuver equipment.
+- Introduce the three-dimensional maneuver gear clearly.
+- Show controlled training movements.
+- Use medium shots and close-ups of the equipment.
+- Show the characters concentrating.
+- Keep the equipment consistent with the supplied reference.
+
+Reference:
+
+- three_dimensional_maneuver_gear.png
+- training_rope_system.png
+- cadet_uniform_details.png
+- eren_cadet.png
+- mikasa_cadet.png
+- armin_cadet.png
+
+Do not invent impossible equipment designs.
+
+Do not show dangerous real-world instructions or technical assembly details.
+
+This is a fictional cinematic depiction.
+
+SHOT 11 — A NEW GENERATION
+
+Visual direction:
+
+- Show Eren, Mikasa, and Armin standing together in the training environment.
+- Use a cinematic wide shot.
+- Show other cadets in the distant background.
+- Use a slow camera push-in.
+- Communicate determination and uncertainty.
+- Establish the beginning of a new stage in their lives.
+
+Reference:
+
+- eren_cadet.png
+- mikasa_cadet.png
+- armin_cadet.png
+- military_training_ground.png
+
+Do not make the characters look older than their supplied references.
+
+SHOT 12 — FINAL CLIFFHANGER
+
+Visual direction:
+
+- Show the training grounds from a dramatic angle.
+- Show the three main characters preparing for the challenges ahead.
+- Use a slow cinematic pullback.
+- Gradually darken the atmosphere.
+- Leave clean negative space for the final Arabic text.
+
+Suggested final text:
+
+"وهنا غادي تبدأ مرحلة جديدة..."
+
+Then:
+
+"يتبع — الجزء الرابع"
+
+Use the exact wording supplied in the narration if it differs from this suggested visual text.
+
+End with a controlled cinematic fade.
+
+---
+
+8. TEXT AND TYPOGRAPHY SUPERVISION
+
+All on-screen text is part of the storytelling.
+
+Create a text overlay plan with:
+
+- Exact text.
+- Scene number.
+- Start timestamp.
+- End timestamp.
+- Screen position.
+- Font size.
+- Alignment.
+- Animation.
+- Background contrast.
+
+Use Arabic text exactly as supplied.
+
+Suggested text overlays:
+
+- "سقوط سور ماريا"
+- "الناجون"
+- "بداية حياة جديدة"
+- "التدريب العسكري"
+- "يتبع — الجزء الرابع"
+
+Do not add all suggested text automatically.
+
+Only use text that supports the narration and does not spoil the next episode.
+
+Typography requirements:
+
+- Correct Arabic spelling.
+- Clean professional Arabic font.
+- Correct right-to-left direction.
+- No broken Arabic letters.
+- No disconnected characters.
+- No mirrored text.
+- High contrast.
+- Large enough for mobile screens.
+
+Do not ask the video generator to invent complex Arabic text inside the image if it cannot render Arabic correctly.
+
+Create all Arabic overlays in the editing stage instead.
+
+If subtitles are enabled, synchronize them with the actual voiceover in short natural phrases.
+
+Keep captions away from platform interface areas at the top and bottom of the vertical frame.
+
+---
+
+9. CAMERA DIRECTION
+
+Every camera movement must have a clear purpose.
+
+Use:
+
+- Cinematic aerial tracking.
+- Smooth push-ins.
+- Controlled upward tilts.
+- Wide establishing shots.
+- Medium environmental shots.
+- Close-ups for emotional acting.
+- Tracking shots during refugee movement.
+- Smooth timeline transitions.
+- Slow pullbacks for scale and emotional distance.
+
+Avoid:
+
+- Random zooming.
+- Unmotivated camera rotation.
+- Excessive motion blur.
+- Sudden changes in perspective.
+- Repeated identical camera movements.
+- Cutting away before an important action is understood.
+
+The viewer must always understand:
+
+- Where the camera is.
+- What the main subject is.
+- What is happening.
+- How the characters relate to the environment.
+
+---
+
+10. ANIMATION AND PHYSICS
+
+Do not use static images with artificial zoom as a substitute for animation.
+
+Animate the important elements:
+
+- Camera movement.
+- Character head movement.
+- Natural blinking when appropriate.
+- Facial expressions.
+- Hair and clothing movement.
+- Civilian walking cycles.
+- Environmental particles.
+- Refugee movement.
+- Cart movement.
+- Training equipment movement.
+- Natural body motion.
+- Lighting transitions.
+
+For the time transition:
+
+- Keep the childhood characters visually consistent before the transition.
+- Introduce the older cadet references after the transition.
+- Avoid unnatural face morphing.
+- Do not mix the two ages accidentally.
+
+Characters must not slide unnaturally across the ground.
+
+Objects must not teleport, disappear, or change shape randomly.
+
+For emotional scenes, prioritize subtle facial animation and natural body language over exaggerated movement.
+
+---
+
+11. AUDIO AND SOUND DESIGN
+
+The supplied voiceover is the master audio track.
+
+First inspect:
+
+- Exact duration.
+- Speech timing.
+- Pauses.
+- Emotional changes.
+- Important words.
+- Final cliffhanger timing.
+
+Do not rewrite, replace, or invent narration.
+
+AUDIO LEVELS
+
+Use these as starting targets:
+
+- Voiceover: 100% reference level.
+- Background music: approximately 15%.
+- Sound effects: approximately 8%.
+
+Adjust the mix based on actual loudness and clarity, not percentages alone.
+
+The voiceover must always remain clear and dominant.
+
+BACKGROUND MUSIC
+
+Use the supplied background_music_part_03.mp3.
+
+Build the music around the emotional progression:
+
+- Opening: aftermath of the previous disaster.
+- Wall Maria: dark and reflective atmosphere.
+- Refugees: emotional and melancholic.
+- Eren, Mikasa, and Armin: restrained emotional theme.
+- Passage of time: gradual musical transition.
+- Military training: rising determination and energy.
+- Final cliffhanger: suspenseful musical hold.
+
+Do not let the music overpower the narration.
+
+Do not introduce unrelated songs or copyrighted soundtrack recordings unless the user has supplied an appropriately licensed version.
+
+---
+
+11.1 PROFESSIONAL CINEMATIC SOUND EFFECTS (SFX) — MANDATORY
+
+Sound effects are a critical part of this production.
+
+Do not rely only on background music and narration.
+
+Create a rich, professional cinematic soundscape that makes the world feel alive.
+
+A. AFTERMATH OF THE DISASTER
+
+Add subtle environmental sounds:
+
+- Wind through damaged structures.
+- Distant environmental rumble.
+- Falling dust and small debris.
+- Distant footsteps.
+- Wooden structures moving.
+- Soft crowd ambience.
+
+B. REFUGEE MOVEMENT
+
+Use:
+
+- Footsteps on stone and dirt.
+- Wooden carts moving.
+- Clothing movement.
+- Bags and belongings shifting.
+- Distant crowd ambience.
+- Wind.
+- Subtle environmental transitions.
+
+Do not overwhelm the voiceover.
+
+C. REFUGEE SETTLEMENT
+
+Use:
+
+- Soft outdoor ambience.
+- Wind around temporary shelters.
+- Distant civilian activity.
+- Footsteps.
+- Wooden structures creaking.
+- Subtle environmental details.
+
+Keep the atmosphere emotional and believable.
+
+D. EREN, MIKASA, AND ARMIN
+
+Use restrained emotional sound design:
+
+- Soft wind.
+- Subtle clothing movement.
+- Gentle footsteps.
+- Carefully reduced background ambience during emotional pauses.
+- Minimal cinematic accents.
+
+Do not add invented intelligible dialogue.
+
+E. PASSAGE OF TIME
+
+Use:
+
+- A subtle atmospheric riser.
+- Gentle transition sound.
+- Gradual musical development.
+- A controlled cinematic transition accent.
+
+Do not use an exaggerated magical transformation sound.
+
+F. MILITARY TRAINING GROUNDS
+
+Use:
+
+- Outdoor wind.
+- Footsteps on the training field.
+- Distant cadet activity.
+- Wooden training equipment movement.
+- Equipment movement sounds.
+- Rope movement where visually appropriate.
+- Natural environmental ambience.
+
+Do not invent detailed real-world training instructions.
+
+G. MANEUVER EQUIPMENT
+
+Use restrained fictional cinematic effects:
+
+- Subtle metallic movement.
+- Equipment movement.
+- Rope and mechanism sounds.
+- Controlled movement accents.
+
+Match the sounds to what is actually visible.
+
+H. FINAL CLIFFHANGER
+
+For the final sequence:
+
+- Gradually reduce unnecessary environmental sounds.
+- Use a subtle suspenseful atmospheric layer.
+- Allow the narration to remain completely clear.
+- End with a carefully timed musical and atmospheric fade.
+
+I. PROFESSIONAL SFX MIXING RULES
+
+- Use high-quality, clean sound effects.
+- Match every effect to its visual source.
+- Synchronize major SFX with the exact action.
+- Use realistic volume, distance, and spatial perspective.
+- Apply appropriate reverb and environmental acoustics.
+- Avoid clipping, distortion, harsh frequencies, and excessive bass.
+- Avoid repetitive or obviously reused effects.
+- Do not use random sound effects simply to fill silence.
+- Keep the voiceover dominant at all times.
+- Duck background music and SFX whenever narration requires clarity.
+- Do not let multiple loud effects overlap unnecessarily.
+
+J. SOUND DESIGN QUALITY CONTROL
+
+Before final rendering, review the entire video with headphones.
+
+Check that:
+
+1. The aftermath atmosphere is believable.
+2. Refugee movement sounds natural.
+3. Emotional scenes remain restrained.
+4. The passage of time has a smooth transition.
+5. Training environments sound alive.
+6. Equipment sounds match visible movement.
+7. Sound effects have believable volume and distance.
+8. The voiceover remains clear throughout.
+9. Music and SFX work together without competing.
+10. The final cliffhanger has the intended emotional impact.
+
+FINAL SFX REQUIREMENT:
+
+The final video must have professional cinematic sound design, not just background music.
+
+---
+
+12. EDITING AND TRANSITIONS
+
+The entire video must feel like one continuous cinematic production.
+
+Use transitions that support the story.
+
+Examples:
+
+- Match cut from the damaged inner gate to the affected territory.
+- Aerial transition showing the scale of Wall Maria.
+- Environmental transition into the refugee settlement.
+- Emotional close-up transitions.
+- Gradual transition from childhood to the cadet period.
+- Cinematic reveal of the training grounds.
+- Controlled tracking transitions during training.
+- Cinematic fade at the final cliffhanger.
+
+Do not use random templates or flashy transitions.
+
+Avoid excessive effects that distract from the story.
+
+---
+
+13. QUALITY CONTROL — MANDATORY
+
+Before rendering the final video, inspect the complete production.
+
+Do not skip this stage.
+
+CHARACTER CHECK
+
+- Does every character match the supplied reference?
+- Are faces consistent?
+- Are outfits consistent?
+- Are proportions correct?
+- Is Mikasa's scarf consistent where appropriate?
+- Are childhood and cadet versions clearly separated?
+- Are there any duplicated or distorted characters?
+
+ENVIRONMENT CHECK
+
+- Does Wall Maria match the previous episodes?
+- Is Wall Rose represented correctly?
+- Are refugee environments coherent?
+- Does the training ground match the established world?
+- Are there any modern or unrelated objects?
+
+STORY CHECK
+
+- Does Part 03 continue directly from Part 02?
+- Is the order of events understandable?
+- Is the loss of Wall Maria represented correctly?
+- Are the refugees shown coherently?
+- Is the passage of time clear?
+- Are the three main characters shown at the correct ages?
+- Does the military training introduction lead naturally into Part 04?
+
+TEXT CHECK
+
+- Are all Arabic words spelled correctly?
+- Are Arabic letters connected properly?
+- Is RTL alignment correct?
+- Are captions synchronized?
+- Is all text readable on a phone?
+
+AUDIO CHECK
+
+- Is the entire narration present?
+- Is the narration at least 90 seconds?
+- Are there missing words?
+- Is the background music too loud?
+- Are sound effects synchronized?
+- Is the final cliffhanger audible and clear?
+
+VISUAL CHECK
+
+- Are textures sharp?
+- Is lighting consistent?
+- Are there flickering objects?
+- Are there deformed hands or faces?
+- Are there floating objects?
+- Are there unwanted black frames?
+- Are there sudden visual style changes?
+- Are the important actions easy to understand?
+
+---
+
+14. RENDER AND REVIEW WORKFLOW
+
+Follow this exact order:
+
+1. Inspect the complete ZIP archive.
+2. Extract and inspect every asset.
+3. Inspect the narration and music.
+4. Verify that the narration is at least 90 seconds.
+5. Create the final scene plan.
+6. Create the shot timeline using real voiceover timestamps.
+7. Establish character and environment references.
+8. Build the scenes.
+9. Add character animation and camera movement.
+10. Add visual effects.
+11. Add text overlays and captions.
+12. Synchronize music and sound effects.
+13. Run all available technical and visual checks.
+14. Render a low-resolution preview.
+15. Watch the ENTIRE preview from beginning to end.
+16. Inspect every scene, transition, character, text overlay, and sound effect.
+17. Fix all visible problems.
+18. Render the final high-quality video.
+
+If the preview contains an obvious defect, do not proceed to final rendering until it is corrected.
+
+Keep production versions separate:
+
+- v1 — first preview.
+- v2 — corrected preview.
+- v3 — approved final version.
+
+Never overwrite the only working version.
+
+---
+
+15. STRICT FINAL RULES
+
+- Do not skip any supplied asset without reporting why.
+- Do not ignore the voiceover.
+- Do not invent additional dialogue.
+- Do not change the story chronology.
+- Do not redesign the characters.
+- Do not confuse childhood and cadet character versions.
+- Do not show Eren, Mikasa, or Armin as adults.
+- Do not show all three walls collapsing.
+- Do not invent additional battles.
+- Do not use incorrect Arabic text.
+- Do not sacrifice visual quality for speed.
+- Do not render the final video without reviewing the full preview.
+- Do not claim that a quality check passed unless it was actually performed.
+- Do not claim that the narration is 90 seconds or longer unless the actual audio duration has been measured.
+- Do not use graphic violence or disturbing imagery.
+
+If a requested feature cannot be completed with the available tools, clearly report the limitation rather than pretending it was done.
+
+---
+
+16. FINAL OBJECTIVE
+
+Produce a cinematic, carefully animated, visually coherent third episode.
+
+The audience must understand:
+
+1. The consequences of the fall of Wall Maria.
+2. The displacement of civilians.
+3. The difficult new life of the survivors.
+4. The emotional impact on Eren, Mikasa, and Armin.
+5. The passage of time.
+6. The beginning of military training.
+7. The introduction of a new stage in the characters' lives.
+
+Every image, texture, camera movement, sound effect, subtitle, and transition must serve the narration.
+
+The final result should feel like a professionally directed cinematic animated recap, not a collection of unrelated AI-generated shots.
+
+QUALITY IS MORE IMPORTANT THAN SPEED.
+
+CONTINUITY WITH PARTS 01 AND 02 IS MANDATORY.
+
+MINIMUM NARRATION DURATION: 90 SECONDS.protect the children.
+5. How the civilians escaped.
+6. How the Armored Titan appeared at the inner gate.
+7. Why the situation became even more dangerous.
+
+Every image, texture, camera movement, sound effect, subtitle, and transition must serve the narration.
+
+The final result should feel like a professionally directed cinematic animated recap, not a collection of unrelated AI-generated shots.
+
+QUALITY IS MORE IMPORTANT THAN SPEED.
+
+CONTINUITY WITH PART 01 IS MANDATORY.
+
+MINIMUM NARRATION DURATION: 90 SECONDS.

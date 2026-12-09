@@ -26,7 +26,7 @@ const LIMB = '#3a2a2c';                 // stick limbs (reference: dark sticks +
 const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
-  | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker' | 'mary' | 'eren' | 'mikasa' | 'armin' | 'carla' | 'hannes';
+  | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker' | 'mary' | 'eren' | 'mikasa' | 'armin' | 'carla' | 'hannes' | 'eren2' | 'mikasa2' | 'armin2' | 'cadet';
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater';
@@ -64,6 +64,10 @@ export const LOOKS: Record<Who, Look> = {
   armin: {skin: '#f6e3cc', hair: '#e6cf7e', hairStyle: 'bob', outfit: 'vest', main: '#828b91', second: '#efe6cf', accent: '#6e6252', pants: '#a88f5f', scale: 0.66, shoe: '#5c5548'},
   carla: {skin: '#f4ddc6', hair: '#241d1c', hairStyle: 'wave', outfit: 'dress', main: '#7a3542', second: '#efe4cc', accent: '#e8dcc0', scale: 0.98, shoe: '#5a3a2a'},
   hannes: {skin: '#eec39c', hair: '#d9b96a', hairStyle: 'slick', outfit: 'vest', main: '#7a5233', second: '#ddd6c4', accent: '#4a3a28', pants: '#55504a', scale: 1.06, wide: 1.08, shoe: '#3a2c20'},
+  eren2: {skin: '#f0dcbf', hair: '#26211e', hairStyle: 'part', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', scale: 1.0, shoe: '#4a3421'},
+  mikasa2: {skin: '#f8e8da', hair: '#1c181e', hairStyle: 'bob', outfit: 'vest', main: '#94714a', second: '#f2ede2', accent: '#7e1f24', pants: '#e6dfd0', scarf: '#7e1f24', scale: 0.98, shoe: '#4a3421'},
+  armin2: {skin: '#f6e3cc', hair: '#e6cf7e', hairStyle: 'bob', outfit: 'vest', main: '#8a6844', second: '#f2ede2', accent: '#5c4a34', pants: '#ddd6c4', scale: 0.97, shoe: '#4a3421'},
+  cadet: {skin: '#eed6b8', hair: '#4a3626', hairStyle: 'part', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e0d8c6', scale: 0.98, shoe: '#4a3421'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -98,6 +102,10 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   armin:      {w: 1.0, h: 0.99, jaw: -0.04, sq: 2.05, sk: 0.03, lean: 0.0, tilt: -0.04},
   carla:      {w: 1.01, h: 0.99, jaw: -0.05, sq: 2.05, sk: -0.02, lean: 0.012, tilt: 0.0},
   hannes:     {w: 1.03, h: 0.98, jaw: 0.06, sq: 2.25, sk: 0.02, lean: 0.0, tilt: -0.06},
+  eren2:      {w: 1.0, h: 0.99, jaw: 0.06, sq: 2.2, sk: 0.02, lean: 0.0, tilt: 0.03},
+  mikasa2:    {w: 1.0, h: 1.0, jaw: -0.08, sq: 2.05, sk: -0.02, lean: 0.0, tilt: 0.0},
+  armin2:     {w: 1.0, h: 0.99, jaw: -0.04, sq: 2.05, sk: 0.03, lean: 0.0, tilt: -0.03},
+  cadet:      {w: 1.01, h: 0.98, jaw: 0.03, sq: 2.15, sk: 0.0, lean: 0.0, tilt: 0.0},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
