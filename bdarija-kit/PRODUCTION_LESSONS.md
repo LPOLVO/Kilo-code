@@ -96,3 +96,21 @@ Read this before building the next part. Every rule below cost a failed gate or 
     commit + push to the session branch (`kilo/bold-hash-ohp`), and give the user the
     GitHub blob path. The cloud `/artifacts` alone is wiped by sandbox resets — the git
     copy is the durable one. Keep `artifacts/README.md` updated with the new entry.
+
+## Part 03 additions (cadets, camp, training)
+25. Age transition without morphing: stage BOTH casts at identical positions and swap the
+    `who` at the transition second inside one staging beat (child trio → cadet trio at 53.54s);
+    camera keys name both casts. Reads as a clean time-cut, no face morphing.
+26. Cadet uniform from one reference: add generic `cadet` look + per-hero variants
+    (eren2/mikasa2/armin2) to BOTH char folders; tan cropped jacket = `vest` outfit
+    (main tan, second cream shirt, pants off-white), Mikasa keeps `scarf`. Background
+    trainees reuse the generic `cadet` look — never the 1930s cast in uniform scenes.
+27. Walking-lane corridors: when a crowd/trio walks between tents/buildings, keep the lane
+    ≥1.6 m wide in BOTH `stage.ts` paths and `solids.ts`, and raise camera elevation
+    (el 30–44) so sight-lines clear 2.6 m tent solids (OCCL behind tent). Verify with stills.
+28. Hash the WHOLE package first (`md5sum` all images): Part 03 had 5 duplicate groups
+    (same image under 3–5 filenames incl. objects). Report them; build only from the
+    unique images and note mislabels (modern steel obstacle tower ≠ AoT wooden rig).
+29. Fast-post render time scales with people count + sprites, not just frames:
+    Part 03 (3084f, crowds+tents+rig) ≈ 52 min vs Part 02 ≈ 35 min on 2 cores.
+    Budget ≈1.0 s/frame worst case; launch the render as soon as gates pass.
