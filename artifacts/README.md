@@ -10,10 +10,13 @@ Repository: https://github.com/LPOLVO/Kilo-code
 | `AoT_Part02_FINAL.mp4` | Attack on Titan — Part 02 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 95.51s |
 | `AoT_Part01_QC_sheet.jpg` | Part 01 contact sheet | — | — |
 | `AoT_Part02_QC_sheet.jpg` | Part 02 contact sheet | — | — |
+| `AoT_Part03_FINAL.mp4` | Attack on Titan — Part 03 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 102.81s |
+| `AoT_Part03_QC_sheet.jpg` | Part 03 contact sheet | — | — |
 
 Direct links (branch `kilo/bold-hash-ohp`):
 - Part 01: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part01_FINAL.mp4
 - Part 02: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part02_FINAL.mp4
+- Part 03: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part03_FINAL.mp4
 
 Download on GitHub: open the file → **Download raw** button (top-right of the file view).
 
