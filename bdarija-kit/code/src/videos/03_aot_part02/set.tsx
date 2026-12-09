@@ -160,7 +160,7 @@ export const SetBefore: React.FC<P> = ({d: m, f}) => {
     <Box p={[0, 11.1, -14]} s={[7.2, 3.8, 3]} m={m.wall} />
     <Box p={[17, 10.75, -14]} s={[7, 4.5, 3]} m={m.wall} />
     {Array.from({length: 25}, (_, i) => <Box key={'p' + i} p={[-48 + i * 4, 13.5, -14]} s={[2.2, 1, 3.4]} m={m.wall} />)}
-    <Sign tex={m.signMaria} p={[-5.0, 10.4, -12.4]} />
+    <Sign tex={m.signMaria} p={[-4.2, 10.4, -12.4]} />
     <WallRun m={m} z={-32} h={13.5} label={m.signRose} signX={-8} />
     <WallRun m={m} z={-50} h={14} label={m.signSina} signX={-8} />
     <group position={[-3.6, 0, -14]} rotation={[0, 2.15, 0.12]}><Box p={[1.8, 4.6, 0]} s={[3.6, 9.2, 0.7]} m={m.gateWood} /></group>
@@ -205,7 +205,7 @@ export const SetBefore: React.FC<P> = ({d: m, f}) => {
       </group>))}
     <mesh position={[0, 0.03, 16.5]} rotation={[-Math.PI / 2, 0, 0]} material={m.water}><planeGeometry args={[160, 9]} /></mesh>
     <Box p={[0, 0.28, 12]} s={[90, 0.56, 1.2]} m={m.stone} />
-    {[[-7, 16.2, 0.06], [9, 17.2, -0.05]].map(([x, z, ry], i) => (
+    {[[-9, 17.8, 0.06], [11, 18.6, -0.05]].map(([x, z, ry], i) => (
       <group key={i} position={[x, 0.5, z]} rotation={[0, ry, 0]}>
         <Box p={[0, 0.5, 0]} s={[11, 1.4, 3]} m={m.wood} />
         <Box p={[-1, 1.9, 0]} s={[6.5, 1.6, 2.4]} m={m.house} />

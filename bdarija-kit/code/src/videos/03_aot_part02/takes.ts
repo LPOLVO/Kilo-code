@@ -25,7 +25,7 @@ export const TAKES: Take[] = [
     K(R.carla, 'carla', 'CU', 6, 6, 40, {push: 1.04}),
     K(T('carla', 'حاولو'), 'eren', 'CU', -8, 6, 40, {move: 'dolly', lead: 0.25, dur: 0.8, push: 1.06})]},
   {name: 'hannes', why: 'follow Hannes in, then hold the pleaded decision', keys: [
-    K(R.hannes, ['eren', 'mikasa', 'carla'], 'MS', 14, 12, 42, {push: 1.06, sy: 0.2}),
+    K(R.hannes, ['eren', 'mikasa', 'carla'], 'MS', 28, 18, 42, {push: 1.06, sy: 0.2}),
     K(T('hannes', 'طلب'), ['hannes', 'eren'], 'MS', -10, 9, 40, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.06})]},
   {name: 'escape', why: 'tracking shot following Hannes carrying the children', keys: [
     K(R.escape, ['hannes', 'eren', 'mikasa'], 'MS', 14, 12, 42, {push: 1.08})]},

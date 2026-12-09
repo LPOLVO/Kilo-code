@@ -54,8 +54,8 @@ export function stage(f: number): Stage {
     case 'escape': {
       const hx = -4.6 + cl(lf / 170, 0, 1) * 3.4, hz = -1.7 + cl(lf / 170, 0, 1) * 9.5;
       P.push({who: 'hannes', p: [hx, 0, hz], act: 'walk', expr: 'worried', ry: 0.35});
-      P.push({who: 'eren', p: [hx - 0.5, 0.1, hz + 0.42], sit: true, act: 'slump', expr: 'surprised', ry: 0.35, gaze: [-6.5, 1.5, -4]});
-      P.push({who: 'mikasa', p: [hx + 0.5, 0.1, hz + 0.42], sit: true, act: 'slump', expr: 'sad', ry: 0.35});
+      P.push({who: 'eren', p: [hx - 0.5, 0.34, hz + 0.55], sit: true, act: 'slump', expr: 'surprised', ry: 0.35, gaze: [-6.5, 1.5, -4]});
+      P.push({who: 'mikasa', p: [hx + 0.5, 0.34, hz + 0.55], sit: true, act: 'slump', expr: 'sad', ry: 0.35});
       P.push({who: 'woman', p: [2.8, 0, run(2.8, -1, 20, 9)], act: 'walk', expr: 'surprised', ry: -0.2});
       P.push({who: 'man', p: [4.6, 0, run(4.6, 0, 40, 9)], act: 'walk', expr: 'worried', ry: -0.3});
       P.push({who: 'kid', p: [-1.5, 0, run(-1.5, 1, 30, 8)], act: 'walk', expr: 'worried', ry: 0.2});
@@ -64,8 +64,8 @@ export function stage(f: number): Stage {
     case 'armin': {
       const hx = -1.2 + cl(lf / 240, 0, 1) * 2.2, hz = 7.8 + cl(lf / 240, 0, 1) * 2.2;
       P.push({who: 'hannes', p: [hx, 0, hz], act: 'walk', expr: 'worried', ry: 0.3});
-      P.push({who: 'eren', p: [hx - 0.5, 0.1, hz + 0.42], sit: true, act: 'slump', expr: 'surprised', ry: -0.9, gaze: [-6.5, 1.5, -5]});
-      P.push({who: 'mikasa', p: [hx + 0.5, 0.1, hz + 0.42], sit: true, act: 'slump', expr: 'sad', ry: 0.3});
+      P.push({who: 'eren', p: [hx - 0.5, 0.34, hz + 0.55], sit: true, act: 'slump', expr: 'surprised', ry: -0.9, gaze: [-6.5, 1.5, -5]});
+      P.push({who: 'mikasa', p: [hx + 0.5, 0.34, hz + 0.55], sit: true, act: 'slump', expr: 'sad', ry: 0.3});
       P.push({who: 'armin', p: [4.6, 0, 10.2], act: 'idle', expr: 'worried', ry: 2.6, gaze: [-2, 2, -12]});
       P.push({who: 'woman', p: [3.4, 0, 9.2 + cl((lf - 60) / 180, 0, 1) * 1.5], act: 'walk', expr: 'worried', ry: 0.5, basket: true});
       P.push({who: 'man', p: [6.2, 0, 8.9 + cl((lf - 90) / 180, 0, 1) * 0.6], act: 'walk', expr: 'neutral', ry: 0.4});
