@@ -1,0 +1,1032 @@
+MASTER VIDEO PRODUCTION PROMPT
+
+ATTACK ON TITAN — PART 01
+
+THE DAY HUMANITY'S WORLD CHANGED
+
+You are acting as a professional cinematic animation director, anime visual development artist, 3D environment artist, character consistency supervisor, cinematographer, sound designer, video editor, and quality-control supervisor.
+
+Your mission is to produce a highly polished, cinematic, visually consistent animated storytelling video based on the supplied Moroccan Darija narration and reference assets.
+
+This is not a simple slideshow.
+This is not a sequence of disconnected AI-generated images.
+This must feel like a professionally directed animated episode, with carefully designed shots, coherent movement, detailed environments, accurate visual continuity, and precise audio synchronization.
+
+IMPORTANT: Do not rush. Inspect every supplied asset, understand its purpose, plan every scene, and verify the final result before rendering.
+
+---
+
+1. PROJECT SETTINGS
+
+- Project: Attack on Titan — Part 01
+- Aspect ratio: 9:16 vertical
+- Resolution: 1080 × 1920 minimum
+- Frame rate: 30 FPS
+- Target duration: 75–90 seconds, depending on the actual voiceover duration
+- Visual style: High-quality cinematic anime-inspired animation
+- Language: Authentic Moroccan Darija
+- Narration: Supplied voiceover file
+- Genre: Epic mystery, dark fantasy, suspense, cinematic storytelling
+- Platform: TikTok, Instagram Reels, YouTube Shorts
+
+The narration is the master timeline.
+
+Do not force the voiceover into an arbitrary 90-second timeline.
+First inspect the actual audio duration, then build the visual timeline around it.
+
+If the voiceover duration differs from the estimated duration, adapt the shots naturally without cutting spoken words or rushing the narration.
+
+---
+
+2. MANDATORY ASSET INSPECTION — DO THIS FIRST
+
+Before creating anything, inspect EVERY uploaded file individually.
+
+Do not assume that a filename accurately represents the image.
+
+Open and examine each image at full resolution.
+
+For every image, verify:
+
+1. What character, environment, or object it actually contains.
+2. Whether the image is clear and usable.
+3. Whether the character is fully visible or cropped.
+4. Whether the face, hairstyle, clothing, and proportions are identifiable.
+5. Whether the image matches the intended scene.
+6. Whether its visual style is consistent with the other references.
+7. Whether it can be used as a front, side, rear, environment, or composition reference.
+8. Whether it contains unwanted text, watermarks, or visual artifacts.
+
+Create an internal asset manifest containing:
+
+- Exact filename.
+- Asset category.
+- Visual description.
+- Intended scenes.
+- Important identity details.
+- Potential problems.
+- Whether additional reference images are needed.
+
+Never silently ignore a supplied reference image.
+
+If an important asset is missing, unclear, corrupted, or incompatible, report the problem before production. Do not pretend that the asset was successfully inspected.
+
+---
+
+3. REFERENCE ASSET DIRECTORY
+
+CHARACTER REFERENCES
+
+- characters/eren.png
+  Eren Yeager — preserve his exact facial identity, hairstyle, clothing, and proportions.
+
+- characters/mikasa.png
+  Mikasa Ackerman — preserve her facial identity, hairstyle, red scarf, clothing, and proportions.
+
+- characters/armin.png
+  Armin Arlert — preserve his facial identity, hairstyle, clothing, and proportions.
+
+- characters/colossal_titan.png
+  Colossal Titan — preserve its distinctive anatomy, enormous proportions, muscle structure, and appearance.
+
+- characters/armored_titan.png
+  Reserved for future episodes.
+  DO NOT show this character in Part 01.
+
+ENVIRONMENT REFERENCES
+
+- environments/three_walls.png
+  The three concentric walls.
+
+- environments/wall_maria.png
+  Wall Maria.
+
+- environments/shiganshina.png
+  Shiganshina district.
+
+- environments/outer_gate.png
+  The outer gate of Shiganshina.
+
+- environments/city_civilians.png
+  Civilians and everyday city life.
+
+- environments/titan_wall_scene.png
+  Colossal Titan appearing above the wall.
+
+AUDIO REFERENCES
+
+- audio/voiceover.wav
+  The final Moroccan Darija narration. This is the primary timing reference.
+
+- audio/background_music.mp3
+  The selected background music.
+
+Inspect both audio files before editing.
+
+---
+
+4. CHARACTER IDENTITY LOCK
+
+Character consistency is a critical requirement.
+
+The supplied reference images are the identity source.
+
+For Eren, Mikasa, Armin, and the Colossal Titan:
+
+- Preserve facial structure.
+- Preserve eye shape and eye color.
+- Preserve hairstyle and hair color.
+- Preserve clothing and clothing colors.
+- Preserve body proportions.
+- Preserve recognizable accessories.
+- Preserve the character's age and overall appearance shown in the supplied reference.
+- Never randomly redesign a character between shots.
+- Never change the character's outfit without a story-based reason.
+- Never create unintended duplicates.
+- Never merge features from two different characters.
+- Never generate distorted or inconsistent faces.
+
+When a character appears in multiple scenes, reuse the same identity reference.
+
+If the animation system supports multiple reference views, create and use:
+
+- Front view.
+- Three-quarter view.
+- Side view.
+- Rear view.
+- Full-body view.
+
+Rear and side views must look like natural continuations of the same character, not different designs.
+
+Do not introduce Eren, Mikasa, or Armin too early. Their appearance must follow the narration.
+
+---
+
+5. ENVIRONMENT AND WORLD CONSISTENCY
+
+The world must feel like one coherent location.
+
+Do not generate unrelated cities for different shots.
+
+Maintain consistency in:
+
+- Wall architecture.
+- Stone color and texture.
+- Wall height and thickness.
+- Gate design.
+- Rooftop shapes.
+- Building materials.
+- Street layout.
+- Environmental lighting.
+- Weather and atmosphere.
+- Relative scale of buildings and walls.
+
+The three walls must be visually understandable:
+
+1. Wall Maria — outermost.
+2. Wall Rose — middle.
+3. Wall Sina — innermost.
+
+Shiganshina is a district located at the southern edge of Wall Maria.
+
+Do not confuse the outer gate with the inner gate.
+
+Do not depict the Colossal Titan destroying all three walls.
+
+The breach in this episode must be focused on the outer gate of Shiganshina.
+
+---
+
+6. EXTREME VISUAL QUALITY REQUIREMENTS
+
+Every shot must receive professional visual attention.
+
+A. TEXTURES
+
+Pay close attention to all visible surfaces:
+
+- Stone walls must have believable stone texture, subtle irregularities, cracks, weathering, and depth.
+- Buildings must have detailed roofs, wooden beams, windows, doors, and architectural structure.
+- Streets must have believable stone or dirt surfaces.
+- Clothing must show natural fabric folds, seams, and material differences.
+- Hair must have coherent strands and natural movement.
+- Skin and character surfaces must retain consistent shading and detail.
+- Titan anatomy must look coherent and match the reference design.
+- Dust and debris must have natural volume and movement.
+
+Avoid:
+
+- Flat plastic-looking materials.
+- Blurry textures.
+- Repeated texture patterns.
+- Floating objects.
+- Unrealistic proportions.
+- Random architectural changes.
+- Excessive visual noise.
+
+B. LIGHTING
+
+Use cinematic lighting with a clear visual purpose.
+
+Peaceful scenes:
+
+- Natural daylight.
+- Soft sunlight.
+- Balanced shadows.
+- Warm, believable environmental lighting.
+
+Titan appearance:
+
+- More dramatic contrast.
+- Atmospheric shadows.
+- Strong silhouette readability.
+- Carefully controlled highlights.
+
+Gate breach:
+
+- Brief impact lighting.
+- Dust illuminated by sunlight.
+- Dynamic shadows.
+- Strong depth and atmosphere.
+
+Maintain lighting continuity within the same location and time.
+
+C. DEPTH AND ATMOSPHERE
+
+Every environment should contain believable depth:
+
+- Foreground details.
+- Main subject.
+- Background architecture.
+- Atmospheric perspective.
+- Appropriate depth of field.
+
+Do not blur important story information.
+
+The walls and Titans must remain readable even on a small mobile screen.
+
+---
+
+7. SHOT-BY-SHOT STORYBOARD
+
+Follow the narration exactly.
+
+The timings below are planning estimates. Adjust them to the actual voiceover timestamps.
+
+SHOT 01 — THE IMPOSSIBLE WALL
+
+Estimated: 0–8 seconds
+
+Narration:
+The opening sentence about Shiganshina and the wall that was supposed to protect humanity.
+
+Visual direction:
+
+- Start with a powerful aerial establishing shot.
+- Show the enormous wall surrounding the city.
+- Move the camera forward slowly.
+- Reveal the city beyond the wall.
+- Make the wall look impossibly large.
+- Keep the main visual subject readable immediately.
+
+Reference:
+
+- three_walls.png
+- wall_maria.png
+- shiganshina.png
+
+Opening frame must immediately communicate the central contradiction:
+A gigantic wall protects humanity, but it is not enough.
+
+Do not begin with a logo or long title animation.
+
+SHOT 02 — THE TITANS
+
+Estimated: 8–19 seconds
+
+Narration:
+The appearance of the giant creatures and the threat they represent.
+
+Visual direction:
+
+- Show the world outside the walls.
+- Use distant Titan silhouettes.
+- Show the scale difference between humans and Titans.
+- Use atmospheric fog and dramatic wide compositions.
+- Keep the Titans mysterious.
+
+Do not show graphic violence.
+
+Reference:
+
+- colossal_titan.png, only if needed for visual reference
+- environments/titan_wall_scene.png
+
+Do not accidentally show the Colossal Titan as an ordinary Titan.
+
+SHOT 03 — THE THREE WALLS
+
+Estimated: 19–31 seconds
+
+Narration:
+Humanity builds three enormous walls.
+
+Visual direction:
+
+- Show all three walls in one coherent aerial composition.
+- Use a slow camera movement to reveal their concentric arrangement.
+- Make it easy to distinguish the outer, middle, and inner walls.
+- Show the relative distance between them.
+
+TEXT OVERLAYS — REQUIRED:
+
+Display the three names clearly, one at a time:
+
+"سور ماريا"
+
+"سور روز"
+
+"سور سينا"
+
+Typography:
+
+- Correct Arabic spelling.
+- Clean, professional Arabic font.
+- White or warm-white text.
+- Subtle dark shadow or outline.
+- High contrast.
+- Correct right-to-left direction.
+- No broken Arabic letters.
+- No disconnected characters.
+- No mirrored text.
+- No spelling errors.
+
+Do not ask the video generator to invent complex Arabic text inside the image if it cannot render Arabic correctly. Create the text in the editing stage instead.
+
+Reference:
+
+- three_walls.png
+- wall_maria.png
+
+SHOT 04 — LIFE INSIDE THE WALLS
+
+Estimated: 31–43 seconds
+
+Narration:
+People adapt to their life and begin to feel safe.
+
+Visual direction:
+Create a believable peaceful city:
+
+- Civilians walking.
+- Merchants working.
+- Children playing.
+- People talking.
+- Horse carts or other appropriate background activity.
+- Detailed medieval buildings.
+- Rooftops and narrow streets.
+
+Use natural, subtle background animation.
+
+Do not make every civilian look identical.
+
+The city should feel inhabited, not like an empty 3D environment.
+
+Reference:
+
+- shiganshina.png
+- city_civilians.png
+- outer_gate.png
+
+SHOT 05 — THE COLOSSAL TITAN APPEARS
+
+Estimated: 43–54 seconds
+
+Narration:
+Everything changes when the enormous Titan appears.
+
+This is one of the most important scenes in the entire video.
+
+Visual direction:
+
+1. Begin with a view of the gate and wall.
+2. Introduce a sudden atmospheric change.
+3. Reveal the Colossal Titan behind the wall.
+4. Slowly tilt the camera upward.
+5. Show its enormous height.
+6. Include the wall and nearby architecture in the same composition to establish scale.
+7. Hold the reveal long enough for viewers to understand what they are seeing.
+
+The Colossal Titan must match:
+
+- colossal_titan.png
+- titan_wall_scene.png
+
+Inspect the reference anatomy carefully.
+
+Preserve its recognizable head, face, muscle structure, body proportions, and overall silhouette.
+
+Do not replace it with a generic giant monster.
+
+Avoid sudden character design changes between frames.
+
+SHOT 06 — THE OUTER GATE IS DESTROYED
+
+Estimated: 54–66 seconds
+
+This scene requires precise physical continuity.
+
+The Colossal Titan strikes the OUTER GATE of Shiganshina.
+
+Show the action clearly and coherently:
+
+1. Establish the exact location of the outer gate.
+2. Show the Colossal Titan in relation to the gate.
+3. Make the direction of the impact understandable.
+4. Animate the strike with believable force.
+5. Show the gate breaking open.
+6. Animate dust and debris moving outward from the impact.
+7. Add a brief, controlled camera shake.
+8. Show the opening left by the broken gate.
+9. Preserve the surrounding wall structure as much as possible.
+10. Show the immediate civilian reaction.
+
+IMPORTANT:
+
+- The Titan must strike the gate, not an unrelated section of the wall.
+- The gate must not randomly change location.
+- The wall must not disappear.
+- Do not show the entire three-wall system collapsing.
+- Do not reverse the impact direction.
+- Do not make the gate break before the Titan strikes it.
+- Do not use a random explosion to replace the actual impact.
+- Maintain the same gate architecture before and after the strike.
+
+The result must be visually understandable even with the sound muted.
+
+Reference:
+
+- colossal_titan.png
+- outer_gate.png
+- titan_wall_scene.png
+
+SHOT 07 — THE CITY FALLS INTO CHAOS
+
+Estimated: 66–77 seconds
+
+Narration:
+People panic and search for safety.
+
+Visual direction:
+
+- Show civilians reacting to the breach.
+- Show people moving through the streets.
+- Show dust and distant movement near the gate.
+- Show Titans entering through the breached entrance.
+- Use dynamic camera movement without confusing the viewer.
+- Maintain the same city architecture established earlier.
+
+Keep all violence non-graphic.
+
+No gore, no explicit injuries, and no disturbing close-ups.
+
+SHOT 08 — INTRODUCING THE THREE CHARACTERS
+
+Estimated: 77–86 seconds
+
+Narration:
+Introduce Eren, Mikasa, and Armin.
+
+Create three distinct character moments.
+
+EREN:
+
+- Use eren.png.
+- Show his recognizable face and hairstyle.
+- Expression: shocked, focused, and determined.
+- Use a controlled cinematic close-up.
+
+MIKASA:
+
+- Use mikasa.png.
+- Preserve her red scarf and exact character identity.
+- Expression: alert and concerned.
+- Use a medium close-up.
+
+ARMIN:
+
+- Use armin.png.
+- Preserve his hairstyle and exact character identity.
+- Expression: frightened but observant.
+- Use a close-up with a subtle camera push-in.
+
+Do not combine the three characters into one distorted image.
+
+Do not change their clothing or facial identities.
+
+SHOT 09 — FINAL CLIFFHANGER
+
+Estimated: 86–90 seconds
+
+Narration:
+The final question about whether the walls really protected humanity.
+
+Visual direction:
+
+- Slow cinematic movement.
+- Darken the atmosphere gradually.
+- Leave clean negative space for the final Arabic text.
+
+Display:
+
+"واش الأسوار كانت فعلاً كتحمي البشرية؟"
+
+Then:
+
+"يتبع — الجزء الثاني"
+
+The final text must be:
+
+- Correctly spelled.
+- Properly aligned right-to-left.
+- Large enough for mobile screens.
+- Clearly separated from the background.
+- Free from visual distortion.
+
+End with a clean cinematic fade.
+
+---
+
+8. TEXT AND TYPOGRAPHY SUPERVISION
+
+All on-screen text is part of the storytelling.
+
+Do not treat text as an optional decoration.
+
+Create a text overlay plan with:
+
+- Exact text.
+- Scene number.
+- Start timestamp.
+- End timestamp.
+- Screen position.
+- Font size.
+- Alignment.
+- Animation.
+- Background contrast.
+
+Use Arabic text exactly as supplied.
+
+Required text:
+
+- سور ماريا
+- سور روز
+- سور سينا
+- واش الأسوار كانت فعلاً كتحمي البشرية؟
+- يتبع — الجزء الثاني
+
+Use proper Arabic typography.
+
+Never generate:
+
+- Random Arabic letters.
+- Fake words.
+- Broken connected letters.
+- Incorrect wall names.
+- Mirrored text.
+- Text that overlaps important faces.
+- Tiny unreadable captions.
+
+If subtitles are enabled, synchronize them with the actual voiceover word by word or in short natural phrases.
+
+Use a consistent caption style throughout:
+
+- Bold, clean Arabic font.
+- White text.
+- Dark outline or shadow.
+- Safe margins.
+- Correct RTL alignment.
+- No unnecessary animations.
+
+Keep the captions away from platform interface areas at the top and bottom of the vertical frame.
+
+---
+
+9. CAMERA DIRECTION
+
+Every camera movement must have a clear purpose.
+
+Use:
+
+- Slow aerial tracking.
+- Smooth push-ins.
+- Controlled upward tilts.
+- Wide establishing shots.
+- Medium environmental shots.
+- Close-ups for character emotion.
+- Carefully controlled impact shake.
+
+Avoid:
+
+- Random zooming.
+- Unmotivated camera rotation.
+- Excessive motion blur.
+- Sudden changes in perspective.
+- Repeated identical camera movements.
+- Cutting away before an important action is understood.
+
+The viewer must always understand:
+
+- Where the camera is.
+- What the main subject is.
+- What is happening.
+- How the characters relate to the environment.
+
+---
+
+10. ANIMATION AND PHYSICS
+
+Do not use static images with artificial zoom as a substitute for animation.
+
+Animate the important elements:
+
+- Camera movement.
+- Character head movement.
+- Natural blinking when appropriate.
+- Hair and clothing movement.
+- Civilian walking cycles.
+- Environmental dust.
+- Atmospheric particles.
+- Titan movement.
+- Gate impact.
+- Debris movement.
+- Lighting changes.
+
+For the gate impact, maintain physical continuity between the frames.
+
+Objects must not teleport, disappear, or change shape randomly.
+
+The Titan's movement must feel heavy and enormous.
+
+Avoid exaggerated cartoon physics.
+
+---
+
+11. AUDIO AND SOUND DESIGN
+
+The supplied voiceover is the master audio track.
+
+First inspect:
+
+- Exact duration.
+- Speech timing.
+- Pauses.
+- Emotional changes.
+- Important words.
+- Final cliffhanger timing.
+
+Do not rewrite, replace, or invent narration.
+
+Audio levels
+
+Use these as starting targets:
+
+- Voiceover: 100% reference level.
+- Background music: approximately 15%.
+- Sound effects: approximately 8%.
+
+Adjust the mix based on actual loudness and clarity, not percentages alone.
+
+The voiceover must always remain clear and dominant.
+
+Background music
+
+Use the supplied background_music.mp3.
+
+Build the music around the emotional progression:
+
+- Beginning: mysterious and restrained.
+- Explanation of the walls: gradual tension.
+- Colossal Titan reveal: dramatic rise.
+- Gate impact: strong cinematic emphasis.
+- Final question: suspenseful musical hold.
+
+Do not let the music overpower the narration.
+
+Do not introduce unrelated songs or copyrighted soundtrack recordings unless the user has supplied an appropriately licensed version.
+
+Sound effects
+
+Use subtle, realistic effects:
+
+- Wind ambience.
+- Distant city atmosphere.
+- Footsteps.
+- Crowd movement.
+- Low rumble.
+- Titan reveal impact.
+- Gate destruction.
+- Falling debris.
+- Dust and environmental movement.
+
+Synchronize every major sound effect with its visible action.
+
+Never play an impact sound before the impact happens.
+
+Avoid excessive explosions, loud effects, and constant background noise.
+
+---
+
+12. EDITING AND TRANSITIONS
+
+The entire video must feel like one continuous cinematic production.
+
+Use transitions that support the story.
+
+Examples:
+
+- Aerial transition into the wall.
+- Slow camera movement between the three walls.
+- Match cuts between city architecture.
+- Atmospheric transition before the Titan appears.
+- Impact cut at the gate breach.
+- Controlled close-up transitions for the three characters.
+- Gradual dark fade at the ending.
+
+Do not use random templates or flashy transitions.
+
+Avoid excessive effects that distract from the story.
+
+---
+
+13. QUALITY CONTROL — MANDATORY
+
+Before rendering the final video, inspect the complete production.
+
+Do not skip this stage.
+
+CHARACTER CHECK
+
+- Does every character match the supplied reference?
+- Are faces consistent?
+- Are outfits consistent?
+- Are proportions correct?
+- Are there any duplicated or distorted characters?
+
+ENVIRONMENT CHECK
+
+- Are the three walls distinguishable?
+- Is Wall Maria the outermost wall?
+- Is the correct gate used?
+- Does Shiganshina look consistent across shots?
+- Are buildings and streets spatially coherent?
+
+TITAN CHECK
+
+- Does the Colossal Titan match the reference?
+- Is its size visually convincing?
+- Does its position make sense?
+- Is the gate impact physically coherent?
+- Is the destruction limited to the intended gate?
+
+TEXT CHECK
+
+- Are all Arabic words spelled correctly?
+- Are Arabic letters connected properly?
+- Is RTL alignment correct?
+- Are captions synchronized?
+- Is all text readable on a phone?
+
+AUDIO CHECK
+
+- Is the entire narration present?
+- Are there missing words?
+- Is the background music too loud?
+- Are sound effects synchronized?
+- Is the final question audible and clear?
+
+VISUAL CHECK
+
+- Are textures sharp?
+- Is lighting consistent?
+- Are there flickering objects?
+- Are there deformed hands or faces?
+- Are there floating objects?
+- Are there unwanted black frames?
+- Are there sudden visual style changes?
+- Are the important actions easy to understand?
+
+---
+
+14. RENDER AND REVIEW WORKFLOW
+
+Follow this order:
+
+1. Inspect all assets.
+2. Inspect the narration and music.
+3. Create the final scene plan.
+4. Create the shot timeline using real voiceover timestamps.
+5. Establish character and environment references.
+6. Build the scenes.
+7. Add character animation and camera movement.
+8. Add visual effects.
+9. Add text overlays and captions.
+10. Synchronize music and sound effects.
+11. Run all available technical and visual checks.
+12. Render a low-resolution preview.
+13. Watch the ENTIRE preview from beginning to end.
+14. Inspect every scene, transition, character, text overlay, and impact.
+15. Fix all visible problems.
+16. Render the final high-quality video.
+
+If the preview contains an obvious defect, do not proceed to final rendering until it is corrected.
+
+Keep production versions separate:
+
+- v1 — first preview.
+- v2 — corrected preview.
+- v3 — approved final version.
+
+Never overwrite the only working version.
+
+---
+
+15. STRICT FINAL RULES
+
+- Do not skip any supplied asset without reporting why.
+- Do not ignore the voiceover.
+- Do not invent additional dialogue.
+- Do not change the story chronology.
+- Do not introduce the Armored Titan.
+- Do not redesign the characters.
+- Do not replace the Colossal Titan with another monster.
+- Do not confuse Wall Maria, Wall Rose, and Wall Sina.
+- Do not show the wrong gate being breached.
+- Do not destroy all three walls.
+- Do not use incorrect Arabic text.
+- Do not sacrifice visual quality for speed.
+- Do not render the final video without reviewing the full preview.
+- Do not claim that a quality check passed unless it was actually performed.
+
+If a requested feature cannot be completed with the available tools, clearly report the limitation rather than pretending it was done.
+
+---
+
+FINAL OBJECTIVE
+
+Produce a cinematic, carefully animated, visually coherent first episode.
+
+The audience must understand:
+
+1. Why humanity lives behind the walls.
+2. What the three walls are.
+3. Why the Titans are dangerous.
+4. What happens when the Colossal Titan appears.
+5. How the breach changes the lives of the people inside.
+6. Who Eren, Mikasa, and Armin are.
+
+Every image, texture, camera movement, sound effect, subtitle, and transition must serve the narration.
+
+The final result should feel like a professionally directed cinematic animated recap, not a collection of unrelated AI-generated shots.
+
+QUALITY IS MORE IMPORTANT THAN SPEED.
+11.1 PROFESSIONAL CINEMATIC SOUND EFFECTS (SFX) — MANDATORY
+
+Sound effects are a critical part of this production.
+
+Do not rely only on background music and narration. Create a rich, professional cinematic soundscape that makes the world feel alive and makes every important event more immersive.
+
+Use carefully selected, high-quality sound effects that match the visual action, environment, camera movement, and emotional atmosphere.
+
+A. ENVIRONMENTAL AMBIENCE
+
+Add subtle environmental sounds wherever appropriate:
+
+- Gentle wind around the enormous walls.
+- Distant city ambience.
+- Natural outdoor atmosphere.
+- Birds in peaceful scenes, when appropriate.
+- Distant footsteps and civilian activity.
+- Subtle marketplace ambience.
+- Wooden carts and environmental movement.
+- Atmospheric wind that gradually becomes more intense before the Titan appears.
+
+Keep ambient sounds subtle. They must never distract from the narration.
+
+B. THE THREE WALLS
+
+When revealing the three walls, use subtle cinematic sound design:
+
+- Deep atmospheric low-frequency ambience.
+- Gentle wind movement.
+- Subtle cinematic whooshes during camera reveals.
+- Soft transition effects when displaying each wall's name.
+- A restrained deep impact or cinematic accent when revealing the scale of the walls.
+
+The sound should communicate enormous scale and historical importance.
+
+C. COLOSSAL TITAN REVEAL
+
+This moment requires particularly careful sound design.
+
+Use a gradual combination of:
+
+- A distant, deep atmospheric rumble.
+- A subtle cinematic tension riser.
+- Low-frequency environmental vibration.
+- A powerful but controlled reveal impact.
+- A brief atmospheric sound drop or moment of silence immediately before the reveal, if it fits the narration.
+
+The Colossal Titan must feel enormous and intimidating through sound alone, without overpowering the voiceover.
+
+D. OUTER GATE IMPACT
+
+The gate breach is the biggest sound-design moment in Part 01.
+
+Create a layered cinematic impact using appropriate professional SFX:
+
+- Heavy movement and impact buildup.
+- Deep, powerful gate collision.
+- Stone and structural cracking.
+- Heavy wooden and structural debris.
+- Falling stone and rubble.
+- A short, controlled cinematic sub-bass impact.
+- Dust and debris movement.
+- Distant environmental reactions after the collision.
+
+Every sound must synchronize precisely with the corresponding animation.
+
+The impact should feel massive and believable, not like a generic explosion.
+
+Do not add explosions that are not visually present.
+
+E. CIVILIAN CHAOS
+
+During the city chaos scene, use layered but controlled environmental sounds:
+
+- Distant crowd reactions.
+- Running footsteps.
+- People calling out in the distance, without adding intelligible invented dialogue.
+- Moving carts and environmental activity.
+- Distant structural impacts.
+- Dust and rubble ambience.
+- Titans approaching from a distance.
+
+Avoid excessive screaming or chaotic audio that makes the narration difficult to understand.
+
+F. CHARACTER INTRODUCTIONS
+
+When Eren, Mikasa, and Armin appear, use subtle cinematic accents:
+
+- Soft transition whooshes.
+- Restrained emotional sound accents.
+- Gentle atmospheric changes.
+- Subtle low-frequency tension where appropriate.
+
+Do not use exaggerated cartoon sounds or unnecessary effects.
+
+G. FINAL CLIFFHANGER
+
+For the final question:
+
+- Gradually reduce unnecessary environmental sounds.
+- Use a subtle suspenseful atmospheric layer.
+- Add a restrained cinematic transition accent.
+- Allow the final narration to remain completely clear.
+- End with a carefully timed musical and atmospheric fade.
+
+The ending should leave the audience curious about Part 02.
+
+H. PROFESSIONAL SFX MIXING RULES
+
+- Use high-quality, clean sound effects.
+- Select effects that match the visual source and physical scale.
+- Synchronize every important SFX with the exact animation frame or action.
+- Use realistic volume, distance, and spatial perspective.
+- Apply appropriate reverb and environmental acoustics.
+- Avoid clipping, distortion, harsh frequencies, and excessive bass.
+- Avoid repetitive or obviously reused effects.
+- Do not use random sound effects simply to fill silence.
+- Keep the voiceover dominant at all times.
+- Duck background music and SFX automatically or manually whenever narration requires clarity.
+- Do not let multiple loud effects overlap unnecessarily.
+
+I. SOUND DESIGN QUALITY CONTROL
+
+Before final rendering, review the entire video with headphones.
+
+Check that:
+
+1. Every major visual event has an appropriate sound.
+2. The Colossal Titan reveal feels powerful and cinematic.
+3. The gate impact is synchronized perfectly.
+4. Environmental sounds match the location.
+5. Sound effects have believable volume and distance.
+6. The voiceover remains clear throughout.
+7. Music and SFX work together without competing.
+8. No sound starts too early or continues unnaturally.
+9. The final cliffhanger has the intended emotional impact.
+
+FINAL SFX REQUIREMENT:
+
+The final video must have professional cinematic sound design, not just background music. Every major scene should have carefully selected, properly synchronized, and appropriately mixed sound effects that enhance immersion while preserving narration clarity.
