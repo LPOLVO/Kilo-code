@@ -22,6 +22,9 @@
 Remotion 4.0.545, three 0.187, @react-three/fiber 8.18. Template story only (`01_example`);
 no Part 01–09 story code in any ZIP. Node ≥? (lockfile present; recovery host Node v24.22.1, no system ffmpeg/python3 — media tools via npm ffmpeg-static used for verification only, not committed).
 
+## Part 10 final (2026-12-10, engine)
+- `Attack_on_Titan_Part_10_Final.mp4` 22MB, SHA-256 21cac2a825fe7838fc771e1b51ef91da2367ba0c73b5f7d88a786bb910b11902, 540×960@30, 2404 frames, 80.51s. Story `code/src/videos/03_part10/`, audio `code/public/part10/`, pack restored `Attack_on_Titan_Part_10/` (VO MP3-in-.wav 80.12s; music SHA = Part09).
+
 ## Part 09 final (2026-12-10, engine v2)
 - `Attack_on_Titan_Part_09_Final.mp4` 20MB, SHA-256 bfc0b1d14ad64413032a4681dec1093e19ea72e7f4dcf8539baf1604386d85e3, 540×960@30, 2612 frames, 87.38s, H.264+AAC. Skill-engine story `code/src/videos/02_part09/` (VIDEO=02_part09, REMOTION_LOOK=lite). Locations: /artifacts/, repo root.
 - SUPERSEDED custom v1 (09_trost standalone): /artifacts/Attack_on_Titan_Part_09_custom_v1_SUPERSEDED.mp4 SHA 4a3b0eac…; user rejected (must match skill examples). Kept for history, do not deliver.

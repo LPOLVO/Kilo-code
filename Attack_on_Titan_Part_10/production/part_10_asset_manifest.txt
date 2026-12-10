@@ -1,0 +1,55 @@
+PART 10 ASSET MANIFEST
+
+PNG files included: 40
+characters/annie_cadet.png
+characters/ymir_cadet.png
+characters/historia_cadet.png
+characters/colossal_titan_distant_silhouette_reference.png
+characters/armin_cadet.png
+characters/cadet_group_reference.png
+characters/eren_cadet.png
+characters/cadet_uniform_reference.png
+characters/jean_cadet.png
+characters/connie_cadet.png
+characters/mikasa_cadet.png
+characters/keith_shadis.png
+characters/reiner_cadet.png
+characters/bertholdt_cadet.png
+characters/sasha_cadet.png
+storyboard/trost_part10_sequence_reference.png
+objects/three_military_branches_reference.png
+objects/equipment_belt_reference.png
+objects/wooden_platform.png
+objects/cadet_uniform_details.png
+objects/dust_reference.png
+objects/training_props.png
+objects/training_equipment_reference.png
+objects/equipment_detail_reference.png
+objects/training_balance_equipment.png
+environments/training_platform.png
+environments/training_field_wide.png
+environments/wooden_training_equipment.png
+environments/training_ground_atmosphere.png
+environments/cadet_dormitory.png
+environments/training_obstacle_course.png
+environments/military_training_ground.png
+environments/training_courtyard.png
+environments/cadet_training_area.png
+environments/wall_rose_trost_gate_reference.png
+environments/barracks_interior.png
+environments/outdoor_training_area.png
+environments/military_barracks.png
+environments/background_architecture.png
+environments/trost_district_layout_reference.png
+
+SFX WAV files included: 7
+audio/part_09_sfx/SFX_17_FINAL_SUSPENSE.wav
+audio/part_09_sfx/SFX_15_FRIENDLY_COMPETITION.wav
+audio/part_09_sfx/SFX_16_WIND_TRAINING_GROUND.wav
+audio/part_09_sfx/SFX_01_TRAINING_CAMP_AMBIENCE.wav
+audio/part_09_sfx/SFX_18_AMBIENCE_FADE.wav
+audio/part_09_sfx/SFX_02_CADET_FOOTSTEPS.wav
+audio/part_09_sfx/SFX_09_CADET_GROUP_AMBIENCE.wav
+
+Background music SHA-256: 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740
+Music is copied unchanged from Part 09.

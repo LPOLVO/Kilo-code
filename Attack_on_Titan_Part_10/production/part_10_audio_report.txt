@@ -1,0 +1,10 @@
+PART 10 AUDIO REPORT
+
+Narration script: video soundover text part 10.txt
+Word count: 201
+New voiceover WAV: NOT INCLUDED
+Background music: audio/background_music_part_09.mp3
+Music SHA-256: 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740
+Source Part 09 music SHA-256: 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740
+Exact byte-level match to Part 09: YES
+SFX: 7 inherited WAV files from Part 09; review before use.

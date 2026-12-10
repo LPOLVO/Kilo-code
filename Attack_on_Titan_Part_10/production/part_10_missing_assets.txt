@@ -1,0 +1,8 @@
+PART 10 MISSING ASSETS / LIMITATIONS
+
+1. No newly rendered cinematic AI scene PNGs are included. Eight individual image-generation prompts are included in image_generation_prompts/.
+2. The included storyboard/trost_part10_sequence_reference.png is a planning diagram, not a finished anime background.
+3. No new Part 10 voiceover WAV was supplied or generated. The Darija script is included.
+4. No final MP4 or editable video project is included.
+5. The character and environment PNGs are inherited reference assets from Part 09. They are for continuity and are not newly generated Part 10 scene renders.
+6. The SFX files are reused from Part 09 and should be auditioned before use.

@@ -19,5 +19,5 @@ Last updated: 2026-12-10 (recovery model). Full detail: `PROJECT_MEMORY/PROJECT_
 
 ## Next logical step
 1. DONE 2026-12-10: Part 09 rendered in stickman style (see Verified state). Regenerate: `cd animated-shorts-kit/code && npm install && npx remotion browser ensure && npx remotion render src/part09_index.ts Part09Preview out/final.mp4` (1080p comp id: `Part09`). Headless-Chrome hosts need Arabic fonts (fonts-noto-core) or captions render blank.
-2. Part 10: get user VO first (music file already known — confirm reuse), measure silences, clone Part09.tsx pattern with new segment table/scenes, stills QC → render → verify → update memory files.
+2. Part 11: get user VO, measure bursts (silencedetect) for caption sync, clone 03_part10 pattern with new beats/locations, gates → stills → chunk render (exp flags on 2-core) → verify → update memory. Part 10 done 2026-12-10 (2404f, 80.51s, SHA 21cac2a8…).
 3. Optional Part 09 v2: word-level caption alignment, softer dust. Update EPISODE_TRACKER/ASSET_REGISTER/PRODUCTION_NOTES/VISUAL_CONTINUITY/KNOWN_ISSUES/CHANGELOG after every stage.

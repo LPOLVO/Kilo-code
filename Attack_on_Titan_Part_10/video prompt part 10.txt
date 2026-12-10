@@ -1,0 +1,446 @@
+ATTACK ON TITAN — PART 10
+PRODUCTION MASTER VIDEO PROMPT
+Episode continuity: direct continuation of Part 09. This document is the authoritative direction for a cinematic, non-graphic recap video in Moroccan Darija.
+
+============================================================
+1. CORE MISSION
+============================================================
+Create a polished anime-recap episode that continues from the final beat of Part 09. Part 09 ended after the Colossal Titan breached Trost's outer gate, Titans began entering the district, and the cadets realized their first real battle had begun. Part 10 must not replay the full breach. Open on the immediate aftermath: confusion, dust, alarms, the Colossal Titan disappearing into steam, and the defenders responding.
+
+The episode should run approximately 90 seconds to 1 minute 40 seconds depending on narration pace. Use the supplied Darija narration as the timing authority. Do not shorten, rewrite, or replace the narration unless the editor is explicitly asked to revise it.
+
+This is a production preparation package, not permission to fabricate a finished MP4 or an unprovided voice recording. Build scenes, stills, camera moves, transitions, sound placement, and timing notes. If the production environment can render video, render it; otherwise provide an honest editable project or shot plan and report what is not rendered.
+
+============================================================
+2. STORY CONTINUITY — STRICT
+============================================================
+Previous episode facts:
+- The cadets have graduated and selected military branches.
+- They arrived in Trost, a district protected by Wall Rose.
+- The Colossal Titan returned and attacked Trost's outer gate.
+- The outer gate was breached and Titans gained access to the district.
+- Part 09 ended with Eren, Mikasa, Armin and their comrades facing the crisis.
+
+Part 10 story:
+A. Immediate aftermath of the breach. Dust, alarm bells, startled soldiers and civilians moving toward evacuation routes. Keep the breach localized to Trost's outer gate.
+B. The Colossal Titan vanishes into steam. Present this as a mysterious disappearance, not a confirmed explanation. Do not invent a new ability or reveal its identity.
+C. Garrison soldiers organize a response and civilians are directed away from danger. Do not depict a full collapse of Wall Rose.
+D. Newly graduated cadets are ordered into their first real deployment. They prepare their maneuver gear and check gas, cables, blades and harnesses visually without instructional close-ups or mechanical tutorials.
+E. Eren is impatient to act; Mikasa stays close and focused; Armin is anxious but tries to follow instructions. Preserve recognizable personalities and character designs.
+F. The cadets move across rooftops toward the threatened area. End with Eren noticing Armin in immediate danger and rushing toward him. Stop before showing the outcome. This is the cliffhanger leading into Part 11.
+
+Canon and safety constraints:
+- Do not claim the entire Wall Rose has fallen.
+- Do not claim the Colossal Titan destroyed the whole wall; the breach is at Trost's outer gate.
+- Do not introduce characters who are not needed.
+- Do not invent dialogue, military ranks, or a new battle outcome.
+- No gore, blood detail, dismemberment, graphic injuries, or lingering shots of victims.
+- Action can be tense and dramatic, but keep it suitable for a teen audience.
+- Do not reveal future twists or the outcome of the cliffhanger.
+
+============================================================
+3. VISUAL STYLE
+============================================================
+Use a premium anime-cinematic look consistent with the established Part 05–09 reference pack:
+- 2D anime illustration with carefully layered depth, strong environmental perspective and restrained cinematic lighting.
+- Historically inspired walled European town, stone buildings, red/brown roofs, narrow streets, timber details, military architecture.
+- Muted earth palette, cool smoke, warm firelight only where contextually justified. Do not turn the whole city into a burning inferno.
+- Clean linework, expressive but controlled faces, consistent costume silhouettes.
+- Dynamic camera framing, readable geography, clear eyelines and action direction.
+- 16:9 landscape master composition; keep important faces and action inside central safe area for vertical crops.
+- Maintain visual continuity in weather, time of day, smoke direction, wall construction, roof colors and character clothing.
+- Avoid photorealistic live-action styling. This is an anime adaptation.
+
+Do not copy an existing anime frame exactly. Create original compositions based on the broad story facts and supplied character references. Avoid recreating exact shot layouts or distinctive frame-by-frame sequences.
+
+============================================================
+4. CHARACTER IDENTITY LOCK
+============================================================
+Use the supplied character PNGs as identity references only. They are references, not full-body model sheets. Preserve:
+- Eren Yeager: dark, short-to-medium tousled hair; determined expression; cadet/soldier uniform continuity.
+- Mikasa Ackerman: dark hair, composed and alert expression; red scarf when present in the relevant reference design; do not change its color.
+- Armin Arlert: light blond hair, youthful face, anxious but thoughtful expression.
+- Other cadets: use their correct supplied references if visible; do not assign one character's face or hair to another.
+- Garrison soldiers: visually distinct from cadets; do not label an unidentified soldier as a named canon character.
+
+Do not invent new facial features, hair colors, uniforms, badges or accessories. If a character reference is unavailable, use a distant silhouette or omit the close-up rather than guessing.
+
+============================================================
+5. ENVIRONMENT CONTINUITY
+============================================================
+Use:
+- wall_rose_trost_gate_reference.png for the Wall Rose / Trost gate visual guide.
+- trost_district_layout_reference.png for broad district layout reference only, not as an authoritative map.
+- background_architecture.png and the other supplied environment images for architectural language.
+- trost_part10_sequence_reference.png only as a storyboard flow diagram; it is not a final background.
+Keep the breach local to the outer gate. The wall continues beyond the damaged gate and remains standing. Do not add a second breach.
+
+============================================================
+6. SHOT-BY-SHOT EDIT PLAN
+============================================================
+SHOT 01 — AFTERMATH WIDE (approx. 0:00–0:09)
+Wide view of Trost from above. Dust rolls through the street near the breached outer gate. Alarm bells and distant movement establish urgency. Do not show graphic harm. Slow forward camera drift.
+
+SHOT 02 — THE STEAM (approx. 0:09–0:17)
+Low-angle view toward the damaged gate and a towering steam cloud. The Colossal Titan is no longer visible. Hold the empty space long enough to communicate mystery. No explanatory text or invented reveal.
+
+SHOT 03 — CITY RESPONSE (approx. 0:17–0:28)
+Garrison soldiers signal and direct people toward safer streets. Civilians move in organized urgency, not as a stampede. Use medium and wide shots; keep individual civilians non-identifiable.
+
+SHOT 04 — CADETS RECEIVE ORDERS (approx. 0:28–0:39)
+Eren, Mikasa, Armin and nearby cadets listen to urgent instructions. Focus on expressions and group reaction. No invented spoken dialogue; narration carries the scene.
+
+SHOT 05 — EQUIPMENT PREPARATION (approx. 0:39–0:51)
+Montage of gloved hands checking harness straps, gas canisters, cable housings and uniform fastenings. These are cinematic inserts only, not a how-to demonstration. Avoid technical diagrams or close-up procedural instruction.
+
+SHOT 06 — FIRST DEPLOYMENT (approx. 0:51–1:04)
+Cadets launch from rooftops and move above the streets using maneuver gear. Show controlled movement and readable spatial continuity. Keep cables and movement physically coherent; no impossible hovering.
+
+SHOT 07 — EREN AND MIKASA (approx. 1:04–1:14)
+Eren looks toward the danger with determination. Mikasa follows, focused and alert. Use a tracking shot with the city behind them.
+
+SHOT 08 — ARMIN IN DANGER (approx. 1:14–1:25)
+Armin is separated in the confusion and notices danger approaching. Keep the threat in a distant or partially obscured frame; no graphic contact. His expression communicates fear and urgency.
+
+SHOT 09 — CLIFFHANGER (approx. 1:25–end)
+Eren spots Armin and changes direction immediately, rushing toward him. Cut just before the rescue outcome. End on a short dramatic hold and title card: “يتبع — الجزء 11”. Do not show what happens next.
+
+Timing is flexible to match the exact supplied voiceover. Preserve the shot order and cliffhanger.
+
+============================================================
+7. CAMERA AND MOTION LANGUAGE
+============================================================
+Use deliberate camera movement:
+- Establishing shots: slow dolly or gentle aerial drift.
+- Character emotion: restrained push-in, eye-level framing.
+- Rooftop movement: lateral tracking and short follow shots, never chaotic camera shake that obscures action.
+- Threat reveal: low angle, steam layers and silhouette.
+- Cliffhanger: quick directional pan followed by a controlled hold.
+Use motion blur sparingly. Keep faces and uniforms readable. Do not create random zooms on every beat.
+
+============================================================
+8. SOUND DESIGN
+============================================================
+Use the exact supplied background_music_part_09.mp3 as the Part 10 score. It is carried forward unchanged from Part 09. Do not replace, remix, time-stretch or pitch-shift it. If the editor needs a fade, apply a non-destructive automation envelope in the project rather than altering the source file.
+
+Use only supplied SFX where appropriate:
+- city / distant alarm ambience under opening.
+- wind and dust ambience near the wall.
+- cadet footsteps and group ambience during regrouping.
+- restrained movement accents during rooftop deployment.
+- final suspense cue before the cliffhanger.
+Do not stack every SFX at once. Keep narration clearly intelligible. Avoid excessively loud impact sounds.
+
+No new voiceover WAV is included. The text file is the authoritative narration. Do not pretend a WAV exists.
+
+============================================================
+9. TEXT AND GRAPHICS
+============================================================
+Use minimal on-screen text:
+- Opening location card: “تروست — السور روز”
+- End card: “يتبع — الجزء 11”
+Use Arabic text accurately if the editor can render it. Do not add subtitles that paraphrase the entire narration unless requested. Do not insert fake episode credits or platform watermarks.
+
+============================================================
+10. EDITING AND QUALITY CONTROL
+============================================================
+- Match every visual beat to the Darija narration.
+- Keep cuts motivated by narration and action.
+- Maintain screen direction between rooftop shots.
+- Keep the outer gate breach in the same location in all relevant shots.
+- Keep the Colossal Titan absent after the steam disappearance.
+- No sudden changes to time of day, weather, wall architecture or character costumes.
+- Check Arabic spelling and right-to-left text.
+- Keep music below narration.
+- Review the complete cut for continuity and age-appropriate non-graphic depiction.
+- Export 1920x1080, 16:9, 24 or 30 fps if rendering is available.
+- If only a vertical social version is available, reframe deliberately to 1080x1920 without cutting off faces or critical action.
+
+============================================================
+11. DELIVERABLES
+============================================================
+Expected production outputs:
+1. Final edited Part 10 video only if the rendering environment supports it.
+2. Editable timeline/project if supported.
+3. Asset manifest with exact filenames.
+4. Missing asset report.
+5. Audio report distinguishing supplied music/SFX from any newly recorded voiceover.
+6. No false claims about rendered images, generated audio or completed MP4.
+
+The ZIP supplied with this prompt is the source of truth for assets. Use its actual files. Do not invent paths or silently substitute unrelated images.
+
+============================================================
+12. DETAILED VISUAL CONTINUITY CHECKLIST
+============================================================
+For every shot, compare the output against the reference pack before approval:
+- Eren's hair silhouette, eye shape and cadet uniform must remain stable.
+- Mikasa's face and dark hair must remain stable; if the red scarf is visible, preserve the same red tone and placement.
+- Armin's blond hair and facial proportions must remain stable.
+- The wall stonework must remain consistent from the establishing view through the gate aftermath.
+- The damaged gate must not move to a different side of the district between shots.
+- The skyline must retain the same roof height distribution and tower silhouettes.
+- The steam cloud must drift consistently with the established wind direction.
+- The Colossal Titan must not reappear in later shots after the disappearance beat.
+- Maneuver gear must remain attached to the same character in consecutive shots.
+- Cables must connect to plausible anchor points and must not pass through bodies or buildings.
+- No character should change uniform color between cuts.
+- Do not add extra arms, duplicate characters, malformed faces, illegible symbols or random lettering.
+
+============================================================
+13. DETAILED SHOT VARIANTS
+============================================================
+The following variants are optional coverage, not additional story events. Use them only if they fit the narration and maintain continuity.
+
+AFTERMATH COVERAGE:
+A. Extreme wide view from outside Trost, showing the outer gate damage as one localized opening.
+B. Street-level view looking toward the gate through dust.
+C. Rooftop view of distant alarm movement, with no graphic casualties.
+D. Close detail of a warning flag or alarm bell moving in the wind.
+
+STEAM COVERAGE:
+A. Empty space where the Colossal Titan had been, filled with steam.
+B. Silhouette fragments obscured by vapor only if the Titan is clearly disappearing; do not imply a second creature.
+C. Soldiers looking upward in confusion.
+D. A slow pull-back emphasizing the mystery.
+
+EVACUATION COVERAGE:
+A. Garrison soldiers directing civilians down a street.
+B. Families moving away from the threatened gate in a controlled flow.
+C. A soldier pointing toward a safer route.
+D. Cadets watching the response and receiving orders.
+Do not show a stampede, panic crush or graphic harm.
+
+PREPARATION COVERAGE:
+A. Eren tightening his harness.
+B. Mikasa checking her equipment with a focused expression.
+C. Armin taking a breath and looking toward the city.
+D. A group shot of the cadets preparing together.
+These are visual storytelling inserts only; no step-by-step technical explanation of equipment operation.
+
+ROOFTOP COVERAGE:
+A. Cadets poised on roof edges.
+B. Wide shot of multiple cadets moving between rooftops.
+C. Eren and Mikasa moving in the same direction.
+D. Armin separated in a wide composition.
+E. Eren turning sharply after spotting Armin.
+Maintain believable scale and direction. Do not show the rescue result.
+
+============================================================
+14. AUDIO MIX NOTES
+============================================================
+Narration is the foreground. Keep music supportive and lower than speech. Leave a small amount of headroom and avoid clipping. Do not use sudden high-volume effects. Use ambience to bridge cuts rather than adding a new sound on every frame.
+
+Suggested broad placement:
+- Opening: low city ambience and distant alarm.
+- Steam disappearance: wind and soft steam-like ambience.
+- Evacuation: restrained crowd bed and footsteps.
+- Cadet orders: ambience dips so the narration is clear.
+- Gear preparation: quiet cloth/metal movement accents.
+- Rooftop deployment: short movement accents and wind.
+- Cliffhanger: a restrained suspense accent, then cut cleanly.
+
+The supplied SFX are inherited reference effects from the previous episode. Review them before use. They may not all fit this episode. Do not claim that they are newly recorded for Part 10.
+
+============================================================
+15. FINAL EDITOR REVIEW QUESTIONS
+============================================================
+Before export, confirm:
+1. Does the opening begin immediately after the Part 09 breach?
+2. Is the Colossal Titan absent after the steam disappearance?
+3. Is the breach localized to Trost's outer gate?
+4. Does Wall Rose remain standing?
+5. Are Eren, Mikasa and Armin visually consistent?
+6. Are the cadets shown as newly graduated soldiers rather than experienced veterans?
+7. Is the maneuver-gear action readable and non-graphic?
+8. Does the episode end before the outcome of Eren rushing toward Armin?
+9. Is the Part 11 cliffhanger clear?
+10. Is the narration intelligible over the music?
+11. Is all Arabic text spelled correctly and displayed RTL?
+12. Are any missing images or audio files honestly listed?
+
+============================================================
+16. SOCIAL-FORMAT REFRAMING
+============================================================
+If preparing a vertical version, create a separate 9:16 composition rather than simply cropping the 16:9 master. Keep faces in the upper-middle safe zone, preserve the gate and steam in the background, and avoid placing key action under platform interface overlays. For rooftop scenes, follow the character's direction of travel and leave room in front of the movement. Do not crop out the cable anchor point if it is needed to understand the movement. Do not stretch the original image to fill the frame.
+
+============================================================
+17. DELIVERY NAMING
+============================================================
+Use these exact names where applicable:
+- Attack_on_Titan_Part_10_Master_16x9.mp4
+- Attack_on_Titan_Part_10_Vertical_9x16.mp4
+- Attack_on_Titan_Part_10_Project
+- video soundover text part 10.txt
+- video prompt part 10.txt
+- MASTER ASSET PACK CREATION PROMPT part 10.txt
+- part_10_asset_manifest.txt
+- part_10_missing_assets.txt
+- part_10_audio_report.txt
+
+Only create outputs that the environment actually supports. If a final render cannot be produced, do not create a dummy MP4 or empty project folder and do not claim completion.
+
+SHOT 01 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 02 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 03 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 04 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 05 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 06 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 07 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 08 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+SHOT 09 APPROVAL NOTES
+- Verify the shot matches the narration beat and does not reveal a later event.
+- Verify character and environment references before rendering.
+- Verify no character design changes from the preceding shot.
+- Verify camera movement is smooth and does not hide the story action.
+- Verify there is no graphic injury, blood or disturbing detail.
+- Verify the gate, wall, rooftops and steam direction remain spatially consistent.
+- Verify there is no unintended on-screen text, watermark or logo.
+- Verify this shot can cut into the next shot without a geography jump.
+
+============================================================
+18. CHARACTER PERFORMANCE AND EXPRESSION GUIDE
+============================================================
+Eren:
+- Before deployment, show contained urgency rather than uncontrolled shouting.
+- During preparation, his eyes stay on the threatened district.
+- When he notices Armin, his body direction changes decisively.
+- Do not show the rescue outcome in this episode.
+Mikasa:
+- Keep her expression focused and controlled.
+- Her actions should communicate alertness and readiness.
+- Do not make her smile or behave casually during the emergency.
+Armin:
+- Show fear through posture, eyes and hesitation, not exaggerated cartoon panic.
+- Keep him recognizable and consistent with the supplied portrait.
+- His separation should read clearly from the composition.
+Supporting cadets:
+- Use varied but restrained reactions: attention, concern, concentration.
+- Avoid turning every cadet into a screaming or panicking figure.
+- Do not give a named character a line that is not in the supplied narration.
+
+============================================================
+19. ENVIRONMENT DETAIL GUIDE
+============================================================
+Trost streets:
+- Stone paving, tightly spaced buildings and a clear route toward the gate.
+- Keep street widths and building heights plausible from shot to shot.
+- Use smoke and dust sparingly to preserve visual readability.
+Rooftops:
+- Red-brown or muted tile roofs consistent with the reference pack.
+- Roof ridges and chimneys should remain stable across connected shots.
+- Avoid modern antennas, cars, electric signs or contemporary street furniture.
+Wall and gate:
+- The wall is massive and continuous except for the localized damaged outer gate.
+- Do not depict the entire wall collapsing.
+- Do not create a second breach.
+- Do not place the Colossal Titan in the background after its disappearance.
+Lighting:
+- Maintain one coherent daylight direction.
+- Dust may soften the light but should not cause a sudden night scene.
+- Avoid exaggerated fire or explosions not supported by the story.
+
+============================================================
+20. EDIT RHYTHM AND NARRATION SYNC
+============================================================
+The voiceover is approximately 201 words and is expected to last around 90–105 seconds depending on delivery speed. Use the actual recorded voice track when it becomes available to lock the edit. Until then, treat the shot timings in Section 6 as provisional. Do not speed up the narration unnaturally to force it into a shorter runtime. Allow short pauses after the Colossal Titan disappears and before the cliffhanger question. Preserve the final line as the transition to Part 11.
+
+============================================================
+21. FILE AND ASSET HANDLING
+============================================================
+- Do not rename supplied reference files unless a copy is needed for a clearly documented alias.
+- Do not overwrite original character or environment references.
+- Keep generated outputs separate from inherited references.
+- If an AI image generator creates multiple candidates, select only the clearest consistent candidate and retain alternates in a clearly named review folder.
+- Never use a planning graphic as if it were a finished scene render.
+- Include the generation prompt beside each new generated image.
+- Record which assets are reused from Part 09 and which are newly created for Part 10.
+- If an expected file is missing, record its exact expected path.
+- Do not insert blank PNG files to satisfy a file count.
+
+============================================================
+22. NEGATIVE PROMPT / THINGS TO AVOID
+============================================================
+Avoid: photorealism, live-action actors, modern city details, modern weapons, modern vehicles, sci-fi armor, incorrect military uniforms, inconsistent faces, wrong hair colors, duplicated characters, extra limbs, distorted hands, malformed maneuver gear, cables passing through buildings, impossible flight physics, floating characters without cables, random symbols, illegible text, watermarks, logos, excessive lens flares, excessive motion blur, overexposed steam, flames covering the whole city, a collapsed entire Wall Rose, a second wall breach, the Colossal Titan reappearing after disappearing, graphic violence, gore, blood, dismemberment, explicit injuries, or any depiction of the cliffhanger's outcome.
+
+============================================================
+23. HANDOFF NOTE
+============================================================
+The production pack contains inherited character and environment references, inherited SFX, an unchanged copy of the Part 09 background music, one original storyboard planning graphic, the Part 10 Darija narration text, and the two production prompts. The pack does not contain a newly recorded Part 10 voiceover WAV or newly rendered cinematic scene images. The asset prompts specify what should be generated next. Report this honestly to the editor and do not present references as new final renders.
+
+
+============================================================
+24. FINAL CONTINUITY PASS
+============================================================
+Perform one last uninterrupted review from the first frame to the final cliffhanger. Confirm that Part 10 begins exactly where Part 09 ended, that no missing transition is implied, that the steam disappearance remains unexplained, that the cadets' first deployment is understandable, and that Eren's movement toward Armin is the final unresolved action. If any visual contradicts the story, replace it with a neutral reference shot rather than changing canon. The narration text takes priority over optional visual embellishment. Preserve a clear path into Part 11 without showing the next episode's reveal.

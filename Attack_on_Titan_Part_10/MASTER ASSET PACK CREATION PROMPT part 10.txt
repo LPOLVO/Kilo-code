@@ -1,0 +1,57 @@
+MASTER ASSET PACK CREATION PROMPT — ATTACK ON TITAN PART 10
+
+Read the entire Part 10 production ZIP before creating anything. The episode is a direct continuation of Part 09. The previous episode ends after the Colossal Titan breaches Trost's outer gate and Titans begin entering the district.
+
+GOAL
+Create a complete, neatly organized visual asset pack for Part 10. Use the supplied reference PNGs to preserve character and environment continuity. New AI-generated images are allowed, but every generated file must be a real image saved as an individually named PNG in the correct folder. Do not create fake placeholders with .png extensions.
+
+STORY BEATS
+1. Dust and alarm in Trost after the outer gate breach.
+2. The Colossal Titan disappears into steam.
+3. Garrison response and civilian evacuation.
+4. Cadets receive urgent deployment orders.
+5. Eren, Mikasa and Armin prepare for their first real battle.
+6. Maneuver gear deployment across rooftops.
+7. Armin becomes separated and is in danger.
+8. Eren rushes toward Armin; stop before the outcome.
+
+REQUIRED NEW VISUALS TO GENERATE
+Create original anime-style 16:9 images, not copies of existing anime frames:
+- trost_outer_gate_aftermath.png
+- colossal_titan_steam_disappearance.png
+- trost_garrison_evacuation.png
+- cadets_receive_deployment_orders.png
+- eren_mikasa_armin_deployment.png
+- cadets_maneuver_gear_rooftops.png
+- armin_separated_in_trost.png
+- eren_rushing_to_save_armin.png
+
+CHARACTER RULES
+Use the supplied Eren, Mikasa and Armin references. Match faces, hair, scarf, uniforms and proportions. If the references are portrait-only, use them as identity guides and create coherent full-body designs without changing identity. Do not swap faces or outfits between characters. Do not invent a new named character.
+
+ENVIRONMENT RULES
+Trost is a walled district protected by Wall Rose. The breach is localized to the outer gate. The rest of Wall Rose remains standing. Keep the same stone architecture, roof palette, street scale and daylight atmosphere across images. The Colossal Titan is absent after vanishing into steam.
+
+SAFETY AND CANON
+No gore, blood, graphic injuries or dismemberment. Do not show the outcome of Eren's rush toward Armin; this is the Part 10 cliffhanger. Do not claim the entire Wall Rose fell. Do not invent explanations for the Colossal Titan's disappearance.
+
+FOLDER STRUCTURE
+characters/
+environments/
+objects/
+storyboard/
+image_generation_prompts/
+audio/
+audio/part_10_sfx/
+production/
+production_knowledge/
+references/
+
+DELIVERY
+- Save every new visual as a separate PNG with the exact filename above.
+- Preserve supplied reference assets and clearly distinguish reused assets from new renders.
+- Include a README, asset manifest, character report, environment report, audio report and missing-assets report.
+- Never label a contact sheet or planning diagram as a standalone character render.
+- Never claim an image was generated unless the actual PNG exists and can be opened.
+- Keep the background music from Part 09 unchanged.
+- Do not generate a final MP4 unless requested.

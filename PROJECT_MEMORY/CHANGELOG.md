@@ -15,3 +15,6 @@
 
 ## 2026-12-10 — Part 09 engine v2 replaces custom v1
 - User required skill-engine fidelity (examples). Rebuilt as src/videos/02_part09 (engine Video/takes/rig/gates), gates PASS, rendered 2612f/87.38s SHA bfc0b1d1…85e3 → /artifacts + repo root. Custom v1 preserved superseded.
+
+## 2026-12-10 — Part 10 completed (engine 03_part10)
+- Burst-aligned captions (sync fix vs Part 09 paragraph-proportional), per-beat locations, gates PASS, 2404f/80.51s SHA 21cac2a8…1902 in /artifacts + repo root. Next: Part 11 on user VO.

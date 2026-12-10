@@ -26,3 +26,11 @@ FPS 30 · Preview 540×960 · Final 1080×1920 · Mix VO 100% / music 0.15 / SFX
 - Gates: PASS hard=0 (LOGIC alarm crossing fixed by moving teacher lane; DURATION waived). Soft EDGE warnings remain (jean calm edge, eren cliff edge, armin titan edge).
 - Stills QC fixed: teal checker floor→sidewalk slabs; red facade wall→pale brick; blank sign→valid Arabic canvas font; Titan washed/fog→darker skin, steam neck-level opacity .12, clouds raised; MS titan framing→OCCL fail, reverted WS.
 - Render: 2-core cloud full post too slow (~1.8s/f); final chunks rendered with engine exp A/B props ao=0+nolens+nobloom+shr=2 (ink/grade/tone/colour/grain retained; stills QC used full post). 23 chunks 120/100f, concat copy. Verified 2612f, 87.38s, mean -25.3/max -4.2dB, boundary frames clean. On user machine re-render full quality: VIDEO=02_part09 npx remotion render src/index.ts Preview (no exp) or Video for 1080.
+
+## 2026-12-10 — Part 10 (engine story 03_part10)
+- User: same engine way; captions MUST sync with voiceover (not offset); no questions; <90s OK; change locations with events per video prompt. Delivered without questions.
+- Pack: Attack_on_Titan_Part_10 (77 files) restored to repo; VO present MP3-in-.wav 80.12s mono; music SHA matches Part09; 8 AI images prompts-only (not used in engine method).
+- CAPTION SYNC: words anchored to measured VO speech bursts (silencedetect -32dB/0.18s, 40 merged bursts); every VO pause is a word/caption boundary. Shots at paragraph first-word times: aftermath 0, steam 8.34, response 20.28, orders 31.56, prepare 40.80, rooftops 54.34, armin 62.15, rush 70.55.
+- Locations per beat: gate plaza aftermath (dust) -> steam vanishing (Titan sinks + steam cloud) -> street evacuation (garrison pointing) -> courtyard orders -> gear prep (arms:eren ECU whip insert) -> rooftops run (roof slab y0, arc to Eren+Mikasa) -> alley Armin danger -> Eren rush dolly-to-MCU cliffhanger.
+- Gates PASS (solids = static world only; alley/chimney/crate dressing shot-specific, paths avoid; crowd lanes fixed for OCCL/FGBLOCK/LOGIC). DURATION waived by user.
+- Render: exp ao=0+nolens+nobloom+shr=2 (2-core cloud), 23 chunks, concat. Verified 2404f, 80.51s, mean -24.7/max -4.9dB. SHA 21cac2a825fe7838fc771e1b51ef91da2367ba0c73b5f7d88a786bb910b11902. Full-quality rerender: VIDEO=03_part10 npx remotion render src/index.ts Preview (no exp).
