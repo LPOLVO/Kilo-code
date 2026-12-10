@@ -26,7 +26,7 @@ const LIMB = '#3a2a2c';                 // stick limbs (reference: dark sticks +
 const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
-  | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker' | 'mary' | 'eren' | 'mikasa' | 'armin' | 'carla' | 'hannes' | 'eren2' | 'mikasa2' | 'armin2' | 'cadet' | 'shadis' | 'annie';
+  | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker' | 'mary' | 'eren' | 'mikasa' | 'armin' | 'carla' | 'hannes' | 'eren2' | 'mikasa2' | 'armin2' | 'cadet' | 'shadis' | 'annie' | 'jean' | 'connie' | 'sasha' | 'historia' | 'ymir' | 'reiner' | 'bertholdt';
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater';
@@ -70,6 +70,13 @@ export const LOOKS: Record<Who, Look> = {
   cadet: {skin: '#eed6b8', hair: '#4a3626', hairStyle: 'part', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e0d8c6', scale: 0.98, shoe: '#4a3421'},
   shadis: {skin: '#e8c39a', hair: '#9a8a76', hairStyle: 'slick', outfit: 'vest', main: '#6e6240', second: '#8b8b84', accent: '#3a3428', pants: '#e6dfd0', scale: 1.07, wide: 1.12, mustache: true, shoe: '#3a2c1e'},
   annie: {skin: '#f4ddc4', hair: '#d9c27a', hairStyle: 'bob', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', scale: 0.98, shoe: '#4a3421'},
+  jean: {skin: '#eed6b8', hair: '#8a6a4a', hairStyle: 'part', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 0.99},
+  connie: {skin: '#eec39c', hair: '#3a3a38', hairStyle: 'slick', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 0.96},
+  sasha: {skin: '#f8e2c8', hair: '#5a3a26', hairStyle: 'wave', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 0.97},
+  historia: {skin: '#f8ead0', hair: '#e8d9a0', hairStyle: 'wave', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 0.96},
+  ymir: {skin: '#eec39c', hair: '#3a2c22', hairStyle: 'wave', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 0.98},
+  reiner: {skin: '#eed6b8', hair: '#d9c27a', hairStyle: 'slick', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 1.08, wide: 1.14},
+  bertholdt: {skin: '#f0dcbf', hair: '#2a2320', hairStyle: 'part', outfit: 'vest', main: '#8a6844', second: '#efe6cf', accent: '#4a3626', pants: '#e6dfd0', shoe: '#4a3421', scale: 1.1},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -110,6 +117,13 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   cadet:      {w: 1.01, h: 0.98, jaw: 0.03, sq: 2.15, sk: 0.0, lean: 0.0, tilt: 0.0},
   shadis:     {w: 1.03, h: 0.97, jaw: 0.1, sq: 2.35, sk: 0.0, lean: 0.0, tilt: -0.05},
   annie:      {w: 0.99, h: 1.0, jaw: -0.07, sq: 2.05, sk: -0.02, lean: 0.0, tilt: 0.0},
+  jean:      {w: 1.01, h: 0.99, jaw: 0.06, sq: 2.2, sk: 0.02, lean: 0.0, tilt: 0.04},
+  connie:    {w: 1.02, h: 0.98, jaw: 0.0, sq: 2.05, sk: 0.04, lean: 0.0, tilt: -0.08},
+  sasha:     {w: 1.0, h: 0.99, jaw: -0.04, sq: 2.05, sk: 0.03, lean: 0.0, tilt: 0.1},
+  historia:  {w: 1.0, h: 1.0, jaw: -0.08, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.0},
+  ymir:      {w: 1.01, h: 0.99, jaw: 0.04, sq: 2.15, sk: 0.02, lean: 0.0, tilt: 0.02},
+  reiner:    {w: 1.04, h: 0.98, jaw: 0.1, sq: 2.3, sk: 0.0, lean: 0.0, tilt: 0.02},
+  bertholdt: {w: 1.0, h: 1.02, jaw: -0.02, sq: 2.1, sk: 0.01, lean: 0.0, tilt: -0.02},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
