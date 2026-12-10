@@ -22,6 +22,8 @@ Repository: https://github.com/LPOLVO/Kilo-code
 | `Attack_on_Titan_Part_07.zip` | Part 07 ASSET PACKAGE (not a video): 14 characters (Marco missing, documented), 13 environments (+1 reuse), 12 objects incl. ranking-board typography, VO 117.55s + music (md5 = P01-06) + 8 SFX, 7 reports + knowledge | zip archive | — |
 | `AoT_Part07_FINAL.mp4` | Attack on Titan — Part 07 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 117.57s |
 | `AoT_Part07_QC_sheet.jpg` | Part 07 contact sheet | — | — |
+| `AoT_Part08_FINAL.mp4` | Attack on Titan — Part 08 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 99.18s |
+| `AoT_Part08_QC_sheet.jpg` | Part 08 contact sheet | — | — |
 
 Direct links (branch `kilo/bold-hash-ohp`):
 - Part 01: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part01_FINAL.mp4
@@ -33,6 +35,8 @@ Direct links (branch `kilo/bold-hash-ohp`):
 - Part 06 video: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part06_FINAL.mp4
 - Part 07 asset pack: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_07.zip
 - Part 07 video: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part07_FINAL.mp4
+- Part 08 video: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part08_FINAL.mp4
+- Part 08 asset pack: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_08.zip
 
 Download on GitHub: open the file → **Download raw** button (top-right of the file view).
 

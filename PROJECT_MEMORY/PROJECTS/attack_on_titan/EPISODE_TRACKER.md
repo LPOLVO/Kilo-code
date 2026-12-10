@@ -9,7 +9,8 @@
 | 05 | 79.96s | WAIVER (user) | Attack_on_Titan_Part_05_Final.mp4 79.98s | 06_aot_part05 | DONE |
 | 06 | 116.77s | PASS | AoT_Part06_FINAL.mp4 116.80s + Attack_on_Titan_Part_06.zip (assets) | 07_aot_part06 | DONE (video+assets) |
 | 07 | 117.55s | PASS (measured) | AoT_Part07_FINAL.mp4 117.57s + Attack_on_Titan_Part_07.zip (assets) | 08_aot_part07 | DONE (video+assets; Marco generic conservative, no verified ref) |
-| 08 | — | — | — | — | FUTURE (branch choice reveal per P07 script coda) |
+| 08 | 99.16s | PASS (measured, real new VO supplied) | AoT_Part08_FINAL.mp4 99.18s + Attack_on_Titan_Part_08.zip (assets) | 09_aot_part08 | DONE (video+assets; Eren/Mikasa/Armin choose Survey Corps, Jean reconsiders) |
+| 09 | — | — | — | — | FUTURE (next chapter beyond the walls per P08 coda; needs new script+VO) |
 
 NEXT STEP: Part 07 video — acquire/verify Marco Bott cadet reference (candidates in
 Attack_on_Titan_Part_07/references/reference_sources.txt) OR keep his intro conservative
