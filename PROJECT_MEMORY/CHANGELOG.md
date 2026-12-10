@@ -7,3 +7,8 @@
 - User confirmed stickman 3D (Part 01) style for continuation. Re-uploaded MP4/ZIP SHA-identical to first copies (no change).
 - Backup: originals bundle in /artifacts (see report). Repo changes committed on session branch.
 - Next: Part 09 stickman build (timeline → scenes → gates → preview → render).
+
+## 2026-12-10 — Part 09 completed
+- Built+rendered Part 09 stickman-3D final (87.21s, 540×960, 2613f): `Attack_on_Titan_Part_09_Final.mp4` SHA 4a3b0eac…96ef in /artifacts + repo root.
+- New code: `09_trost/Part09.tsx`, `Root09.tsx`, `src/part09_index.ts`, `public/part09/` audio copies. User waived 90s gate.
+- Next: Part 10 on user VO supply.

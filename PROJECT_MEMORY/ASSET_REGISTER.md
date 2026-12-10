@@ -21,3 +21,7 @@
 ## Engine (animated-shorts-kit/code)
 Remotion 4.0.545, three 0.187, @react-three/fiber 8.18. Template story only (`01_example`);
 no Part 01–09 story code in any ZIP. Node ≥? (lockfile present; recovery host Node v24.22.1, no system ffmpeg/python3 — media tools via npm ffmpeg-static used for verification only, not committed).
+
+## Part 09 final (2026-12-10)
+- `Attack_on_Titan_Part_09_Final.mp4` 16MB, SHA-256 4a3b0eac9f60ef2d52ad849afdaed25cde9a887892531827a8eb41c51dce96ef, 540×960@30, 2613 frames, 87.21s, H.264+AAC (Remotion chunked render, Part01 delivery spec; 1080p comp `Part09` registered for re-render on user machine). Locations: /artifacts/, repo root.
+- Production code: `animated-shorts-kit/code/src/videos/09_trost/` + `part09_index.ts`; audio copies `code/public/part09/`.
