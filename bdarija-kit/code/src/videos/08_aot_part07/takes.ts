@@ -37,7 +37,7 @@ export const TAKES: Take[] = [
     K(T('graduation', 'أفضل'), ['eren2', 'mikasa2', 'armin2'], 'FS', 10, 12, 42, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.06})]},
   {name: 'rank14', why: 'ranks 1-4 in spoken order: Mikasa, Reiner, Bertholdt, Annie', keys: [
     K(R.rank14, 'mikasa2', 'MS', -10, 9, 42, {push: 1.06}),
-    K(T('rank14', 'براون'), 'reiner', 'MS', -8, 9, 42, {move: 'arc', lead: 0.3, dur: 0.9, push: 1.06}),
+    K(66.16, 'reiner', 'MS', -8, 9, 42, {move: 'arc', lead: 0.3, dur: 0.9, push: 1.06}),
     K(68.06, 'bertholdt', 'MS', -8, 9, 42, {move: 'arc', lead: 0.25, dur: 0.8, push: 1.06}),
     K(69.40, 'annie', 'MS', -8, 9, 42, {move: 'arc', lead: 0.25, dur: 0.8, push: 1.06})]},
   {name: 'rank57', why: 'ranks 5-7: Eren, Jean, Marco (generic conservative figure)', keys: [
@@ -46,8 +46,8 @@ export const TAKES: Take[] = [
     K(76.28, ['jean', 'cadet'], 'MS', -10, 10, 42, {move: 'arc', lead: 0.25, dur: 0.8, push: 1.05})]},
   {name: 'rank810', why: 'ranks 8-10: Connie, Sasha, Krista/Historia', keys: [
     K(R.rank810, 'connie', 'MS', -10, 9, 42, {push: 1.06}),
-    K(T('rank810', 'وساشا'), 'sasha', 'MS', -8, 9, 42, {move: 'arc', lead: 0.3, dur: 0.9, push: 1.06}),
-    K(80.5, 'historia', 'MS', -8, 9, 42, {move: 'arc', lead: 0.25, dur: 0.8, push: 1.06})]},
+    K(79.80, 'sasha', 'MS', -8, 9, 42, {move: 'arc', lead: 0.3, dur: 0.9, push: 1.06}),
+    K(81.80, 'historia', 'MS', -8, 9, 42, {move: 'arc', lead: 0.25, dur: 0.8, push: 1.06})]},
   {name: 'milestone', why: 'result as milestone: interactions across the yard', keys: [
     K(R.milestone, ['jean', 'eren2'], 'MS', -12, 10, 42, {push: 1.06}),
     K(T('milestone', 'أرقام'), ['connie', 'sasha'], 'MS', 12, 10, 42, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.06})]},

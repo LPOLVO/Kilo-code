@@ -104,7 +104,7 @@ export function stage(f: number): Stage {
       P.push({who: 'historia', p: [-14.5, 0, 2.5], act: 'idle', expr: 'neutral', ry: 0.2});
       P.push({who: 'ymir', p: [-11.8, 0, 1.6], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3});
       P.push({who: 'armin2', p: [-16.8, 0, 1.8], act: 'idle', expr: 'worried', ry: Math.PI + 0.3});
-      P.push({who: 'shadis', p: [-17.4, 0, 3.2], act: 'idle', expr: 'angry', ry: 0.5});
+      P.push({who: 'shadis', p: [-18.2, 0, 1.4], act: 'idle', expr: 'angry', ry: 0.5});
       break;
     case 'milestone': // result as milestone: group interactions (Part 06 friendships pattern)
       P.push({who: 'jean', p: [-14.8, 0, 2.6], ...seq(lf, [[0, 'present', 'proud'], [130, 'idle', 'proud']]), ry: 0.9, gaze: [-12.6, 1.2, 3.2]});
