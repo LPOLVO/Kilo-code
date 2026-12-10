@@ -53,13 +53,11 @@ export const TAKES: Take[] = [
     K(T('milestone', 'أرقام'), ['connie', 'sasha'], 'MS', 12, 10, 42, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.06})]},
   {name: 'choice', why: 'branch choice ahead: trio facing the wall direction', keys: [
     K(R.choice, ['eren2', 'mikasa2', 'armin2'], 'MS', 14, 12, 42, {push: 1.06}),
-    K(T('choice', 'الطريق'), 'eren2', 'MCU', -8, 7, 40, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.06})]},
+    K(T('choice', 'الطريق'), 'eren2', 'MS', -8, 12, 42, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.03}),
+    K(95.78, 'annie', 'MCU', -14, 7, 40, {move: 'arc', lead: 0.3, dur: 1.0, push: 1.06})]},
   {name: 'decision', why: 'Eren pending decision close-up', keys: [
     K(R.decision, 'eren2', 'CU', 0, 6, 40, {push: 1.08}),
     K(T('decision', 'يبدل'), ['eren2', 'mikasa2'], 'MS', -10, 9, 42, {move: 'pullpush', lead: 0.3, dur: 1.0, push: 1.05})]},
-  {name: 'who', why: 'wide group, focus settles on the composed cadet', keys: [
-    K(R.who, ['eren2', 'mikasa2', 'armin2'], 'MS', -8, 11, 42, {push: 1.05}),
-    K(T('who', 'السؤال'), 'annie', 'MCU', 10, 7, 40, {move: 'dolly', lead: 0.3, dur: 1.0, push: 1.08})]},
   {name: 'cliff', why: 'pullback over the training ground to Part 08', keys: [
     K(R.cliff, ['annie', 'eren2', 'mikasa2'], 'MS', 0, 12, 42, {push: 1.05}),
     K(T('cliff', 'الثامن'), 'prop:training', 'WS', 8, 18, 44, {move: 'pullpush', lead: 0.4, dur: 1.3, push: 1.06, sy: 0.25})]},

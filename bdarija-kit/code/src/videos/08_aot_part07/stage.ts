@@ -16,7 +16,7 @@ export function stage(f: number): Stage {
       P.push({who: 'mikasa2', p: [-11.8, 0, 4.1], act: 'idle', expr: 'neutral', ry: 0.1});
       P.push({who: 'armin2', p: [-14.2, 0, 4.1], act: 'idle', expr: 'worried', ry: 0.3});
       P.push({who: 'cadet', p: [-15.8, 0, 4.8], act: 'walk', expr: 'neutral', ry: -0.8});
-      P.push({who: 'cadet', p: [-10.6, 0, 5.2], act: 'walk', expr: 'worried', ry: -1.0});
+      P.push({who: 'cadet', p: [-9.8, 0, 1.8], act: 'walk', expr: 'worried', ry: -1.0});
       break;
     case 'timepasses': { // days into months: cadets drilling across the yard
       const w = (dx: number, dz: number, d0: number) => [dx + cl((lf - d0) / 220, 0, 1) * -2.2, 0, dz + cl((lf - d0) / 220, 0, 1) * 1.4] as V3;
@@ -37,7 +37,7 @@ export function stage(f: number): Stage {
       break;
     case 'mikasa': // Mikasa standout (Part 06 pattern)
       P.push({who: 'mikasa2', p: [-15.0, 0, 0.9], ...seq(lf, [[0, 'pull', 'neutral'], [70, 'idle', 'neutral']]), ry: Math.PI - 0.3, gaze: 'cam'});
-      P.push({who: 'eren2', p: [-12.6, 0, 3.6], act: 'idle', expr: 'worried', ry: Math.PI - 0.6, gaze: [-15, 1.4, 0.9]});
+      P.push({who: 'eren2', p: [-12.8, 0, 2.2], act: 'idle', expr: 'worried', ry: Math.PI - 0.6, gaze: [-15, 1.4, 0.9]});
       P.push({who: 'armin2', p: [-13.8, 0, 4.2], act: 'idle', expr: 'worried', ry: Math.PI - 0.5, gaze: [-15, 1.4, 0.9]});
       break;
     case 'eren': // Eren determination (Part 06 pattern, final positions)
@@ -88,22 +88,22 @@ export function stage(f: number): Stage {
       P.push({who: 'annie', p: [-16.0, 0, 2.0], act: 'idle', expr: 'neutral', ry: 0.15});
       P.push({who: 'eren2', p: [-12.4, 0, 5.2], act: 'idle', expr: 'worried', ry: Math.PI - 0.3});
       P.push({who: 'armin2', p: [-14.6, 0, 5.4], act: 'idle', expr: 'worried', ry: Math.PI + 0.3});
-      P.push({who: 'shadis', p: [-17.6, 0, 4.2], act: 'idle', expr: 'angry', ry: 0.5});
+      P.push({who: 'shadis', p: [-18.4, 0, 1.6], act: 'idle', expr: 'angry', ry: 0.5});
       break;
     case 'rank57': // ranks 5-7: Eren, Jean, Marco (generic conservative figure, no CU claim)
       P.push({who: 'eren2', p: [-11.5, 0, 2.5], act: 'idle', expr: 'worried', ry: 0.15});
       P.push({who: 'jean', p: [-13.0, 0, 2.2], act: 'idle', expr: 'proud', ry: 0.1});
       P.push({who: 'cadet', p: [-14.4, 0, 2.8], act: 'idle', expr: 'neutral', ry: 0.2}); // Marco stand-in (unverified)
-      P.push({who: 'mikasa2', p: [-12.4, 0, 5.2], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3});
-      P.push({who: 'connie', p: [-15.8, 0, 4.6], act: 'idle', expr: 'happy', ry: Math.PI + 0.3});
-      P.push({who: 'shadis', p: [-17.4, 0, 3.4], act: 'idle', expr: 'angry', ry: 0.5});
+      P.push({who: 'mikasa2', p: [-11.2, 0, 1.5], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3});
+      P.push({who: 'connie', p: [-15.8, 0, 1.6], act: 'idle', expr: 'happy', ry: Math.PI + 0.3});
+      P.push({who: 'shadis', p: [-10.4, 0, 1.6], act: 'idle', expr: 'angry', ry: 0.5});
       break;
     case 'rank810': // ranks 8-10: Connie, Sasha, Krista/Historia
       P.push({who: 'connie', p: [-11.5, 0, 2.5], act: 'idle', expr: 'happy', ry: 0.15});
       P.push({who: 'sasha', p: [-13.0, 0, 2.2], act: 'idle', expr: 'happy', ry: 0.1});
       P.push({who: 'historia', p: [-14.5, 0, 2.5], act: 'idle', expr: 'neutral', ry: 0.2});
-      P.push({who: 'ymir', p: [-12.4, 0, 5.2], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3});
-      P.push({who: 'armin2', p: [-15.6, 0, 4.8], act: 'idle', expr: 'worried', ry: Math.PI + 0.3});
+      P.push({who: 'ymir', p: [-11.8, 0, 1.6], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3});
+      P.push({who: 'armin2', p: [-16.8, 0, 1.8], act: 'idle', expr: 'worried', ry: Math.PI + 0.3});
       P.push({who: 'shadis', p: [-17.4, 0, 3.2], act: 'idle', expr: 'angry', ry: 0.5});
       break;
     case 'milestone': // result as milestone: group interactions (Part 06 friendships pattern)
@@ -120,9 +120,10 @@ export function stage(f: number): Stage {
     case 'choice': // branch choice ahead: trio + shadis facing the wall/gate direction
       P.push({who: 'eren2', p: [-13.0, 0, 3.2], act: 'idle', expr: 'worried', ry: Math.PI + 0.15, gaze: [-14, 3, -14]});
       P.push({who: 'mikasa2', p: [-11.8, 0, 3.9], act: 'idle', expr: 'neutral', ry: Math.PI});
-      P.push({who: 'armin2', p: [-14.2, 0, 3.9], act: 'idle', expr: 'worried', ry: Math.PI - 0.15});
+      P.push({who: 'armin2', p: [-11.6, 0, 1.8], act: 'idle', expr: 'worried', ry: Math.PI - 0.15});
       P.push({who: 'shadis', p: [-15.6, 0, 1.4], act: 'idle', expr: 'angry', ry: 0.7});
       P.push({who: 'jean', p: [-10.6, 0, 4.6], act: 'idle', expr: 'proud', ry: Math.PI - 0.4});
+      P.push({who: 'annie', p: [-16.8, 0, 1.2], act: 'idle', expr: 'neutral', ry: 0.3});
       break;
     case 'decision': // Eren pending decision CU (backs trio behind north)
       P.push({who: 'eren2', p: [-12.6, 0, 2.6], ...seq(lf, [[0, 'idle', 'worried'], [90, 'present', 'angry']]), gaze: [-16, 2, -6]});
@@ -131,8 +132,8 @@ export function stage(f: number): Stage {
       break;
     case 'who': // wide group, focus on the composed cadet (Annie, as Part 05)
       P.push({who: 'annie', p: [-14.6, 0, 1.8], ...seq(lf, [[0, 'idle', 'neutral'], [150, 'lookSide', 'neutral']]), ry: 0.35});
-      P.push({who: 'eren2', p: [-12.6, 0, 3.8], act: 'idle', expr: 'worried', ry: Math.PI - 0.5, gaze: [-14.6, 1.4, 1.8]});
-      P.push({who: 'mikasa2', p: [-11.4, 0, 4.4], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3, gaze: [-14.6, 1.4, 1.8]});
+      P.push({who: 'eren2', p: [-16.2, 0, 1.4], act: 'idle', expr: 'worried', ry: Math.PI - 0.5, gaze: [-14.6, 1.4, 1.8]});
+      P.push({who: 'mikasa2', p: [-11.2, 0, 2.0], act: 'idle', expr: 'neutral', ry: Math.PI - 0.3, gaze: [-14.6, 1.4, 1.8]});
       P.push({who: 'armin2', p: [-13.8, 0, 4.6], act: 'idle', expr: 'worried', ry: Math.PI - 0.2, gaze: [-14.6, 1.4, 1.8]});
       P.push({who: 'reiner', p: [-16.8, 0, 3.4], act: 'idle', expr: 'neutral', ry: Math.PI + 0.4});
       P.push({who: 'bertholdt', p: [-17.8, 0, 1.6], act: 'idle', expr: 'neutral', ry: Math.PI + 0.6});
