@@ -1,0 +1,7 @@
+MISSING / NOT INCLUDED — PART 09
+- audio/voiceover_part_09.wav: no new recording supplied; only narration text is included.
+- Actual AI cinematic images: Trost establishing view, Wall Rose / Colossal Titan reveal, Trost outer gate breach, Eren-Mikasa-Armin Trost scene, cadet response group, and Trost panorama. Prompt files are supplied, but images were not generated.
+- Full-body turnarounds and rigged 3D character models.
+- Native 3D Trost city, wall, and gate scene files.
+- Final rendered MP4 and final audio mix.
+The three new PNGs are original planning schematics only, not replacements for cinematic images.

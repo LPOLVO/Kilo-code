@@ -1,0 +1,67 @@
+PART 09 ASSET MANIFEST
+Reused visual references from Part 08: 38
+New original schematic/guide PNGs: 3
+New AI cinematic renders: 0 (image generation failed; prompts supplied)
+Reused SFX: 7
+Video prompt bytes: 32964
+Music SHA-256: 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740
+Voiceover: text only, no WAV supplied.
+
+- characters/sasha_cadet.png: reused from Part 08
+- characters/part_07_core_cadets_reference_board.jpg: reused from Part 08
+- characters/cadet_uniform_reference.png: reused from Part 08
+- characters/eren_cadet.png: reused from Part 08
+- characters/cadet_group_reference.png: reused from Part 08
+- characters/historia_cadet.png: reused from Part 08
+- characters/connie_cadet.png: reused from Part 08
+- characters/keith_shadis.png: reused from Part 08
+- characters/mikasa_cadet.png: reused from Part 08
+- characters/jean_cadet.png: reused from Part 08
+- characters/reiner_cadet.png: reused from Part 08
+- characters/annie_cadet.png: reused from Part 08
+- characters/armin_cadet.png: reused from Part 08
+- characters/bertholdt_cadet.png: reused from Part 08
+- characters/ymir_cadet.png: reused from Part 08
+- environments/military_training_ground.png: reused from Part 08
+- environments/military_barracks.png: reused from Part 08
+- environments/part_07_environment_reference_board.jpg: reused from Part 08
+- environments/training_field_wide.png: reused from Part 08
+- environments/barracks_interior.png: reused from Part 08
+- environments/wooden_training_equipment.png: reused from Part 08
+- environments/cadet_dormitory.png: reused from Part 08
+- environments/training_obstacle_course.png: reused from Part 08
+- environments/training_courtyard.png: reused from Part 08
+- environments/training_platform.png: reused from Part 08
+- environments/cadet_training_area.png: reused from Part 08
+- environments/background_architecture.png: reused from Part 08
+- environments/outdoor_training_area.png: reused from Part 08
+- environments/training_ground_atmosphere.png: reused from Part 08
+- objects/three_military_branches_reference.png: reused from Part 08
+- objects/dust_reference.png: reused from Part 08
+- objects/wooden_platform.png: reused from Part 08
+- objects/equipment_detail_reference.png: reused from Part 08
+- objects/training_props.png: reused from Part 08
+- objects/training_balance_equipment.png: reused from Part 08
+- objects/training_equipment_reference.png: reused from Part 08
+- objects/equipment_belt_reference.png: reused from Part 08
+- objects/cadet_uniform_details.png: reused from Part 08
+- environments/trost_district_layout_reference.png: new original schematic; not a canon map
+- environments/wall_rose_trost_gate_reference.png: new original environment schematic
+- characters/colossal_titan_distant_silhouette_reference.png: new original non-graphic silhouette guide
+
+Image prompts:
+- image_generation_prompts/trost_district_establishing.png.txt
+- image_generation_prompts/wall_rose_outer_gate_colossal_titan.png.txt
+- image_generation_prompts/trost_outer_gate_breach_dust.png.txt
+- image_generation_prompts/eren_mikasa_armin_trost_cadets.png.txt
+- image_generation_prompts/trost_cadets_first_response.png.txt
+- image_generation_prompts/trost_wall_city_panorama.png.txt
+
+Reused SFX:
+- audio/part_09_sfx/SFX_17_FINAL_SUSPENSE.wav
+- audio/part_09_sfx/SFX_16_WIND_TRAINING_GROUND.wav
+- audio/part_09_sfx/SFX_18_AMBIENCE_FADE.wav
+- audio/part_09_sfx/SFX_02_CADET_FOOTSTEPS.wav
+- audio/part_09_sfx/SFX_09_CADET_GROUP_AMBIENCE.wav
+- audio/part_09_sfx/SFX_15_FRIENDLY_COMPETITION.wav
+- audio/part_09_sfx/SFX_01_TRAINING_CAMP_AMBIENCE.wav

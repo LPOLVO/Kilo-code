@@ -1,0 +1,7 @@
+AUDIO REPORT — PART 09
+Background music: audio/background_music_part_09.mp3
+Source: Part 08/audio/background_music_part_08.mp3
+SHA-256: 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740
+Byte-for-byte copy verified.
+New voiceover WAV: not supplied. The Darija script is included.
+Reused SFX copied: 7. They are optional reused effects, not new recordings.

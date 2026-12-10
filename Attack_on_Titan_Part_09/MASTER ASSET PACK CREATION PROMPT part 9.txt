@@ -1,0 +1,48 @@
+MASTER ASSET PACK CREATION PROMPT — PART 09
+ATTACK ON TITAN — TROST / THE COLOSSAL TITAN RETURNS
+
+Create an organized asset pack for Part 09. Continue directly from Part 08. This is an asset-preparation task, not a final video render.
+
+STORY
+The cadets move into the next stage after choosing their military branches. The episode introduces Trost District, which is on Wall Rose. The atmosphere is initially calm. The Colossal Titan appears again behind the wall and breaches Trost's outer gate. The alarm sounds and the cadets face their first real crisis. End before the battle is resolved.
+
+CANON RULES
+- Trost is on Wall Rose, not Wall Maria.
+- Do not confuse Trost with Shiganshina.
+- The Colossal Titan returns and the outer gate of Trost is breached.
+- Do not say all of Wall Rose is destroyed.
+- Keep all action non-graphic.
+- Do not add later plot revelations or invented dialogue.
+- Preserve cadet-era versions of characters.
+
+DIRECTORY
+Attack_on_Titan_Part_09/
+├── characters/ (cadet portraits and distant Titan composition guide)
+├── environments/ (Trost schematic, Wall Rose gate schematic, generated Trost scenes)
+├── objects/ (dust and scene props)
+├── audio/ (same music, new voiceover when recorded, optional reused SFX)
+├── image_generation_prompts/ (six individual cinematic image prompts)
+├── production/ (asset manifest, character report, environment report, missing-assets report, audio report)
+├── production_knowledge/ (environment bible, learning log, asset notes)
+├── references/ (source log)
+├── video soundover text part 9.txt
+└── video prompt part 9.txt
+
+CHARACTERS
+Reuse exact Part 08 cadet portraits for Eren, Mikasa, Armin, Jean, and other recurring cadets. Do not redesign them. These are reference portraits, not rigged models or full-body turnarounds. The Colossal Titan silhouette guide is an original non-graphic composition aid, not an official model or final cinematic render.
+If new cinematic character shots are generated, preserve cadet-era appearance. Use rear or side views if exact identity consistency cannot be guaranteed.
+
+ENVIRONMENTS
+The Trost layout and Wall Rose gate schematics are original planning graphics, not canon maps and not final cinematic backgrounds. Generate actual Trost city, wall, gate, and dust scenes using the individual prompt files. Ensure the setting is Trost on Wall Rose, not Shiganshina or Wall Maria. Keep architecture medieval and consistent with the prior episode.
+
+IMAGE GENERATION
+Create the six requested images using the exact prompt files in image_generation_prompts. Each must be a separate image, not a contact sheet. Use vertical 9:16 composition, consistent palette, no text, no watermark, no gore. Before adding them, inspect each image and confirm filename matches actual contents. If image generation is unavailable, keep prompt files and mark cinematic images missing; do not create blank files or claim generation succeeded.
+
+AUDIO
+Copy Part 08 background_music_part_08.mp3 exactly to background_music_part_09.mp3. Verify SHA-256 matches. Copy optional SFX as reused assets. The Part 09 voiceover is text only until a new recording is supplied. Do not reuse Part 08 voice track. Record the new Darija narration and measure its actual duration; target 90–105 seconds.
+
+DOCUMENTATION
+Record every file as reused, new schematic, generated cinematic image, text prompt, missing asset, or audio file. Do not inflate image counts. Do not call schematics final cinematic art. Do not claim the final MP4 or native 3D scene exists unless verified.
+
+FINAL ZIP
+Create Attack_on_Titan_Part_09.zip. Run a full ZIP integrity test. Open every image and validate music. Clearly list missing AI cinematic renders and voiceover WAV. Do not render the final video as part of this task.

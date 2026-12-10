@@ -1,0 +1,4 @@
+CHARACTER REPORT — PART 09
+Eren, Mikasa, Armin, Jean, Connie, Sasha, Annie, Historia, Reiner, Bertholdt, and other cadet-era references are reused from Part 08. Existing portraits are identity reference images, not full-body models or rigged assets.
+A new Colossal Titan distant silhouette planning graphic was created as a non-graphic composition guide. It is not an official character render.
+No new AI cinematic character images were successfully generated. Six image-generation prompt files are included.

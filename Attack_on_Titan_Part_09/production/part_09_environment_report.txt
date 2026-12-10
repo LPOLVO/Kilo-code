@@ -1,0 +1,6 @@
+ENVIRONMENT REPORT — PART 09
+New original schematics:
+- trost_district_layout_reference.png — schematic only, not to scale or canon map.
+- wall_rose_trost_gate_reference.png — planning graphic, not final cinematic art.
+Reused Part 08 training environments remain available for general architecture continuity but are not Trost-specific.
+Dedicated AI cinematic images of Trost, Wall Rose, the outer gate, and gate-breach scene were not generated because image generation failed. Prompt files are included.

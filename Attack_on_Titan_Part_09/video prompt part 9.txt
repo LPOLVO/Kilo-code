@@ -1,0 +1,259 @@
+MASTER VIDEO PRODUCTION PROMPT
+ATTACK ON TITAN — PART 09
+TROST: THE COLOSSAL TITAN RETURNS
+DIRECT CONTINUATION OF PART 08
+
+PROJECT: Attack_on_Titan_Part_09
+DELIVERY: Vertical cinematic recap episode, 9:16, 1080x1920, 30 fps.
+LANGUAGE: Moroccan Darija voiceover and Arabic subtitles.
+TARGET VOICEOVER: 90–105 seconds. Use the supplied script as the exact narration source.
+PRIMARY STORY: Following the branch-choice moment at the end of Part 08, the young cadets arrive at Trost District, a district on Wall Rose. The Colossal Titan appears again and breaches Trost's outer gate. The episode focuses on the shock of the return, the emergency, and the cadets' first real crisis. End before resolving the battle.
+
+IMPORTANT ASSET HONESTY
+This archive contains verified reused character portraits from Part 08, selected reusable training-world references, original schematic planning graphics created for this package, and detailed image-generation prompts for new Trost cinematic scenes. The image-generation service failed during this preparation, so no new AI cinematic character/environment renders are included. The three new PNG schematics are planning aids, not final anime backgrounds or official franchise artwork. Do not claim that missing cinematic images were generated.
+The Part 09 voiceover is supplied as text only; no new WAV recording is included. The background music is copied byte-for-byte from Part 08. Selected SFX are reused and documented. No final MP4, rigged 3D characters, or native 3D scenes are included.
+
+ROLE
+Act as episode director, continuity supervisor, storyboard artist, environment designer, character reference supervisor, animation director, cinematographer, lighting artist, editor, subtitle supervisor, sound designer, and quality-control lead. Read the Part 08 archive and this Part 09 archive fully before production. Use Part 08 as the immediate source of truth for character identities, background music, audio style, and visual continuity.
+
+SOURCE INSPECTION
+Inspect the actual Part 08 image files, not only their filenames. Check Eren, Mikasa, Armin, and Jean portrait references. Inspect environment references to understand military architecture, stone, timber, dirt, roof shapes, and lighting. Read the Part 08 voiceover and production reports. Use Part 09 schematic images only as composition guides. Read each image-generation prompt and create the corresponding full cinematic image if the generation tool is available in the production environment.
+Do not mistake a collage/contact sheet for an individual character image. Do not stretch a small portrait into a full-body reference. Do not claim a reference image is a 3D model.
+
+CANON / CONTINUITY
+- Part 08 ended after the cadets chose their military paths.
+- Part 09 moves to Trost District, which is on Wall Rose.
+- Do not confuse Trost with Shiganshina or Wall Maria.
+- The Colossal Titan returns and breaches the outer gate of Trost.
+- The gate breach allows Titans to enter the district; keep the depiction non-graphic.
+- The cadets are caught in the emergency and face their first real crisis.
+- Do not show later events from the battle or spoil future revelations.
+- Do not invent dialogue or add events not supported by the narration.
+- Do not state that the whole Wall Rose is destroyed. The immediate breach is at Trost's outer gate.
+- Do not depict gore, injuries, corpses, or graphic violence.
+
+CHARACTER IDENTITY LOCK
+EREN YEAGER: cadet-era young man, short dark brown hair, intense green eyes, determined expression, brown cadet jacket and training attire. No adult redesign.
+MIKASA ACKERMAN: cadet-era young woman, straight dark hair, red scarf, calm focused expression, matching established outfit.
+ARMIN ARLERT: cadet-era young man, short blond hair, blue eyes, thoughtful expression, matching established outfit.
+JEAN KIRSTEIN: cadet-era young man, brown hair, angular face, cadet uniform.
+OTHER CADETS: Connie, Sasha, Annie, Historia, Reiner, and Bertholdt may appear as background continuity only when needed. Do not invent their actions or dialogue.
+Avoid cloned faces, swapped identities, changing hairstyles, adult redesigns, and inconsistent uniforms. If a generated shot cannot preserve identity, use rear/side views or distant group composition.
+
+ENVIRONMENT IDENTITY LOCK
+TROST DISTRICT: medieval European-inspired walled town on Wall Rose. Dense stone streets, timber-and-plaster buildings, tiled or slate roofs, towers, gate structures, narrow lanes, and an enormous curved wall. It must not resemble a modern city. It must not be confused with Shiganshina.
+WALL ROSE: pale, enormous stone defensive wall. Trost is a district built into the wall system. Keep wall scale consistent.
+OUTER GATE: the relevant gate is Trost's outer gate. Show the breach as a localized event; do not depict all walls collapsing.
+Use the supplied Trost layout and Wall Rose gate schematics as blocking references only. They are not canon-accurate maps and not final environment art.
+
+VISUAL STYLE
+Cinematic anime-inspired fan recap, consistent with Parts 05–08. Use clean linework, layered painted backgrounds, restrained 3D depth, cinematic framing, muted natural colors, atmospheric perspective, and clear silhouettes. Do not copy a specific studio's exact style. No modern military aesthetic. No text generated inside images. Add Arabic titles and subtitles in post-production.
+
+STORY ORDER — DO NOT REORDER
+1. Open directly after the branch choice at the end of Part 08.
+2. Establish that a new chapter begins for the cadets.
+3. Introduce Trost District on Wall Rose.
+4. Show the calm before the emergency.
+5. Show the Colossal Titan appearing behind the wall.
+6. Show the outer gate breach with dust and distant non-graphic destruction.
+7. Show the alarm and population moving to safety in the distance.
+8. Show the cadets reacting to their first real crisis.
+9. Focus on Eren's determination, Mikasa's concentration, and Armin's awareness.
+10. End on the question of whether the cadets can stop the attack, then Part 10 CTA.
+Do not add a resolved battle, character death, transformation, or later plot revelations.
+
+SHOT-BY-SHOT PLAN
+01 — DIRECT CONTINUATION: Begin with the same cadet-era world and color grade. A brief visual echo of the branch-choice scene is acceptable, but do not replay it. Transition to the road or approach to Trost.
+02 — TROST ESTABLISHING: Wide vertical view of Trost District, dense medieval rooftops and Wall Rose. Use the dedicated Trost image prompt. The schematic is only a planning aid.
+03 — NEW SOLDIERS: Show cadets in established uniforms. Use Part 08 portraits as identity references. Avoid full-body close-ups unless identity fidelity is reliable.
+04 — CALM BEFORE ALARM: Everyday movement in Trost: distant soldiers, townspeople as small silhouettes, rooftops, a quiet street, and the wall.
+05 — SOMETHING BEHIND THE WALL: Low-angle view of Wall Rose. Cloud movement and sudden atmospheric shift. Do not reveal Titan before narration reaches the reveal.
+06 — COLOSSAL TITAN REVEAL: Show the Colossal Titan appearing above the wall, dominating the vertical frame. Non-graphic, no blood or exposed injuries.
+07 — OUTER GATE: Show Trost's outer gate as focal point. Convey the breach through a wide non-graphic frame, dust, and distant debris. Do not show close-up impacts.
+08 — ALARM AND EVACUATION: Wide street view with alarm signals and distant civilian silhouettes moving away. No stampedes or people being harmed.
+09 — CADETS REACT: Eren, Mikasa, and Armin look toward the breach. Preserve identities. No invented dialogue or lip-sync.
+10 — EREN'S DETERMINATION: Controlled close-up or medium shot. Determination and urgency, no unspoken action.
+11 — MIKASA AND ARMIN: Focused and thoughtful reactions, no invented conversation.
+12 — FINAL CLIFFHANGER: Wide shot of Trost and the breached outer gate. End on the script's question and display "يتبع — الجزء العاشر".
+
+CAMERA AND EDITING
+Use slow push-ins, vertical reveals, wide establishing shots, controlled handheld-like movement only during the alarm, and clean cuts motivated by narration. Avoid excessive shake, rapid zooms, or repeated action loops. Keep the camera axis consistent around the wall and gate. Establish Trost geography before cutting to the gate. Do not reverse wall direction between shots.
+
+LIGHTING AND COLOR
+Begin with muted daylight, warm stone and roof colors, and natural shadows. During the Titan reveal, shift toward cooler contrast and atmospheric haze without switching time of day. Dust should be subtle and volumetric, not an opaque screen. Preserve readable character faces.
+
+AUDIO
+VOICEOVER: use supplied Moroccan Darija text exactly. It is not an audio file. Record a new voiceover. Target 90–105 seconds. Measure the actual WAV; do not stretch or invent speech.
+MUSIC: use audio/background_music_part_09.mp3, copied exactly from Part 08. Do not replace it. Adjust only separate edit mix gain and fades.
+SFX: optional reused Part 08 ambience, footsteps, wind, and suspense layers. Do not use excessive impacts, screams, or graphic sound effects.
+Mix voiceover clearly above music and SFX. Review on headphones and a phone speaker.
+
+SUBTITLES
+Use accurate Moroccan Darija Arabic subtitles with proper right-to-left rendering. Add subtitles in post-production. Keep them within safe margins and do not cover faces. Do not generate Arabic text inside images.
+Suggested overlays:
+- "بداية فصل جديد… في تروست"
+- "مدينة داخل السور روز"
+- "العملاق الضخم رجع!"
+- "الباب الخارجي تخرّق"
+- "أول اختبار حقيقي للمجندين"
+- "واش يقدرو يوقفو الهجوم؟"
+- "يتبع — الجزء العاشر"
+
+QUALITY CONTROL
+Verify Trost is on Wall Rose; episode continues from Part 08; branch-choice scene is not repeated; Colossal Titan appears behind the wall; breach is localized at Trost's outer gate; no claim that all of Wall Rose is destroyed; character designs match Part 08; no graphic violence; actual new voiceover is at least 90 seconds; exact Part 08 music file is used; subtitles are correct; cliffhanger points to Part 10 without spoilers.
+
+EXPORT
+Only render a final video if the complete timeline and assets exist and the output is verified. Suggested filename: Attack_on_Titan_Part_09_Final.mp4. Resolution 1080x1920, 30 fps, H.264, AAC. Do not claim an MP4 exists if only the asset package has been prepared.
+
+FINAL OBJECTIVE
+Create a coherent Part 09 that continues directly from Part 08, introduces Trost on Wall Rose, shows the Colossal Titan's return and breach of Trost's outer gate, and ends as the cadets face their first real crisis. Story accuracy, character continuity, clear Darija narration, non-graphic visual storytelling, and honest asset reporting are mandatory.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.
+
+SHOT REVIEW PROTOCOL
+For every shot, record narration phrase, measured timecode, source image, character identities, environment reference, camera framing, camera movement, lighting direction, subtitle, music state, SFX state, and approval notes. Never estimate timing from the script alone. Use the actual voiceover waveform as the master timeline. If a shot uses a generated character, compare the face and clothing with the approved Part 08 portrait. If identity is uncertain, use a distant or rear view rather than a misleading close-up. If a shot uses Trost architecture, verify that it looks like a medieval walled district on Wall Rose and not like Shiganshina or a modern city.
+
+NON-GRAPHIC ACTION REVIEW
+The Titan reveal and gate breach must communicate scale and urgency without graphic injury. Use distant silhouettes, dust, sound design, and reaction shots. Do not show blood, wounds, dismemberment, corpses, or close-up impacts. Keep civilians as distant silhouettes and do not show anyone being harmed. The episode is a dramatic recap, not a graphic battle sequence.
+
+ASSET PROVENANCE REVIEW
+Label every visual as reused, newly generated, or original schematic. Reused portraits are identity references. Original schematic PNGs are planning aids only. Generated cinematic images must be saved under the exact intended filename and inspected before inclusion. Do not use a prompt file as if it were an image. Do not report a missing AI image as delivered.
+
+CONTINUITY REVIEW
+Compare Part 09's opening palette and cadet uniforms with Part 08. Keep the same age and design stage for Eren, Mikasa, Armin, and classmates. Trost's wall and gate must remain spatially consistent between establishing shots, reveal shots, and cliffhanger. Do not move the gate to a different part of the city between cuts. The Colossal Titan's scale should remain consistent relative to the wall.
+
+FINAL AUDIO REVIEW
+Listen to the complete mix. Confirm the Darija is intelligible, music is the exact copied track, and reused SFX are not mistaken for new recordings. Do not add a new voiceover file to the manifest until it exists and has been checked. Record exact duration and file format after recording is supplied.

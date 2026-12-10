@@ -1,0 +1,8 @@
+SOURCE LOG
+Primary continuity source: Attack_on_Titan_Part_08.zip.
+Reused character and environment references copied from Part 08.
+Background music copied byte-for-byte from Part 08.
+Optional SFX copied from Part 08.
+Three original schematic PNGs created for planning, not final cinematic artwork.
+Six individual AI image-generation prompts authored; no new cinematic images generated because image generation failed.
+Narration script authored for Part 09.
