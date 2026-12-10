@@ -22,6 +22,7 @@
 Remotion 4.0.545, three 0.187, @react-three/fiber 8.18. Template story only (`01_example`);
 no Part 01–09 story code in any ZIP. Node ≥? (lockfile present; recovery host Node v24.22.1, no system ffmpeg/python3 — media tools via npm ffmpeg-static used for verification only, not committed).
 
-## Part 09 final (2026-12-10)
-- `Attack_on_Titan_Part_09_Final.mp4` 16MB, SHA-256 4a3b0eac9f60ef2d52ad849afdaed25cde9a887892531827a8eb41c51dce96ef, 540×960@30, 2613 frames, 87.21s, H.264+AAC (Remotion chunked render, Part01 delivery spec; 1080p comp `Part09` registered for re-render on user machine). Locations: /artifacts/, repo root.
-- Production code: `animated-shorts-kit/code/src/videos/09_trost/` + `part09_index.ts`; audio copies `code/public/part09/`.
+## Part 09 final (2026-12-10, engine v2)
+- `Attack_on_Titan_Part_09_Final.mp4` 20MB, SHA-256 bfc0b1d14ad64413032a4681dec1093e19ea72e7f4dcf8539baf1604386d85e3, 540×960@30, 2612 frames, 87.38s, H.264+AAC. Skill-engine story `code/src/videos/02_part09/` (VIDEO=02_part09, REMOTION_LOOK=lite). Locations: /artifacts/, repo root.
+- SUPERSEDED custom v1 (09_trost standalone): /artifacts/Attack_on_Titan_Part_09_custom_v1_SUPERSEDED.mp4 SHA 4a3b0eac…; user rejected (must match skill examples). Kept for history, do not deliver.
+- Audio copies `code/public/part09/` shared by both.

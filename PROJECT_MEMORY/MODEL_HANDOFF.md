@@ -10,7 +10,7 @@ Last updated: 2026-12-10 (recovery model). Full detail: `PROJECT_MEMORY/PROJECT_
 ## Verified state
 - Series: Attack on Titan Darija recap in **Part 01 stickman-3D Remotion style** (540×960 preview, 72.32 s).
 - Parts 02–08: completed per user/pack docs, **archives absent** — rebuild shapes only from Part 01 video.
-- Part 09: **COMPLETED 2026-12-10** — final video `Attack_on_Titan_Part_09_Final.mp4` (540×960@30, 2613f, 87.21s, SHA 4a3b0eac…96ef) in repo root + /artifacts. Built as standalone composition `code/src/videos/09_trost/Part09.tsx` + `src/part09_index.ts` (new files only, engine originals untouched) because no Part01–09 story code survived; audio copies in `code/public/part09/` (voice renamed .mp3). Six anime images never generated — not needed in stickman style.
+- Part 09: **COMPLETED 2026-12-10 ENGINE v2** (user rejected custom v1) — `Attack_on_Titan_Part_09_Final.mp4` (540×960@30, 2612f, 87.38s, SHA bfc0b1d1…85e3) repo root + /artifacts. Skill-engine story `code/src/videos/02_part09/` (cadet whos added to charparts LOOKS/SHAPES lite+full per CHARACTERS.md Make-your-own; gates PASS with DURATION waiver; Lite premium, cloud render used exp ao=0+nolens+nobloom+shr=2 for 2-core speed). Custom v1 in `09_trost/` superseded.
 
 ## Known blockers/conflicts (see KNOWN_ISSUES.md)
 1. 87.07 s < 90 s gate → user waived 2026-12-10; used as-is, no padding. (For Part 10: confirm duration rule with user per episode.)

@@ -12,3 +12,6 @@
 - Built+rendered Part 09 stickman-3D final (87.21s, 540×960, 2613f): `Attack_on_Titan_Part_09_Final.mp4` SHA 4a3b0eac…96ef in /artifacts + repo root.
 - New code: `09_trost/Part09.tsx`, `Root09.tsx`, `src/part09_index.ts`, `public/part09/` audio copies. User waived 90s gate.
 - Next: Part 10 on user VO supply.
+
+## 2026-12-10 — Part 09 engine v2 replaces custom v1
+- User required skill-engine fidelity (examples). Rebuilt as src/videos/02_part09 (engine Video/takes/rig/gates), gates PASS, rendered 2612f/87.38s SHA bfc0b1d1…85e3 → /artifacts + repo root. Custom v1 preserved superseded.
