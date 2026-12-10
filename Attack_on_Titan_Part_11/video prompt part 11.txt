@@ -1,0 +1,196 @@
+ATTACK ON TITAN — PART 11
+DETAILED CINEMATIC VIDEO PRODUCTION PROMPT
+
+PRIMARY OBJECTIVE
+Create a polished, cinematic anime recap video for Part 11, continuing directly from Part 10's final cliffhanger. The episode must begin with Eren already rushing toward Armin. The emotional centre is Eren's split-second decision to save his friend, followed by Armin's shock when Eren disappears from view. The ending must create a strong reason to watch Part 12.
+
+SOURCE ORDER
+1. Read “video soundover text part 11.txt” as the exact narration source. Do not rewrite, translate, shorten, or reorder it.
+2. Read this production prompt.
+3. Inspect the character references, environment references and object references.
+4. Inspect the six image-generation prompt files. If rendered scene images are supplied later, use them as the principal scene art.
+5. Read the README and missing-assets report before export.
+
+FORMAT
+- Vertical 9:16 master for TikTok, Reels and Shorts.
+- Aim for 90–105 seconds, matching the actual recorded narration.
+- 1080x1920 minimum output, 24 or 30 fps.
+- Keep faces and essential action inside the central safe area.
+- No embedded subtitles unless separately requested; leave clean lower-third space for captions.
+- Do not add a channel logo unless the editor has the approved brand asset.
+
+CONTINUITY LOCK
+The first shot is a direct continuation of the last shot in Part 10: Eren is moving toward Armin. Do not show a new graduation, branch-selection ceremony, or a fresh introduction. Do not repeat the Colossal Titan's breach. The viewer already knows the city is under attack.
+
+STORY ACCURACY
+Eren reaches Armin and pushes him away from the immediate danger. Eren is left exposed to the Titan and is taken out of Armin's sight. Keep the action readable but non-graphic. Armin remains behind, stunned and isolated. The narration asks what happens next and sets up Part 12. Do not add an invented rescue, dialogue exchange, or outcome. Do not jump forward to a later counterattack or reveal later plot twists.
+
+VISUAL STYLE
+High-quality hand-drawn anime look with cinematic composition, detailed painted backgrounds, coherent linework, atmospheric depth, restrained film grain and natural motion. Preserve the visual language of a dark military-fantasy world. Avoid photorealism, 3D plastic surfaces, chibi proportions, glossy game-render appearance, random style changes or overly saturated colours.
+
+CHARACTER LOCK — EREN
+Use characters/eren_cadet.png as the primary identity reference. Preserve his dark hair shape, facial structure, age impression, cadet uniform, harness straps, boots and manoeuvre equipment. Do not change hair length, eye colour, outfit palette or body proportions between shots. He should look determined and urgent, not cheerful. No new costume.
+
+CHARACTER LOCK — ARMIN
+Use characters/armin_cadet.png as the primary identity reference. Preserve blond hair, face, eye shape, cadet uniform, harness and proportions. His emotional progression is fear, momentary surprise as Eren reaches him, then shock and disbelief after Eren disappears. Do not turn him into a different character or age him up.
+
+CHARACTER LOCK — MIKASA
+Use characters/mikasa_cadet.png only if a brief parallel reaction insert is needed. Do not invent that she is physically beside Eren and Armin during the rescue. Avoid inserting her into the rooftop action if the geography is unclear.
+
+TITAN DESIGN
+Use a generic humanoid Titan silhouette consistent with the established world. Maintain believable scale relative to rooftops and human characters. Avoid grotesque close-ups. Do not show blood, exposed wounds, dismemberment, or graphic consumption. Use occlusion, framing, steam, dust and reaction shots to communicate danger.
+
+ENVIRONMENT LOCK
+Use environments/wall_rose_trost_gate_reference.png and environments/trost_district_layout_reference.png for city continuity. Use the existing Trost architecture, roof tiles, stone walls, narrow streets and distant Wall Rose scale. Do not introduce modern roads, glass skyscrapers, cars, electric signage or contemporary clothing. Smoke and dust should be atmospheric rather than a graphic depiction of destruction.
+
+CAMERA LANGUAGE
+Use a combination of tracking shots, over-the-shoulder framing, wide establishing shots, controlled push-ins and brief reaction close-ups. Camera motion should support the narration rather than compete with it. Keep screen direction consistent: Eren's movement toward Armin should remain geographically coherent across cuts. Avoid random flips of left/right movement.
+
+EDITING RHYTHM
+Open quickly with motion already underway. Use faster cuts during the rescue attempt, then slow down for the moment Armin realizes Eren is gone. Let the final emotional image breathe before the Part 12 tease. Do not overuse rapid zooms, flashes, shakes or glitch transitions.
+
+LIGHTING AND COLOUR
+Use overcast late-day light with muted stone greys, roof browns, subdued green-brown uniform tones and soft atmospheric haze. Preserve character readability. Highlights may catch roof edges and gear metal, but avoid neon effects. Smoke should have layered depth and not obscure every character.
+
+AUDIO MIX
+Use the Part 10 background music copied into audio/background_music_part_10.mp3 without changing its source file. Duck the music under narration. Use the supplied SFX sparingly: rooftop footsteps, distant alarm/ambience, gear movement, wind, low impact accents and suspense ambience. Do not let sound effects cover words. No invented character dialogue. No lyrics.
+
+VOICEOVER
+Use the exact supplied Darija script. Keep pronunciation Moroccan and natural, with clear consonants and emotional control. Urgent lines should feel tense but not shouted. The final question and “يتبع فالجزء الثاني عشر” should be delivered with a deliberate suspense pause.
+
+
+SCENE 01 — CONTINUATION / EREN IN MOTION
+Start on a medium-wide rooftop tracking shot. Eren is already running toward Armin, matching the Part 10 cliffhanger. Use a brief camera push to establish urgency. Avoid a recap shot of the breached gate.
+
+
+SCENE 02 — ARMIN IN DANGER
+Cut to Armin’s point of view and then a medium shot of Armin frozen on the roof. Keep the approaching Titan readable in the background without a graphic close-up. Let the audience understand the danger immediately.
+
+
+SCENE 03 — EREN REACHES HIM
+Use a lateral tracking shot as Eren enters frame. The action must read clearly: Eren reaches Armin and pushes him out of the immediate path. Avoid confusing body overlap or impossible movement.
+
+
+SCENE 04 — THE TITAN’S REACH
+Cut to a low-angle silhouette of the Titan reaching toward Eren. Use a quick but controlled camera shake and a strong shadow. Keep contact and consequence off-screen or obscured.
+
+
+SCENE 05 — ARMIN LEFT ALONE
+Return to Armin. Hold on his stunned expression, then widen to show the empty space where Eren had been. Use drifting dust and distant city ambience. Do not show graphic details.
+
+
+SCENE 06 — CLIFFHANGER
+End on Armin looking toward the Titan and then a wider rooftop view of Trost under attack. Let the music rise slightly and cut to black on the final Part 12 tease. Do not show later events.
+
+
+PRODUCTION CHECKPOINT 01
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 02
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 03
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 04
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 05
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 06
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 07
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 08
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 09
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 10
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 11
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+PRODUCTION CHECKPOINT 12
+Before approving any shot, verify: (a) Eren and Armin match their supplied identity references; (b) their cadet uniforms and manoeuvre harnesses remain unchanged; (c) the rooftop geography is consistent with Trost; (d) the Titan's scale is believable; (e) the action is understandable without relying on text; (f) no blood, gore, wounds or graphic contact appear; (g) the cut follows the exact narration beat; (h) there are no duplicate limbs, distorted hands, floating gear parts, broken roof perspective or unexplained character duplicates; (i) screen direction is consistent; and (j) the image does not reveal events beyond Part 11. Reject and regenerate any shot that fails these checks.
+
+
+FINAL QUALITY CONTROL
+- Confirm the final runtime against the actual voice recording; the script alone does not guarantee a 90-second runtime.
+- Confirm every narration sentence is audible and synchronized to the intended visual beat.
+- Confirm the music is the exact copied Part 10 source file and has not been replaced with a different track.
+- Confirm each SFX is licensed/approved for this project and mixed quietly beneath narration.
+- Confirm the final frame is a cliffhanger, not a resolution.
+- Export a clean 9:16 master and retain the editable project separately.
+- If any of the six new AI scene images are not actually rendered, mark them missing; do not relabel reference portraits or storyboard diagrams as completed scene art.
+
+DELIVERABLES EXPECTED FROM THE VIDEO EDITOR
+1. Final vertical MP4.
+2. Editable timeline/project file.
+3. Voiceover WAV used in the final edit.
+4. A manifest of generated images and reused reference images.
+5. A short QC note listing any deviations.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.
+
+SHOT REVIEW — CHARACTER AND ENVIRONMENT CONSISTENCY
+For each shot, compare the rendered frame against the supplied Eren and Armin reference PNGs at full size. Check hairstyle silhouette, facial proportions, uniform collar, jacket colour, harness routing, belt position, boot shape and manoeuvre gear placement. Keep the same design in wide, medium and close shots. Compare roof tile direction, roof ridge height, stone building arrangement, smoke direction and skyline between adjacent shots. If the shot changes camera angle, preserve the same physical layout rather than mirroring the city. Motion blur must not erase faces or alter costume details. Any generated frame that invents a new insignia, changes the uniform, changes a character's hair, adds a third copy of a character, or moves the Titan to an impossible position must be rejected. The viewer should always understand where Armin is, where Eren is moving, and where the Titan is relative to both. Keep the rescue action emotionally clear and non-graphic.

@@ -34,3 +34,11 @@ FPS 30 · Preview 540×960 · Final 1080×1920 · Mix VO 100% / music 0.15 / SFX
 - Locations per beat: gate plaza aftermath (dust) -> steam vanishing (Titan sinks + steam cloud) -> street evacuation (garrison pointing) -> courtyard orders -> gear prep (arms:eren ECU whip insert) -> rooftops run (roof slab y0, arc to Eren+Mikasa) -> alley Armin danger -> Eren rush dolly-to-MCU cliffhanger.
 - Gates PASS (solids = static world only; alley/chimney/crate dressing shot-specific, paths avoid; crowd lanes fixed for OCCL/FGBLOCK/LOGIC). DURATION waived by user.
 - Render: exp ao=0+nolens+nobloom+shr=2 (2-core cloud), 23 chunks, concat. Verified 2404f, 80.51s, mean -24.7/max -4.9dB. SHA 21cac2a825fe7838fc771e1b51ef91da2367ba0c73b5f7d88a786bb910b11902. Full-quality rerender: VIDEO=03_part10 npx remotion render src/index.ts Preview (no exp).
+
+## 2026-12-10 — Part 11 (engine story 04_part11)
+- User: same engine way, burst-synced captions, no questions, <90s OK, locations change per prompt. Delivered without questions.
+- Pack restored (69 files); VO MP3-in-.wav 69.07s; music SHA = Part09/10; 6 AI images prompts-only (failed generation, not used in engine method).
+- Beats/locations: rush rooftops sprint->arc to cornered Armin (Titan looming bg) -> save push on damaged roof -> taken (giant hand descends, steam occlusion, no contact/id est) -> alone damaged roof push-in -> final aftermath wide (Armin back, Mikasa distant bg). Shots at VO paragraph times: rush 0, save 11.25, taken 20.09, alone 31.61, final 54.60.
+- Captions burst-anchored (silencedetect -32dB/0.18, 37 merged bursts, 177 words).
+- Gates PASS hard=0 warnings=0 (DURATION waived). QC fixed: steam washout, giant sign removal, final WS framing + enlarged roof slab (no sky-under-slab).
+- Render exp ao=0+nolens+nobloom+shr=2, 18 chunks, concat. Verified 2073f/69.34s mean -25.0/max -4.7dB. SHA 31f997c2749759491b62dc1d9fd38127f30d61bb49119cd45c93f1939b319e87.

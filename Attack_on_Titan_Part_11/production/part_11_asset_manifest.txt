@@ -1,0 +1,7 @@
+PART 11 ASSET MANIFEST
+- Reused PNG references copied from the supplied Part 10 archive: 39
+- New AI cinematic scene images actually generated in this run: 0 (image generation tool failed; see missing-assets report).
+- Individual AI image prompts included: 6
+- Reused SFX WAV files: 7
+- Background music: copied unchanged from Part 10; SHA-256: 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740
+- New voiceover script: included; WAV recording not included.

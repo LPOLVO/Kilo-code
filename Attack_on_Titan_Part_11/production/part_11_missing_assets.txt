@@ -1,0 +1,6 @@
+PART 11 MISSING ASSETS / LIMITATIONS
+1. Six new cinematic AI scene PNGs were requested, but image generation failed during this run. No new generated scene images are claimed or included. Six detailed individual generation prompts are included.
+2. Existing character, environment and object PNGs are inherited reference assets from Part 10, not newly generated Part 11 scenes.
+3. No new voiceover WAV was supplied or generated; the Darija script is included.
+4. No final MP4 or editable timeline is included.
+5. The storyboard file is a text planning reference, not a finished illustration.

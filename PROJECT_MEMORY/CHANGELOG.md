@@ -18,3 +18,6 @@
 
 ## 2026-12-10 — Part 10 completed (engine 03_part10)
 - Burst-aligned captions (sync fix vs Part 09 paragraph-proportional), per-beat locations, gates PASS, 2404f/80.51s SHA 21cac2a8…1902 in /artifacts + repo root. Next: Part 11 on user VO.
+
+## 2026-12-10 — Part 11 completed (engine 04_part11)
+- Rooftop rescue/Titan occlusion disappearance (non-graphic), burst-synced captions, gates PASS, 2073f/69.34s SHA 31f997c2…9e87 in /artifacts + repo root. Next: Part 12 on user VO.

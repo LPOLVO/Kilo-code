@@ -1,0 +1,36 @@
+ATTACK ON TITAN — PART 11 MASTER ASSET PACK CREATION PROMPT
+
+MISSION
+Create a production-ready visual asset pack for Part 11, continuing immediately from the exact cliffhanger at the end of Part 10. The first frame must continue Eren rushing toward Armin. Do not restart the story, recap the whole series, or jump ahead to later battles.
+
+SOURCE OF TRUTH
+Read the included “video soundover text part 11.txt” and “video prompt part 11.txt” first. Use the included character and environment PNGs as continuity references. The story is a non-graphic adaptation: Eren reaches Armin, pushes him out of immediate danger, and is then taken by the Titan. Armin is left stunned and alone. Do not depict gore, injuries, exposed anatomy, or graphic consumption.
+
+REQUIRED NEW CINEMATIC IMAGES TO GENERATE
+1. eren_rushing_rooftop_part11.png — Eren sprinting across Trost rooftops toward Armin, urgent movement, wide cinematic framing.
+2. armin_cornered_rooftop_part11.png — Armin frozen in fear on a damaged rooftop, a Titan looming at a safe, non-graphic distance.
+3. eren_saves_armin_part11.png — Eren pushing Armin clear of danger, dynamic readable silhouettes, no injury.
+4. titan_reaches_eren_part11.png — dramatic non-graphic Titan reaching toward Eren, no blood or visible injury.
+5. armin_after_eren_disappears_part11.png — Armin alone, shocked, looking toward the Titan, emotional close-wide composition.
+6. trost_rooftops_aftermath_part11.png — atmospheric wide shot of Trost rooftops under smoke and alarm, scattered silhouettes, no graphic destruction.
+
+CHARACTER CONTINUITY
+Eren: use eren_cadet.png as the identity reference; preserve his recognizable hair, face, age, cadet uniform, harness and proportions.
+Armin: use armin_cadet.png; preserve blond hair, face, cadet uniform and harness.
+Mikasa: use mikasa_cadet.png for any background/transition insert only; do not invent a meeting with Eren during this sequence.
+Titans: use the distant Colossal Titan silhouette only as a scale reference if needed. The immediate Titan should be a generic Attack on Titan-style humanoid giant, consistent with the series' visual language but not a copy of a specific frame.
+
+ENVIRONMENT CONTINUITY
+Use wall_rose_trost_gate_reference.png and trost_district_layout_reference.png to preserve Trost architecture and street orientation. Use rooflines, red/brown tiled roofs, stone walls, smoke, dust and late-day muted light. Do not change Trost into a modern city.
+
+FILE AND QUALITY REQUIREMENTS
+- Each required scene must be an individual 16:9 PNG, not a contact sheet.
+- No captions, text, logos, watermarks, borders, grids or character name labels.
+- Keep all important characters fully inside frame.
+- Match the same cinematic anime rendering approach across every image.
+- Use consistent face, costume, gear, lighting and architecture.
+- Deliver each image under the exact filename listed above.
+- If an image cannot be generated, report it as missing; never substitute a storyboard or prompt file and claim it is a rendered scene.
+
+SAFETY / CONTENT
+No gore, blood, exposed wounds, dismemberment, graphic injury, or graphic depiction of a character being eaten. Show the Titan interaction through framing, silhouette, distance, occlusion and reaction shots.
