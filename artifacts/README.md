@@ -24,6 +24,7 @@ Repository: https://github.com/LPOLVO/Kilo-code
 | `AoT_Part07_QC_sheet.jpg` | Part 07 contact sheet | — | — |
 | `AoT_Part08_FINAL.mp4` | Attack on Titan — Part 08 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 99.18s |
 | `AoT_Part08_QC_sheet.jpg` | Part 08 contact sheet | — | — |
+| `Attack_on_Titan_Part_09.zip` | Part 09 ASSET PACKAGE (not a video): cadets, Trost/Rose schematics, 6 image-gen prompts (renders missing, documented), VO 87.07s + music (SHA matches P08) + 7 SFX, reports+knowledge | zip archive | — |
 
 Direct links (branch `kilo/bold-hash-ohp`):
 - Part 01: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part01_FINAL.mp4
@@ -36,6 +37,7 @@ Direct links (branch `kilo/bold-hash-ohp`):
 - Part 07 asset pack: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_07.zip
 - Part 07 video: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part07_FINAL.mp4
 - Part 08 video: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part08_FINAL.mp4
+- Part 09 asset pack: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_09.zip
 - Part 08 asset pack: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_08.zip
 
 Download on GitHub: open the file → **Download raw** button (top-right of the file view).
