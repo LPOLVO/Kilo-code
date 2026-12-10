@@ -8,7 +8,7 @@
 | 04 | 86.28s | WAIVER (user) | AoT_Part04_FINAL.mp4 86.32s | 05_aot_part04 | DONE |
 | 05 | 79.96s | WAIVER (user) | Attack_on_Titan_Part_05_Final.mp4 79.98s | 06_aot_part05 | DONE |
 | 06 | 116.77s | PASS | AoT_Part06_FINAL.mp4 116.80s + Attack_on_Titan_Part_06.zip (assets) | 07_aot_part06 | DONE (video+assets) |
-| 07 | 117.55s | PASS (measured) | — | 08_aot_part07 (to build) | ASSETS DONE; VIDEO PENDING (Marco ref missing) |
+| 07 | 117.55s | PASS (measured) | AoT_Part07_FINAL.mp4 117.57s + Attack_on_Titan_Part_07.zip (assets) | 08_aot_part07 | DONE (video+assets; Marco generic conservative, no verified ref) |
 | 08 | — | — | — | — | FUTURE (branch choice reveal per P07 script coda) |
 
 NEXT STEP: Part 07 video — acquire/verify Marco Bott cadet reference (candidates in

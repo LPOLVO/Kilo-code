@@ -16,5 +16,9 @@
 - 2026-12-10 Part 07 ASSETS: package built from supplied draft (VO 117.55s real recording,
   music md5-identical Parts 01-06, 8 SFX) + graduation reuse + ranking-board typography.
   Marco reference + forest reference reported missing (not faked). PROJECT_MEMORY created
-  (model-independent handoff). NEXT: Part 07 video (story 08) once Marco ref acquired or
-  his shot kept conservative.
+  (model-independent handoff).
+- 2026-12-10 Part 07 VIDEO: story 08_aot_part07 (copy of 06), VO 117.55s clean gate.
+  Ranking segments in exact spoken order (absolute ASR keys after QC caught a T()-drift
+  reorder — re-rendered). Marco = generic-cadet group figure only (unverified, documented).
+  Published AoT_Part07_FINAL.mp4. NEXT: Part 08 (branch choice) when user supplies script/VO;
+  acquire verified Marco reference before any Marco CU.
