@@ -17,6 +17,8 @@ Repository: https://github.com/LPOLVO/Kilo-code
 | `Attack_on_Titan_Part_05_Final.mp4` | Attack on Titan — Part 05 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 79.98s |
 | `AoT_Part05_QC_sheet.jpg` | Part 05 contact sheet | — | — |
 | `Attack_on_Titan_Part_06.zip` | Part 06 ASSET PACKAGE (not a video): 15 characters, 14 environments, 11 objects + extras, VO 116.77s + music + 18 SFX, 5 reports + knowledge base | zip archive | — |
+| `AoT_Part06_FINAL.mp4` | Attack on Titan — Part 06 (engine preview, fast post-off) | 540×960, 30fps, h264+aac | 116.80s |
+| `AoT_Part06_QC_sheet.jpg` | Part 06 contact sheet | — | — |
 
 Direct links (branch `kilo/bold-hash-ohp`):
 - Part 01: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part01_FINAL.mp4
@@ -25,6 +27,7 @@ Direct links (branch `kilo/bold-hash-ohp`):
 - Part 04: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part04_FINAL.mp4
 - Part 05: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_05_Final.mp4
 - Part 06 asset pack: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/Attack_on_Titan_Part_06.zip
+- Part 06 video: https://github.com/LPOLVO/Kilo-code/blob/kilo/bold-hash-ohp/artifacts/AoT_Part06_FINAL.mp4
 
 Download on GitHub: open the file → **Download raw** button (top-right of the file view).
 
