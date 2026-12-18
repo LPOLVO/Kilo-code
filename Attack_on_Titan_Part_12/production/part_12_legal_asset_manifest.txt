@@ -1,0 +1,17 @@
+PART 12 - NEW VISUAL ASSET MANIFEST
+New original AI-generated visual reference images:
+titans/stone_giant.jpg
+titans/steam_giant.jpg
+titans/pale_giant.jpg
+titans/moss_giant.jpg
+new_environments/fortified_city_panorama.jpg
+new_environments/narrow_medieval_street.jpg
+new_environments/hilltop_city.jpg
+new_environments/ancient_ruins_sunset.jpg
+new_objects/fortress_gate.jpg
+new_objects/covered_wooden_wagon.jpg
+new_objects/stone_bell_tower.jpg
+new_objects/wooden_supply_crate.jpg
+
+These new images were generated for this project and are not copied from Google or a third-party franchise.
+Existing project reference images were retained from the earlier supplied archive.

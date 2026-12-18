@@ -21,3 +21,6 @@
 
 ## 2026-12-10 — Part 11 completed (engine 04_part11)
 - Rooftop rescue/Titan occlusion disappearance (non-graphic), burst-synced captions, gates PASS, 2073f/69.34s SHA 31f997c2…9e87 in /artifacts + repo root. Next: Part 12 on user VO.
+
+## 2026-12-18 — Part 12 completed (engine 05_part12)
+- Full 3D cinematic continuation from Part 11 cliffhanger. Pure Titans modeled in 3D, complete Maneuver Gear with cables/gas FX, per-beat environments, ending cliffhanger text. Gates PASS, 2697f/90.20s SHA f553046f…e82e in /artifacts + repo root.

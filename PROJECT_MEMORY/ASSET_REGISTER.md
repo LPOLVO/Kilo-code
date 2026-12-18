@@ -22,6 +22,9 @@
 Remotion 4.0.545, three 0.187, @react-three/fiber 8.18. Template story only (`01_example`);
 no Part 01–09 story code in any ZIP. Node ≥? (lockfile present; recovery host Node v24.22.1, no system ffmpeg/python3 — media tools via npm ffmpeg-static used for verification only, not committed).
 
+## Part 12 final (2026-12-18, engine)
+- `Attack_on_Titan_Part_12_Final.mp4` 23MB, SHA-256 f553046fff18b50d5d1046445ad4e0fa14c0258c4bdb173000bd69ead556e82e, 540×960@30, 2697 frames, 90.20s. Story `code/src/videos/05_part12/`, audio `code/public/part12/`, pack restored `Attack_on_Titan_Part_12/` (VO 89.89s, new music SHA 2328c7ed3e9d72fb2c3a10dfe32e58616761582f03baebbfb8a8e9e43ab5c740).
+
 ## Part 11 final (2026-12-10, engine)
 - `Attack_on_Titan_Part_11_Final.mp4` 18MB, SHA-256 31f997c2749759491b62dc1d9fd38127f30d61bb49119cd45c93f1939b319e87, 540×960@30, 2073 frames, 69.34s. Story `code/src/videos/04_part11/`, audio `code/public/part11/`, pack restored `Attack_on_Titan_Part_11/` (VO MP3-in-.wav 69.07s).
 

@@ -8,5 +8,6 @@
 | 10 | Trost aftermath: steam vanishing, evacuation, orders, gear, rooftops, Armin in danger, Eren rushes (cliffhanger→11) | **COMPLETED 2026-12-10 (engine)** | `Attack_on_Titan_Part_10_Final.mp4`: skill-engine story `03_part10`, 540×960@30, 2404 frames, 80.51s, SHA-256 21cac2a8…1902. Burst-aligned captions. |
 
 | 11 | Eren rushes rooftops, pushes Armin clear, Titan occludes Eren (non-graphic), Armin alone (cliffhanger→12) | **COMPLETED 2026-12-10 (engine)** | `Attack_on_Titan_Part_11_Final.mp4`: story `04_part11`, 540×960@30, 2073 frames, 69.34s, SHA-256 31f997c2…9e87. Burst-aligned captions. |
+| 12 | Armin stunned → Trost rooftops → Armin focus → evacuation → Mikasa searching → intercut Armin/Mikasa → final wide + end card | **COMPLETED 2026-12-18 (engine)** | `Attack_on_Titan_Part_12_Final.mp4`: story `05_part12`, 540×960@30, 2697 frames, 90.20s, SHA-256 f553046f…e82e. Full 3D cinematic: Pure Titans (3D modeled), Maneuver Gear (harness, canisters, cables, hooks, blades, gas FX), environments per beat. NO CAPTIONS. Ending: slow→music fade→darken→black→fade in Arabic/English text. |
 
 Next: Part 12 (script/VO needed from user first per intake rules).

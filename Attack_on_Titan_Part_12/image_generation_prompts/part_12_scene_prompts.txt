@@ -1,0 +1,26 @@
+PART 12 — INDIVIDUAL SCENE IMAGE PROMPTS
+Generate each as a separate 16:9 scene image, matching the supplied character reference assets.
+
+01_armin_stunned_rooftop.png
+A blond young cadet in a brown military uniform stands stunned on a stone rooftop, looking toward an empty rooftop edge; hazy old city, dramatic quiet, no text.
+
+02_trost_rooftops_haze.png
+Wide establishing view of a dense old stone city, red tiled roofs, distant defensive wall, atmospheric haze, no text.
+
+03_armin_regains_focus.png
+Medium close-up of the blond cadet regaining determination, rooftop background softly blurred, no text.
+
+04_city_evacuation_distant.png
+Elevated view of an old stone street, distant civilians moving toward safety and soldiers guiding them, non-violent, no text.
+
+05_mikasa_searching_city.png
+Black-haired female cadet with red scarf moving across a rooftop and scanning the streets, preserve the supplied character reference, no text.
+
+06_armin_moves_forward.png
+Rear three-quarter view of the blond cadet moving across connected rooftops, cinematic depth, no text.
+
+07_mikasa_realizes_group_missing.png
+Restrained worried close-up of the black-haired female cadet with red scarf, smoky city background, preserve reference design, no text.
+
+08_part12_final_rooftop.png
+Wide atmospheric view across Trost rooftops and distant wall, unresolved suspense, no text.

@@ -42,3 +42,14 @@ FPS 30 · Preview 540×960 · Final 1080×1920 · Mix VO 100% / music 0.15 / SFX
 - Captions burst-anchored (silencedetect -32dB/0.18, 37 merged bursts, 177 words).
 - Gates PASS hard=0 warnings=0 (DURATION waived). QC fixed: steam washout, giant sign removal, final WS framing + enlarged roof slab (no sky-under-slab).
 - Render exp ao=0+nolens+nobloom+shr=2, 18 chunks, concat. Verified 2073f/69.34s mean -25.0/max -4.7dB. SHA 31f997c2749759491b62dc1d9fd38127f30d61bb49119cd45c93f1939b319e87.
+
+## 2026-12-18 — Part 12 (engine story 05_part12)
+- User: full 3D cinematic (not stickman), 1080×1920@30 (engine renders 540×960), ~2 min target, NO CAPTIONS anywhere, only final ending text.
+- Pack restored (80 files); VO MP3-in-.wav 89.89s; NEW background_music_part_12.mp3 (SHA 2328c7ed…); 11 SFX WAVs.
+- Beats/shots aligned to VO paragraphs (8 bursts): stunned 0.00, rooftops 14.76, focus 29.55, evac 40.37, mikasa 50.70, intercut 62.18, final 76.13.
+- Pure Titan 3D model built from pure_titan.png reference: detailed anatomy, skin/stone/moss surface, steam, facial structure, 3 variants.
+- Maneuver Gear component: complete waist/leg harnesses, dual gas canisters with valves, mechanical launchers, grappling hooks, visible steel cables with physics, spare blades, gas propulsion effects.
+- Environments per beat: damaged rooftop, wide Trost rooftops+haze, Armin close-up, city evacuation street, Mikasa rooftop, intercut cross-cut, final wide unresolved.
+- Ending sequence implemented: slow camera → music fade (8s) → darken overlay → black → fade in "يتبع في الجزء 13" + "FOLLOW WHATABOUTBDARIJA".
+- Gates PASS (hard=0, waived=1 DURATION, warnings=15 EDGE). QC: no crop/occlusion/logic issues.
+- Render exp ao=0+nolens+nobloom+shr=2, 23 chunks (120f each), concat. Verified 2697f/90.20s mean -25.2/max -3.9dB. SHA f553046fff18b50d5d1046445ad4e0fa14c0258c4bdb173000bd69ead556e82e.

@@ -1,0 +1,42 @@
+ATTACK ON TITAN — PART 12 VIDEO PROMPT
+TARGET DURATION: 1:35–1:50. FORMAT: 16:9, 1080p, 24 fps.
+
+NON-NEGOTIABLE LANGUAGE RULE:
+All spoken narration must be Moroccan Darija (الدارجة المغربية), in Arabic script. Use the supplied voice-over script. Do not switch to English, French, or Modern Standard Arabic for narration.
+
+CONTINUITY FROM PART 11:
+Part 11 ends with Eren pushing Armin away from danger and then being taken out of sight by the Titan. Armin is left stunned. Mikasa has not yet received the full news. Continue from that emotional point. Do not confirm Eren's fate, invent a reunion, or reveal later plot twists.
+
+ASSET USE:
+- Reuse characters/, environments/, and objects/ as visual/identity references.
+- Keep character designs and clothing consistent with those references.
+- Existing small labeled character images are reference crops, not finished full-screen shots.
+- Generate separate scene images using image_generation_prompts/ if supported. Do not treat reference sheets as finished footage.
+
+SHOT PLAN:
+00:00–00:12 Armin stunned on the rooftop, slow push-in, rooftop wind and distant alarm.
+00:12–00:28 wide view of Trost rooftops and hazy skyline.
+00:28–00:43 close shots of Armin regaining focus and preparing to move.
+00:43–01:00 distant city evacuation and soldiers crossing rooftops; keep danger distant.
+01:00–01:15 Mikasa searching elsewhere in the city; she does not witness Eren's disappearance.
+01:15–01:32 intercut Armin moving forward and Mikasa noticing the group is incomplete.
+01:32–01:45 unresolved wide city shot and end card: “يتبع فالجزء الثالث عشر”.
+
+VOICE & SOUND:
+Natural Moroccan Darija pronunciation, emotionally controlled, clear and conversational. Generate extra original ambience where needed: distant alarm, rooftop wind, soft footsteps, gear clicks, restrained tension riser, transition whooshes and end sting. Keep effects below narration. No lyrics and no recognizable copyrighted soundtrack recording.
+
+VISUAL TONE:
+Cinematic suspense, atmospheric haze, restrained action. No gore, wounds, or graphic injury imagery.
+
+DELIVERABLE:
+Render an MP4 only if the video tool supports it. Otherwise deliver the assembled project assets and state that no MP4 was rendered. Never claim an MP4 exists unless it was actually exported.
+
+
+MANDATORY UPDATED VISUAL / 3D DIRECTION:
+- Use the newly supplied original visual assets in /titans, /new_environments, and /new_objects as visual references.
+- Build every giant as a convincing, fully modeled 3D creature: believable anatomy and proportions, detailed skin/stone/moss surface, natural facial structure, realistic weight, scale, shadows, lighting, and consistent motion. Avoid rubbery/plastic surfaces, flat cut-outs, or repeated identical giant designs.
+- Keep all giants non-graphic. No gore, exposed wounds, or graphic injury.
+- Change the location whenever the story beat changes. Match each scene to its own place (rooftop, street, gate, city panorama, ruins, evacuation route); do not reuse one static background for the entire video.
+- Maintain spatial continuity within each sequence: screen direction, weather, time of day, and character positions must remain consistent between adjacent shots.
+- Use only ONE background music file: audio/background_music_part_12.mp3. Do not layer any other background music. Keep dialogue clear; SFX may be used separately at low volume.
+- Export target: 1080p, 16:9, 24 fps. Use camera movement and depth-of-field sparingly and purposefully.
